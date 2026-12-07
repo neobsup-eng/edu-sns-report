@@ -495,10 +495,10 @@ const SOCIAL = {
    ],
    [
     "2026-12-06",
-    12979,
-    15326,
-    575,
-    788,
+    13367,
+    15524,
+    579,
+    795,
     null
    ]
   ],
@@ -520,11 +520,11 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 215059,
-    "reach": 194937,
+    "views": 215287,
+    "reach": 195097,
     "likes": 747,
     "comments": 7,
-    "saved": 3665,
+    "saved": 3667,
     "shares": 953
    },
    {
@@ -593,7 +593,7 @@ const SOCIAL = {
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나옵니다",
     "url": "https://www.instagram.com/reel/DgE-7BJgYU4/",
     "views": 44919,
-    "reach": 40498,
+    "reach": 40499,
     "likes": 82,
     "comments": 60,
     "saved": 67,
@@ -864,7 +864,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-07 14:21"
+  "updated": "2026-12-07 14:37"
  },
  "th": {
   "account": "neob121014",
@@ -954,7 +954,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-05",
-    160
+    161
    ]
   ],
   "posts": [
@@ -962,7 +962,7 @@ const SOCIAL = {
     "date": "2026-12-07 08:40",
     "title": "싱크대 문 열어 봐도 돼요?",
     "url": "https://www.threads.com/@neob121014/post/DgoDnbMlAQP",
-    "views": 107,
+    "views": 109,
     "likes": 2,
     "replies": 3,
     "reposts": 0,
@@ -1160,7 +1160,7 @@ const SOCIAL = {
     "date": "2026-11-25 09:37",
     "title": "이제는 AI 없이 일하는 게 더 어색해지는 시대가 오는 것 같아.",
     "url": "https://www.threads.com/@neob121014/post/DgJQmdyknM3",
-    "views": 271,
+    "views": 272,
     "likes": 5,
     "replies": 0,
     "reposts": 1,
@@ -1190,7 +1190,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-07 14:22"
+  "updated": "2026-12-07 14:38"
  },
  "blog": {
   "account": "neovoll",
@@ -1497,7 +1497,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-07 14:20"
+  "updated": "2026-12-07 14:22"
  },
- "updated": "2026-12-07 14:22"
+ "updated": "2026-12-07 14:38"
 };
