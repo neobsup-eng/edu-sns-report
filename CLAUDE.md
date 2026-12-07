@@ -11,7 +11,7 @@
 | `social.js` | 블로그·인스타·스레드(·틱톡·클립) 숫자. **collector가 통째로 다시 쓰는 파일이라 손으로 고치지 않는다** |
 | `data.js` | 유튜브 일정표(`YT.schedule`)·영상별 기록(`YT.results`)·채널 비교(`YT.compare`)·링크 전환(`LINKS_REAL`). 일정표·스튜디오 값·링크는 손으로 고침 |
 | `collector/` | 숫자 모으는 프로그램. `run.py`가 `STEPS` 순서대로 실행 |
-| `.github/workflows/daily.yml` | 매일 18:00(한국) 클라우드에서 `collector/run.py` 실행 → 바뀐 숫자 commit → 링크 자동 반영 |
+| `.github/workflows/daily.yml` | 매일 17:00(한국) 클라우드에서 `collector/run.py` 실행 → 바뀐 숫자 commit → 링크 자동 반영 |
 
 채널별 수집 방법:
 - **네이버 블로그 neovoll** (`collector/naver_blog.py`) — 로그인 없이 공개 정보: 이웃 수·누적 방문자·일별 방문자(최근 5일씩, 매일 쌓임)·최근 글 30개의 공감·댓글·공유. 글별 조회수·유입 경로는 블로그 주인 로그인이 있어야 해서 없음. 블로그를 바꾸려면 `BLOG_ID`만 바꾼다.

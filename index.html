@@ -86,7 +86,7 @@
   </div>
   <div id="view"></div>
 </main>
-<footer>이 화면은 매일 오후 6시 무렵 자동으로 최신 숫자로 바뀝니다.</footer>
+<footer>이 화면은 매일 오후 5시 무렵 자동으로 최신 숫자로 바뀝니다.</footer>
 
 <script>
 // 예시 숫자 생성용 (링크 탭 예시 화면에서 사용)
@@ -411,7 +411,7 @@ function drawYT(){
   }).join("") || `<div class="sub">아직 올라간 영상이 없습니다.</div>`;
 
   // 일별 조회수 — 고른 주에 올라온 영상 전체의 하루 조회수 (2026-11-28 사용자 지시)
-  //   공개 페이지 누적 조회수(YT.results log, 매일 18시 자동)를 확인한 날끼리 뺀 값. 확인 안 한 날(주말)은 비우고 다음 확인일에 합쳐짐
+  //   공개 페이지 누적 조회수(YT.results log, 매일 17시 자동)를 확인한 날끼리 뺀 값. 확인 안 한 날(주말)은 비우고 다음 확인일에 합쳐짐
   //   게시일 이후에 처음 확인한 영상은 첫 확인일 값이 며칠치 합이라 그날은 비움
   const daily = id => { const r = YT.results[id], byDay = new Map(); r.log.forEach(l=>byDay.set(l[0].slice(0,10),l[1]));
     const days = [...byDay.keys()].sort(), out = new Map(); let prev = days[0]===r.published.slice(0,10) ? 0 : null;
@@ -428,7 +428,7 @@ function drawYT(){
     ${wkVids.length?`<div class="row"><div class="card"><h3>일별 조회수 <small>그 주에 올라온 영상 ${wkVids.length}개 · 영상별 선, 점선은 합계 · ${wkRange}</small></h3>
       <div class="controls" style="margin:4px 0 8px">${wks.map(w=>`<button class="${ytWeek===w.key?"on":""}" onclick="ytWeek=${w.key};draw()">${w.label} 업로드</button>`).join("")}</div>
       <div class="chart"><canvas id="c0"></canvas></div>
-      <div class="sub" style="margin-top:6px">유튜브 공개 페이지 조회수를 매일 오후 6시 무렵 확인해 전날과 뺀 값입니다. 확인하지 못한 날은 비어 있고, 그 사이 조회수는 다음 확인일에 합쳐집니다. 게시하고 며칠 뒤에 처음 확인한 영상(예: 이지 사용가이드 01~06)은 그 전 조회수를 날짜별로 나눌 수 없어 다음 확인일부터 선이 그려집니다. 마지막 날은 확인 시각(${last?last.slice(11):"-"})까지입니다.</div></div></div>`:""}
+      <div class="sub" style="margin-top:6px">유튜브 공개 페이지 조회수를 매일 오후 5시 무렵 확인해 전날과 뺀 값입니다. 확인하지 못한 날은 비어 있고, 그 사이 조회수는 다음 확인일에 합쳐집니다. 게시하고 며칠 뒤에 처음 확인한 영상(예: 이지 사용가이드 01~06)은 그 전 조회수를 날짜별로 나눌 수 없어 다음 확인일부터 선이 그려집니다. 마지막 날은 확인 시각(${last?last.slice(11):"-"})까지입니다.</div></div></div>`:""}
     ${weekBox}
     <h3 style="font-size:16px;margin:24px 0 4px">영상 등록 일정표</h3>
     <div class="sub" style="margin:0 0 12px">통계 안잡힘: 클릭률·평균 시청은 유튜브 스튜디오에서 공개 1~2일 뒤 집계되고, 스튜디오를 확인한 날 반영됩니다.</div>
@@ -511,7 +511,7 @@ function drawTT(){
     ${V.length?`<div class="row"><div class="card"><h3>영상별 조회수 <small>게시일 순 · 최근 ${V.length}개 · 점선은 평균</small></h3><div class="chart"><canvas id="c0"></canvas></div></div></div>`:""}
     ${H.length>1?`<div class="row"><div class="card"><h3>팔로워 추이 <small>갱신할 때마다 한 점</small></h3><div class="chart"><canvas id="c1"></canvas></div></div></div>`:""}
     <div class="row"><div class="card"><h3>영상별 성과</h3>${vids}</div></div>
-    <div class="sub" style="margin-top:8px">계정 <a href="${S.url}" target="_blank">@${S.account}</a> · 틱톡 ${S.source||"공개 프로필"}에서 자동으로 가져온 숫자이며, ${S.updated} 기준입니다. 매일 오후 6시 무렵 자동으로 갱신됩니다.</div>`;
+    <div class="sub" style="margin-top:8px">계정 <a href="${S.url}" target="_blank">@${S.account}</a> · 틱톡 ${S.source||"공개 프로필"}에서 자동으로 가져온 숫자이며, ${S.updated} 기준입니다. 매일 오후 5시 무렵 자동으로 갱신됩니다.</div>`;
   if(V.length){
     const asc = V.slice().sort((a,b)=>a.date<b.date?-1:1), mean = avg(asc,v=>v.views||0);
     charts.push(new Chart(document.getElementById("c0"),{type:"line",data:{labels:asc.map(v=>dash(v.date)),datasets:[

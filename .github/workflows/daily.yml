@@ -1,10 +1,10 @@
-# 매일 18:00(한국) 숫자 갱신 → 바뀐 숫자를 commit → GitHub Pages 링크가 자동으로 새 숫자를 보여줌
+# 매일 17:00(한국, 2026-12-07 대표님 지시로 18시→17시) 숫자 갱신 → 바뀐 숫자를 commit → GitHub Pages 링크가 자동으로 새 숫자를 보여줌
 # GitHub 예약 실행은 붐비면 10~30분 늦게 돌 수 있다. Actions 탭 'Run workflow' 버튼으로 바로 돌릴 수도 있다.
 name: 매일 숫자 갱신
 
 on:
   schedule:
-    - cron: "0 9 * * *"   # UTC 09:00 = 한국 18:00
+    - cron: "0 8 * * *"   # UTC 08:00 = 한국 17:00
   workflow_dispatch:
 
 permissions:
