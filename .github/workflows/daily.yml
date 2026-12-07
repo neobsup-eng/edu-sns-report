@@ -1,0 +1,51 @@
+# 매일 18:00(한국) 숫자 갱신 → 바뀐 숫자를 commit → GitHub Pages 링크가 자동으로 새 숫자를 보여줌
+# GitHub 예약 실행은 붐비면 10~30분 늦게 돌 수 있다. Actions 탭 'Run workflow' 버튼으로 바로 돌릴 수도 있다.
+name: 매일 숫자 갱신
+
+on:
+  schedule:
+    - cron: "0 9 * * *"   # UTC 09:00 = 한국 18:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 숫자 모으기
+        id: collect
+        continue-on-error: true
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          TOKEN_KEY: ${{ secrets.TOKEN_KEY }}
+        run: python collector/run.py
+
+      - name: 바뀐 숫자 올리기
+        run: |
+          git config user.name "edu-sns-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "바뀐 것 없음"; exit 0; fi
+          git commit -m "매일 자동 갱신 $(TZ=Asia/Seoul date '+%m/%d %H:%M')"
+          git push
+
+      - name: 실패한 채널이 있으면 알림
+        if: steps.collect.outcome == 'failure'
+        run: |
+          echo "::error::일부 채널 숫자를 못 가져왔습니다. 위 '숫자 모으기' 기록을 보세요 (나머지 채널은 갱신됨)."
+          exit 1

@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>교육팀 SNS 성과</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+<script src="data.js"></script>
+<script src="social.js"></script>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1c2430; --mute:#6b7685; --line:#e4e7ec; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Malgun Gothic",-apple-system,sans-serif; background:var(--bg); color:var(--ink); }
+  header { background:#fff; border-bottom:1px solid var(--line); padding:20px 28px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+  h1 { font-size:20px; margin:0; }
+  .sub { color:var(--mute); font-size:13px; margin-top:4px; }
+  .sample { background:#fff4e5; color:#b45309; border:1px solid #fcd9a8; padding:6px 12px; border-radius:8px; font-size:13px; }
+  main { max-width:1100px; margin:0 auto; padding:24px 20px 60px; }
+  .controls { display:flex; gap:12px; margin-bottom:20px; flex-wrap:wrap; align-items:center; }
+  .tabs { display:flex; gap:8px; flex-wrap:wrap; }
+  .tabs button { white-space:nowrap; }
+  button, select { border:1px solid var(--line); background:#fff; padding:8px 16px; border-radius:20px; font-size:14px; cursor:pointer; font-family:inherit; color:var(--ink); }
+  button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  select { padding:8px 14px; font-weight:600; }
+  .period { color:var(--mute); font-size:13px; }
+  .row { display:grid; gap:16px; margin-bottom:16px; }
+  .kpis { grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); }
+  .two { grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr)); }
+  .row > * { min-width:0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+  .card h3 { margin:0 0 12px; font-size:15px; }
+  .card h3 small { color:var(--mute); font-weight:400; font-size:12px; margin-left:6px; }
+  .kpi .label { color:var(--mute); font-size:13px; }
+  .kpi .num { font-size:28px; font-weight:700; margin:6px 0 2px; }
+  .up { color:#16a34a; font-size:12px; } .down { color:#dc2626; font-size:12px; } .na { color:var(--mute); font-size:12px; }
+  .chart { position:relative; height:260px; }
+  .funnel .bar { height:34px; border-radius:6px; margin:8px 0; color:#fff; display:flex; align-items:center; padding:0 12px; font-size:13px; white-space:nowrap; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  td, th { text-align:left; padding:8px 4px; border-bottom:1px solid var(--line); }
+  td.r, th.r { text-align:right; }
+  .grp { font-weight:700; background:#fafbfc; }
+  .sub-r td:first-child { padding-left:18px; color:#444; }
+  details.grpbox { border-bottom:1px solid var(--line); }
+  details.grpbox summary { display:flex; justify-content:space-between; padding:9px 4px; cursor:pointer; font-weight:600; list-style:none; }
+  details.grpbox summary::before { content:"▸"; margin-right:6px; color:var(--mute); }
+  details.grpbox[open] summary::before { content:"▾"; }
+  details.grpbox summary span { flex:1; }
+  details.grpbox table { margin-bottom:8px; }
+  .mini { display:inline-block; height:8px; border-radius:4px; vertical-align:middle; margin-right:6px; }
+  tr.pr { cursor:pointer; } tr.pr:hover td { background:#fafbfc; }
+  .bar2 { height:8px; border-radius:4px; background:var(--line); overflow:hidden; min-width:90px; }
+  .bar2 i { display:block; height:100%; }
+  .pill { display:inline-block; padding:2px 9px; border-radius:10px; font-size:12px; color:#fff; white-space:nowrap; }
+  .scroll { overflow-x:auto; }
+  .scroll table { min-width:760px; }
+  .scroll th, .scroll td { white-space:nowrap; } .scroll td.t { white-space:normal; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); gap:8px 16px; margin:4px 0 12px; }
+  .stats div { font-size:12px; color:var(--mute); } .stats b { display:block; font-size:17px; color:var(--ink); }
+  .ex { background:#fff4e5; color:#b45309; border-radius:6px; padding:1px 7px; font-size:11px; margin-left:6px; font-weight:400; }
+  footer { color:var(--mute); font-size:12px; text-align:center; padding:20px; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>교육팀 SNS 성과 대시보드</h1>
+    <div class="sub">네이버 블로그 · 유튜브 · 인스타그램 · 틱톡 · 스레드 · 네이버 클립 | 마지막 업데이트: <span id="updated"></span></div>
+  </div>
+  <div class="sample" id="sampleBadge" style="display:none"></div>
+</header>
+<main>
+  <div class="controls">
+    <div class="tabs" id="tabs"></div>
+    <select id="range" onchange="days=+this.value;draw()">
+      <option value="3">최근 3일</option>
+      <option value="5">최근 5일</option>
+      <option value="7" selected>최근 7일</option>
+      <option value="14">최근 14일</option>
+      <option value="30">최근 한 달</option>
+      <option value="90">최근 3개월</option>
+      <option value="180">최근 6개월</option>
+      <option value="365">올해</option>
+    </select>
+    <span class="period" id="period"></span>
+  </div>
+  <div id="view"></div>
+</main>
+<footer>이 화면은 매일 오후 6시 무렵 자동으로 최신 숫자로 바뀝니다.</footer>
+
+<script>
+// 예시 숫자 생성용 (링크 탭 예시 화면에서 사용)
+function rng(seed){ return () => (seed = (seed*9301+49297)%233280)/233280; }
+function makeDays(start, end){
+  const out=[]; for(let d=new Date(start); d<=new Date(end); d.setDate(d.getDate()+1)) out.push(new Date(d)); return out;
+}
+const CFG = {
+  blog:{name:"네이버 블로그", color:"#03a94d"},
+  yt:  {name:"유튜브",        color:"#e03131"},
+  ig:  {name:"인스타그램",    color:"#d6249f"},
+  tt:  {name:"틱톡",          color:"#111827"},
+  th:  {name:"스레드",        color:"#7c3aed"},
+  clip:{name:"네이버 클립",   color:"#0891b2"},
+  link:{name:"링크·가입 전환", color:"#2f5bea"}
+};
+// 주소 끝에 #yt / #ig / #tt / #th / #clip / #link 를 붙이면 그 탭으로 바로 열림 (주간보고 캡처용)
+let tab=CFG[location.hash.slice(1)]?location.hash.slice(1):"blog", days=7, charts=[], trend="30d";
+const fmt = n => Math.round(n).toLocaleString("ko-KR");
+const sgn = n => (n>=0?"+":"")+fmt(n);
+const nv = (x,f) => x==null ? "-" : f(x);  // 스튜디오에서 못 읽고 공개 숫자만 적은 칸(null)은 "-"
+const md = d => `${d.getMonth()+1}/${d.getDate()}`;
+const sum = (a,f) => a.reduce((x,y)=>x+f(y),0);
+const avg = (a,f) => a.length ? sum(a,f)/a.length : 0;
+
+function renderTabs(){
+  document.getElementById("tabs").innerHTML = ["blog","yt","ig","tt","th","clip","link"].map(k=>`<button class="${tab===k?"on":""}" onclick="tab='${k}';draw()">${CFG[k].name}</button>`).join("");
+}
+function delta(cur, prev, prevOk){
+  if(!prevOk) return `<div class="na">비교할 이전 기간 없음</div>`;
+  const p = prev ? (cur-prev)/prev*100 : 0;
+  return `<div class="${p>=0?"up":"down"}">${p>=0?"▲":"▼"} 직전 ${days}일 대비 ${Math.abs(p).toFixed(1)}%</div>`;
+}
+const SAMPLE_POSTS = {
+  blog:[{title:"(예시) 37회 공인중개사 시험 합격 후기",date:"2026-11-10",views:312,sources:[["통합검색_모바일",46],["메인_모바일_홈판",22],["Google",18],["블로그_모바일",8],["기타",6]]},
+        {title:"(예시) 부동산 계약서 꼭 확인할 5가지",date:"2026-11-12",views:148,sources:[["통합검색_모바일",38],["Google",30],["메인_모바일_홈판",16],["Daum 검색_모바일",9],["기타",7]]}]
+};
+function srcBars(list,col){
+  return list.map(([n,v])=>`<div style="display:flex;align-items:center;gap:10px;margin:7px 0;font-size:13px"><span style="width:130px">${n}</span><div class="bar2" style="flex:1"><i style="width:${Math.min(v,100)}%;background:${col}"></i></div><b style="width:52px;text-align:right">${v.toFixed(1)}%</b></div>`).join("");
+}
+function togglePost(el){ const n=el.nextElementSibling; const on=n.style.display==="none"; n.style.display=on?"":"none"; el.firstElementChild.firstChild.nodeValue=(on?"▾ ":"▸ "); }
+function weekLabel(ds){
+  const d=new Date(ds); d.setDate(d.getDate()-((d.getDay()+6)%7));
+  return {key:d.getTime(), label:`${d.getMonth()+1}월 ${Math.ceil(d.getDate()/7)}주차`};
+}
+function postsSection(k){
+  const real = POSTS_REAL[k]||[], isEx = !real.length, list = isEx ? SAMPLE_POSTS[k] : real, col = CFG[k].color, unit = k==="blog"?"글":"영상";
+  const weeks = new Map();
+  list.slice().sort((a,b)=>a.date<b.date?1:-1).forEach(p=>{ const w=weekLabel(p.date); if(!weeks.has(w.key)) weeks.set(w.key,{label:w.label,items:[]}); weeks.get(w.key).items.push(p); });
+  const html = [...weeks.entries()].sort((a,b)=>b[0]-a[0]).map(([key,w],wi)=>{
+    const tv = sum(w.items,p=>p.views);
+    const rows = w.items.slice().sort((a,b)=>a.date<b.date?-1:1).map(p=>{
+      const top = p.sources.slice().sort((a,b)=>b[1]-a[1])[0];
+      return `<tr class="pr" onclick="togglePost(this)"><td>▸ ${p.url&&!isEx?`<a href="${p.url}" target="_blank" onclick="event.stopPropagation()">${p.title}</a>`:p.title}</td><td>${p.date.slice(5).replace("-","/")}</td><td class="r">${fmt(p.views)}</td><td>${top?top[0]+" "+top[1]+"%":"-"}</td></tr>`+
+        `<tr style="display:none"><td colspan="4" style="background:#fafbfc;padding:10px 14px"><div class="sub" style="margin:0 0 6px">${p.sources.length?`이 ${unit}의 유입 경로${p.srcNote?` (${p.srcNote})`:""}`:"유입 경로 기록 없음 (해당 기준일 조회 0)"}</div>${srcBars(p.sources,col)}</td></tr>`;
+    }).join("");
+    return `<details class="grpbox"${wi===0?" open":""}><summary><span>${w.label} <small style="color:var(--mute);font-weight:400">${unit} ${w.items.length}개</small></span><b>${fmt(tv)}</b></summary><table><tr><th>제목</th><th>업로드일</th><th class="r">누적 조회</th><th>주요 유입</th></tr>${rows}</table></details>`;
+  }).join("");
+  const how = "매일 오후 5시~5시30분 통계 확인 후 data.js의 POSTS_REAL.blog에 반영";
+  return `<div class="row"><div class="card"><h3>${unit}별 조회수·유입 경로${isEx?'<span class="ex">예시</span>':""} <small>주차를 누르면 그 주의 ${unit} 목록, ${unit}을 누르면 유입 경로</small></h3>${html}
+    <div class="sub" style="margin-top:10px">${isEx?"아직 기록된 "+unit+"이 없어 예시를 보여드립니다. ":""}업데이트: ${how}.</div></div></div>`;
+}
+// ===== 네이버 블로그 (공개 정보 · collector/naver_blog.py가 social.js에 씀) =====
+//   글별 조회수·유입 경로는 블로그 주인 로그인이 있어야 보여서, 로그인 없이 보이는 방문자·이웃·공감·댓글로 표시
+function drawBlog(){
+  const S = SOCIAL.blog;
+  if(!S) return drawPending("blog");
+  const col = CFG.blog.color, H = S.history, F = H[H.length-1], B = H[0];
+  const today = S.updated.slice(0,10);
+  const D = S.visitors.filter(r=>r[0]<today).map(r=>({date:new Date(r[0]),v:r[1]}));   // 오늘은 진행 중이라 어제까지
+  const cur = D.slice(-days), prev = D.slice(0,D.length-cur.length).slice(-days), prevOk = prev.length===cur.length;
+  document.getElementById("updated").textContent = S.updated;
+  document.getElementById("period").textContent = cur.length ? `${md(cur[0].date)} ~ ${md(cur[cur.length-1].date)} (어제까지)` + (cur.length<days?` · 방문자는 ${md(D[0].date)}부터 기록됨`:"") : "";
+  const s0 = cur.length ? ymd(cur[0].date) : today, posted = S.posts.filter(p=>p.date.slice(0,10)>=s0 && p.date.slice(0,10)<today);
+  const best = cur.length ? cur.reduce((a,b)=>b.v>a.v?b:a) : null;
+  const card = (l,v,sub)=>`<div class="card kpi"><div class="label">${l}</div><div class="num">${v}</div>${sub}</div>`;
+  const kpis =
+    card("방문자 수", fmt(sum(cur,f=>f.v)), prevOk && sum(prev,f=>f.v)<50 ? `<div class="na">직전 ${days}일 ${fmt(sum(prev,f=>f.v))}명</div>` : delta(sum(cur,f=>f.v),sum(prev,f=>f.v),prevOk)) +
+    card("하루 평균 방문자", fmt(avg(cur,f=>f.v)), `<div class="na">${best?`최고 ${md(best.date)} ${fmt(best.v)}명`:"기록 쌓이는 중"}</div>`) +
+    card("이웃 수", fmt(F[1]), H.length>1 ? `<div class="${F[1]>=B[1]?"up":"down"}">${dash(B[0])} 이후 ${sgn(F[1]-B[1])}</div>` : `<div class="na">${dash(F[0])} 첫 기록</div>`) +
+    card("올린 글", `${posted.length}개`, `<div class="na">기간 중</div>`) +
+    card("공감·댓글", fmt(sum(posted,p=>(p.likes||0)+(p.comments||0))), `<div class="na">기간 중 올린 글 누적</div>`);
+  const cols = `<th>제목</th><th>게시일</th><th>카테고리</th><th class="r">공감</th><th class="r">댓글</th><th class="r">공유</th>`;
+  const row = p=>`<tr><td class="t"><a href="${p.url}" target="_blank">${p.title}</a></td><td>${p.date.slice(0,10).replaceAll("-",".")}</td><td>${p.category||""}</td>
+    <td class="r">${nz(p.likes)}</td><td class="r">${nz(p.comments)}</td><td class="r">${nz(p.shares)}</td></tr>`;
+  document.getElementById("view").innerHTML = `
+    <div class="row kpis">${kpis}</div>
+    <div class="row"><div class="card"><h3>일별 방문자 <small>선택 기간 · 블로그 방문자 수(네이버 공개 카운터)</small></h3><div class="chart"><canvas id="c1"></canvas></div></div></div>
+    <div class="row"><div class="card"><h3>최근 글 반응 <small>최근 ${S.posts.length}개 · 제목을 누르면 글로 이동 · 공감·댓글은 올린 날부터 누적</small></h3><div class="scroll"><table><tr>${cols}</tr>${S.posts.map(row).join("")}</table></div></div></div>
+    <div class="sub" style="margin-top:8px">블로그 <a href="${S.url}" target="_blank">${S.name} (${S.account})</a> · 네이버 공개 정보에서 자동으로 가져온 숫자이며, ${S.updated} 기준입니다.
+      글별 조회수와 유입 경로는 블로그 주인 로그인으로만 볼 수 있어 공감·댓글·공유로 표시합니다. 누적 방문자 ${fmt(F[2])}명.</div>`;
+  charts.push(new Chart(document.getElementById("c1"),{type:"line",data:{labels:cur.map(f=>md(f.date)),datasets:[
+    {label:"방문자",data:cur.map(f=>f.v),borderColor:col,backgroundColor:col+"22",fill:true,tension:.3,pointRadius:3}]},
+    options:{maintainAspectRatio:false,scales:{y:{beginAtZero:true}}}}));
+}
+// 아직 연결 안 한 채널 (교육팀 계정을 연결하면 social.js에 숫자가 생기고 원래 화면으로 바뀜)
+function drawPending(k){
+  document.getElementById("period").textContent = "";
+  document.getElementById("view").innerHTML = `<div class="row"><div class="card" style="text-align:center;padding:48px 20px">
+    <h3 style="justify-content:center">${CFG[k].name} 계정 연결 준비 중</h3>
+    <div class="sub" style="margin-top:10px">교육팀 ${CFG[k].name} 계정을 연결하면 이 탭에 성과 숫자가 표시됩니다.</div></div></div>`;
+}
+// ===== 링크·가입 전환 (블로그 배너 + 유튜브 설명란에 같이 쓰는 vo.la 짧은 링크 → 신청·가입) =====
+const ymd = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const SAMPLE_LINKS = (()=>{
+  const r = rng(33);
+  const mk = (start, end, base, cr) => {
+    const c=[], s=[];
+    makeDays(start, end).forEach((d,i)=>{
+      const v = Math.round(base*Math.exp(-i/7)*(.7+r()*.6)) + Math.round(r()*2);
+      c.push([ymd(d), v]); s.push([ymd(d), Math.round(v*cr*(.4+r()*1.2))]);
+    });
+    return {c, s};
+  };
+  const a = mk("2026-10-27","2026-11-09",30,.06), b = mk("2026-10-27","2026-11-09",24,.12), e = mk("2026-10-30","2026-11-09",34,.1);
+  const vid = [{title:"(예시) 부동산이즈 가맹 소개", uploaded:"2026-10-27", views:4120}];
+  return [
+    {name:"(예시) 부동산이즈 가맹신청", site:"부동산이즈", goal:"가맹 상담 신청", color:"#2f5bea", short:"https://vo.la/예시1",
+     postViews:1890, videos:vid, clicks:a.c, byChannel:{"네이버 블로그":180,"유튜브":95,"기타·직접":22}, signups:a.s},
+    {name:"(예시) 부동산이즈 창업설명회", site:"부동산이즈", goal:"설명회 신청", color:"#8b5cf6", short:"https://vo.la/예시2",
+     postViews:1890, videos:vid, clicks:b.c, byChannel:{"네이버 블로그":140,"유튜브":70,"기타·직접":18}, signups:b.s},
+    {name:"(예시) 부동산이지 홈페이지", site:"부동산이지", goal:"회원가입", color:"#f59e0b", short:"https://vo.la/예시3",
+     postViews:1890, videos:vid, clicks:e.c, byChannel:{"네이버 블로그":120,"유튜브":110,"기타·직접":25}, signups:e.s}
+  ];
+})();
+const CH_COLOR = {"네이버 블로그":"#03a94d","유튜브":"#e03131","기타·직접":"#94a3b8"};
+// 링크를 넣은 블로그 글(posts: 업로드일)은 POSTS_REAL.blog에서 조회수를 가져옴
+const linkPosts = l => (POSTS_REAL.blog||[]).filter(p=>(l.posts||[]).includes(p.date));
+const blogViews = l => l.posts ? sum(linkPosts(l),p=>p.views) : l.postViews||0;
+const ytViews = l => sum(l.videos||[],v=>v.views||0);
+function linkWhere(l){
+  const n = (l.posts||[]).length, ps = linkPosts(l), v = (l.videos||[]).length;
+  const blog = !l.posts ? "블로그 글 (예시)"
+    : n ? `블로그 글 ${n}개 (${ps[0]?ps[0].title:l.posts[0].slice(5).replace("-","/")+" 글"}${n>1?` 외 ${n-1}개`:""})` : "블로그 글 없음";
+  return `${blog} · ${v ? `유튜브 영상 ${v}개` : "유튜브 업로드 전"}`;
+}
+const shortLink = l => l.short ? `<a href="${l.short}" target="_blank">${l.short.replace(/^https?:\/\//,"")}</a>` : `<span class="na">주소 입력 전</span>`;
+function chSplit(l){
+  const b = l.byChannel;
+  if(!b) return `<div class="sub" style="margin-top:6px">채널별 클릭: 유입 경로 기록 전 (지금은 블로그·유튜브 합계)</div>`;
+  const t = sum(Object.values(b),x=>x) || 1, c = k => CH_COLOR[k]||"#cbd5e1";
+  const seg = Object.entries(b).map(([k,v])=>`<i style="width:${v/t*100}%;background:${c(k)}"></i>`).join("");
+  const leg = Object.entries(b).map(([k,v])=>`<span class="mini" style="width:8px;background:${c(k)}"></span>${k} ${fmt(v)} (${(v/t*100).toFixed(0)}%)`).join(" &nbsp; ");
+  return `<div class="sub" style="margin:8px 0 4px">채널별 클릭 (누적)</div><div class="bar2" style="display:flex">${seg}</div><div class="sub" style="margin-top:4px">${leg}</div>`;
+}
+function drawLinks(){
+  const isEx = !LINKS_REAL.length, L = isEx ? SAMPLE_LINKS : LINKS_REAL;
+  const dates = [...new Set(L.flatMap(l=>l.clicks.map(c=>c[0])))].sort();
+  const noClicks = !dates.length;
+  if(noClicks) dates.push(ymd(new Date()));
+  const endD = new Date(dates[dates.length-1]), startD = new Date(endD); startD.setDate(startD.getDate()-days+1);
+  const prevD = new Date(startD); prevD.setDate(prevD.getDate()-days);
+  const inR = ds => { const d=new Date(ds); return d>=startD && d<=endD; };
+  const inP = ds => { const d=new Date(ds); return d>=prevD && d<startD; };
+  const tally = (arr,f) => arr ? sum(arr.filter(x=>f(x[0])),x=>x[1]) : null;
+  const all = () => true;
+  const first = new Date(dates[0]);
+  const prevOk = first <= prevD;
+  const shownStart = first > startD ? first : startD;
+  document.getElementById("period").textContent = noClicks ? "아직 클릭 기록 없음 (vo.la 클릭 수를 옮겨 적으면 집계 시작)"
+    : `${md(shownStart)} ~ ${md(endD)}` + (first>startD?` (첫 클릭 기록 ${md(first)}부터)`:"");
+  document.getElementById("updated").textContent = ymd(endD);
+
+  const per = L.map(l=>({l,
+    c: tally(l.clicks,inR), s: tally(l.signups,inR),
+    cp: tally(l.clicks,inP), sp: tally(l.signups,inP),
+    cAll: tally(l.clicks,all), sAll: tally(l.signups,all)}));
+  const measured = per.filter(p=>p.s!==null);
+  const C = sum(per,p=>p.c), Cp = sum(per,p=>p.cp);
+  const S = measured.length ? sum(measured,p=>p.s) : null, Sp = measured.length ? sum(measured,p=>p.sp) : null;
+  const Cm = sum(measured,p=>p.c);
+  // 한 글·영상에 링크가 여러 개 들어가므로 조회수는 글·영상 단위로 한 번만 합산
+  const postSet = (POSTS_REAL.blog||[]).filter(p=>L.some(l=>(l.posts||[]).includes(p.date)));
+  const vidMap = new Map(); L.forEach(l=>(l.videos||[]).forEach(v=>vidMap.set(v.title,v.views||0)));
+  const views = (isEx ? Math.max(...L.map(blogViews)) : sum(postSet,p=>p.views)) + sum([...vidMap.values()],x=>x);
+  const cAllTot = sum(per,p=>p.cAll);
+  const pct = (a,b) => b ? (a/b*100).toFixed(1)+"%" : "-";
+  const card = (l,v,sub)=>`<div class="card kpi"><div class="label">${l}</div><div class="num">${v}</div>${sub}</div>`;
+  const kpis =
+    card("링크 클릭 수", fmt(C), delta(C,Cp,prevOk)) +
+    card("신청·가입", S===null?"측정 전":fmt(S), S===null?`<div class="na">구글시트 집계 연결 필요</div>`:delta(S,Sp,prevOk)) +
+    card("전환율", S===null?"-":pct(S,Cm), `<div class="na">클릭한 사람 중 신청·가입</div>`) +
+    card("글·영상 → 링크 클릭률", views?pct(cAllTot,views):"-", `<div class="na">링크 넣은 글·영상 누적 조회 대비</div>`);
+
+  const linkCards = per.map(p=>{
+    const l=p.l, lv=blogViews(l)+ytViews(l), top=Math.max(lv,p.cAll,1);
+    const steps = [["글·영상 조회",lv],["링크 클릭",p.cAll],[l.goal,p.sAll]];
+    const bars = steps.map(([lab,v],i)=>{
+      if(v===null) return `<div class="bar" style="background:#cbd5e1;width:40%">${lab} 측정 전</div>`;
+      const conv = i && steps[i-1][1] ? ` (${(v/steps[i-1][1]*100).toFixed(1)}%)` : "";
+      return `<div class="bar" style="background:${l.color};opacity:${1-i*.22};width:${Math.max(v/top*100,30)}%">${lab} ${fmt(v)}${conv}</div>`;
+    }).join("");
+    return `<div class="card funnel"><h3><span class="mini" style="width:12px;background:${l.color}"></span>${l.name} <small>목표: ${l.goal}</small></h3>
+      <div class="sub" style="margin:0 0 6px">링크 ${shortLink(l)} · ${linkWhere(l)}</div>
+      ${bars}${chSplit(l)}
+      <div class="sub" style="margin-top:8px">누적 기준. 선택 기간에는 클릭 ${fmt(p.c)} · ${l.goal} ${p.s===null?"측정 전":fmt(p.s)}</div></div>`;
+  }).join("");
+
+  const rows = per.map(p=>`<tr><td><span class="mini" style="width:10px;background:${p.l.color}"></span>${p.l.name}</td><td>${p.l.goal}</td><td>${shortLink(p.l)}</td>
+    <td class="r">${fmt(p.c)}</td><td class="r">${p.s===null?"측정 전":fmt(p.s)}</td><td class="r">${p.s===null?"-":pct(p.s,p.c)}</td></tr>`).join("");
+
+  document.getElementById("view").innerHTML = `
+    <div class="row kpis">${kpis}</div>
+    <div class="row" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">${linkCards}</div>
+    <div class="row"><div class="card"><h3>일별 링크 클릭 <small>실선 = 클릭(블로그·유튜브 합계) · 막대 = 신청·가입</small></h3><div class="chart"><canvas id="c1"></canvas></div></div></div>
+    <div class="row"><div class="card"><h3>링크별 성과 <small>선택 기간 기준</small>${isEx?'<span class="ex">예시</span>':""}</h3>
+      <table><tr><th>링크</th><th>목표</th><th>짧은 주소</th><th class="r">클릭</th><th class="r">신청·가입</th><th class="r">전환율</th></tr>${rows}</table></div></div>
+    <div class="sub" style="margin-top:8px">같은 링크를 네이버 블로그 글 속 배너와 유튜브 설명란에 함께 쓰므로, 클릭 수는 두 채널 합계입니다. 채널별 비중은 vo.la의 유입 경로로 나눕니다.
+      클릭 수는 vo.la, 신청·가입 수는 신청·가입 구글시트, 글 조회수는 '네이버 블로그' 탭의 글별 누적 조회, 영상 조회수는 유튜브 스튜디오에서 가져옵니다.
+      같은 사람이 여러 번 누르거나 자동 프로그램이 누른 클릭도 섞일 수 있어 대략적인 수치입니다. ${isEx?"아직 기록된 링크가 없어 예시를 보여드립니다. ":""}업데이트: data.js의 LINKS_REAL에 반영.</div>`;
+
+  const labels=[], keys=[];
+  for(let d=new Date(shownStart); d<=endD; d.setDate(d.getDate()+1)){ labels.push(md(d)); keys.push(ymd(d)); }
+  const val = (arr,k) => { if(!arr) return null; const f=arr.find(x=>x[0]===k); return f?f[1]:0; };
+  const ds = [];
+  per.forEach(p=>{
+    ds.push({type:"line",label:`${p.l.name} 클릭`,data:keys.map(k=>val(p.l.clicks,k)),borderColor:p.l.color,backgroundColor:p.l.color+"22",tension:.3,pointRadius:3});
+    if(p.l.signups) ds.push({type:"bar",label:`${p.l.name} ${p.l.goal}`,data:keys.map(k=>val(p.l.signups,k)),backgroundColor:p.l.color+"88"});
+  });
+  charts.push(new Chart(document.getElementById("c1"),{type:"bar",data:{labels,datasets:ds},options:{maintainAspectRatio:false,scales:{y:{beginAtZero:true}}}}));
+}
+// ===== 유튜브: 영상 등록 일정표 + 영상별 결과 (네오비TV 채널 중 우리 영상만) =====
+const ST_COLOR = {"업로드 완료":"#16a34a","비공개 업로드":"#7c3aed","예약 공개":"#0891b2","제작 완료":"#2f5bea","제작 중":"#f59e0b","기획 중":"#94a3b8","지연":"#dc2626"};
+const TODAY = ymd(new Date());
+const ytStatus = v => v.status!=="업로드 완료" && v.plan && v.plan<TODAY ? "지연" : v.status;
+// 맨 아래 줄이 현재값. 공개 페이지로만 확인해 비어 있는(null) 칸은 그 전 스튜디오 확인값을 이어서 씀
+const ytNow = id => { const r=YT.results[id]; if(!r || !r.log.length) return null;
+  return r.log[r.log.length-1].map((v,i)=>{ if(v!=null) return v; for(let j=r.log.length-2;j>=0;j--) if(r.log[j][i]!=null) return r.log[j][i]; return null; }); };
+const mmss = s => `${Math.floor(s/60)}:${String(Math.round(s%60)).padStart(2,"0")}`;
+const dt = s => new Date(s.replace(" ","T"));
+const md2 = s => s ? s.slice(5,10).replace("-","/") : "";
+function since(pub, at){
+  const h = (dt(at)-dt(pub))/36e5;
+  return h<1 ? `${Math.round(h*60)}분` : h<48 ? `${Math.round(h)}시간` : `${Math.round(h/24)}일`;
+}
+// 네오비TV 최근 영상과 비교 — 기간 안에 올라온 채널 영상 TOP 5 + 우리 영상 순위
+let cmpPer = "2w", ytWeek = null;
+const CMP_PER = {"2w":["최근 2주",d=>d.setDate(d.getDate()-14)],"1m":["최근 1달",d=>d.setMonth(d.getMonth()-1)],"3m":["최근 3개월",d=>d.setMonth(d.getMonth()-3)]};
+function cmpBox(type, ours){
+  const C = YT.compare, from = new Date(C.checked.slice(0,10)); CMP_PER[cmpPer][1](from);
+  const f = ymd(from), cut = C.checked.slice(0,10);
+  const ch = C[type==="롱폼"?"long":"shorts"].filter(x=>x[0]>=f).map(x=>({d:x[0],v:x[1],t:x[2],ctr:x[3],avp:x[4]}));
+  const me = ours.filter(x=>x.v.type===type && x.v.uploaded>=f).map(x=>({d:x.v.uploaded,v:x.n[1],t:x.v.title,ctr:x.n[4],avp:x.n[6],id:x.v.id,me:1}));
+  const all = ch.concat(me).sort((a,b)=>b.v-a.v); all.forEach((x,i)=>x.rk=i+1);
+  const top = all.filter(x=>!x.me).slice(0,5), show = top.concat(all.filter(x=>x.me)).sort((a,b)=>a.rk-b.rk);
+  const age = d => Math.round((new Date(cut)-new Date(d))/864e5);
+  const pc = n => n==null ? '<span class="na">-</span>' : n.toFixed(1)+"%";
+  const rows = show.map((x,i)=>{
+    const gap = i>0 && x.rk-show[i-1].rk>1 ? `<tr><td colspan="6" class="na" style="text-align:center">⋯ ${x.rk-show[i-1].rk-1}개 ⋯</td></tr>` : "";
+    const t = x.me ? `<b><a href="https://youtu.be/${x.id}" target="_blank">${x.t}</a></b> <span class="pill" style="background:${CFG.yt.color}">우리 영상</span>` : x.t;
+    return gap+`<tr${x.me?` style="background:#fff1f1"`:""}><td><b>${x.rk}위</b></td><td class="t">${t}</td><td>${md2(x.d)} <span class="na">(${age(x.d)}일째)</span></td>
+      <td class="r">${fmt(x.v)}</td><td class="r">${pc(x.ctr)}</td><td class="r">${pc(x.avp)}</td></tr>`;
+  }).join("");
+  const mean = (a,k) => { const b=a.filter(x=>x[k]!=null); return b.length ? sum(b,x=>x[k])/b.length : null; };
+  const t5 = {v:mean(top,"v"), ctr:mean(top,"ctr"), avp:mean(top,"avp")};
+  const vs = (lab,m,t,u) => m==null||t==null ? "" : `<div>${lab}<b>${u(m)} <span class="${m>=t?"up":"down"}">${m>=t?"▲":"▼"} TOP5 평균 ${u(t)}</span></b></div>`;
+  const summ = me.length ? `<div class="stats">${me.map(m=>vs("우리 조회수",m.v,t5.v,fmt)+vs("우리 노출 클릭률",m.ctr,t5.ctr,n=>n.toFixed(1)+"%")+vs("우리 평균 시청률",m.avp,t5.avp,n=>Math.round(n)+"%")).join("")}</div>`
+    : `<div class="sub" style="margin:0 0 8px">이 기간에 공개된 우리 ${type}이 아직 없습니다.</div>`;
+  return `<div class="card"><h3>${type} <small>${md2(f)} ~ ${md2(cut)} 채널에 올라온 ${type} ${all.length}개 중 조회수 순</small></h3>${summ}
+    <div class="scroll"><table><tr><th>순위</th><th>제목</th><th>게시일</th><th class="r">조회수</th><th class="r">노출 클릭률</th><th class="r">평균 시청률</th></tr>${rows}</table></div></div>`;
+}
+function drawYT(){
+  const col = CFG.yt.color, S = YT.schedule;
+  const up = S.filter(v=>v.status==="업로드 완료");
+  const now = up.map(v=>({v, r:YT.results[v.id], n:ytNow(v.id)})).filter(x=>x.n);
+  const last = now.map(x=>x.n[0]).sort().pop();
+  document.getElementById("updated").textContent = last || "-";
+  document.getElementById("period").textContent = `${YT.channel} 채널에 올린 우리 영상만 집계 · 게시 이후 누적`;
+  const V = sum(now,x=>x.n[1]), H = sum(now,x=>x.n[2]), I = sum(now,x=>x.n[3]);
+  const ctr = I ? sum(now,x=>x.n[3]*x.n[4]/100)/I*100 : null;
+  const late = S.filter(v=>ytStatus(v)==="지연").length, ready = S.filter(v=>v.status==="제작 완료"||v.status==="비공개 업로드"||v.status==="예약 공개").length;
+  const card = (l,v,sub)=>`<div class="card kpi"><div class="label">${l}</div><div class="num">${v}</div><div class="na">${sub}</div></div>`;
+  const kpis =
+    // 교수님 요청(2026-11-28): 업로드한 영상을 롱폼·쇼츠로 구분
+    card("업로드한 영상", `<span style="font-size:22px;line-height:1.35">롱폼 ${up.filter(v=>v.type==="롱폼").length}개<br>쇼츠 ${up.filter(v=>v.type==="쇼츠").length}개</span>`, `합계 ${up.length}개${ready?` · 업로드 대기 ${ready}개`:""}${late?` · <b style="color:#dc2626">지연 ${late}개</b>`:""}`) +
+    card("누적 조회수", fmt(V), "우리 영상 합계") +
+    card("시청 시간", `${H.toFixed(1)}시간`, "우리 영상 합계") +
+    card("노출 클릭률", ctr===null?"-":ctr.toFixed(1)+"%", "우리 영상 · 썸네일을 보고 누른 비율") +
+    card("평균 시청률", now.some(x=>x.n[6]!=null)?Math.round(avg(now.filter(x=>x.n[6]!=null),x=>x.n[6]))+"%":"-", "우리 영상 · 영상 길이 대비 본 비율") +
+    card("구독자 증가", sgn(sum(now,x=>x.n[9])), "우리 영상을 보고 구독");
+
+  // 일정표: 예정일 칸 없음, 브랜드는 이지/이즈, 숫자가 없으면 빈칸 대신 '통계 안잡힘 (사유)' (2026-11-28 사용자 지시)
+  const row = v=>{
+    const st = ytStatus(v), n = v.id ? ytNow(v.id) : null, r = n ? YT.results[v.id] : null;
+    const title = v.id ? `<a href="https://youtu.be/${v.id}" target="_blank">${v.title}</a>` : v.title;
+    const why = r && new Date()-dt(r.published) < 48*36e5 ? "1~2일 뒤 집계" : "스튜디오 확인 전";   // 스튜디오 상세는 이틀 늦게 집계됨
+    const na = () => `<span class="na">${n ? `통계 안잡힘<br>(${why})` : v.status==="예약 공개" ? "공개 전" : "업로드 전"}</span>`;
+    // 쇼츠는 노출 클릭률이 없어 '본 비율'(넘기지 않고 본 비율)을 대신 적음 — 주간보고 PDF와 같은 기준
+    const ctr = v.type==="쇼츠" ? (r && r.stayed!=null ? `본 비율 ${Math.round(r.stayed)}%` : na()) : (n && n[4]!=null ? n[4].toFixed(1)+"%" : na());
+    const watch = n && n[5]!=null ? mmss(n[5]) + (n[6]!=null ? ` (${Math.round(n[6])}%)` : "") : na();
+    return `<tr><td>${md2(v.uploaded)}</td><td>${v.brand.replace("부동산","")}</td>
+      <td class="t">${title}</td><td><span class="pill" style="background:${ST_COLOR[st]||"#94a3b8"}">${st}</span></td>
+      <td class="r">${n?fmt(n[1]):na()}</td><td class="r">${ctr}</td><td class="r">${watch}</td></tr>`;
+  };
+  // 롱폼·쇼츠를 박스로 나눠 표시
+  const schedBox = type=>{
+    // 업로드일이 정해지지 않은(미정) 영상은 표에서 뺌 (2026-11-28 사용자 지시)
+    const L = S.filter(v=>v.type===type && v.uploaded).sort((a,b)=>a.uploaded<b.uploaded?-1:1);
+    return `<div class="row"><div class="card"><h3>${type} <small>업로드 ${L.length}개 · 제목을 누르면 유튜브로 이동</small></h3>
+      <div class="scroll"><table><tr><th>업로드일</th><th>브랜드</th><th>제목</th><th>상태</th><th class="r">조회수</th><th class="r">${type==="쇼츠"?"본 비율":"노출 클릭률"}</th><th class="r">평균 시청</th></tr>${L.map(row).join("")}</table></div></div></div>`;
+  };
+
+  // 이번 주(월~일) 올린 영상 + 예약 영상 — 교수님이 그 주 목록을 바로 보시게 (2026-12-05 대표님 지시)
+  const mon = new Date(dt(TODAY)); mon.setDate(mon.getDate()-((mon.getDay()+6)%7));
+  const sun = new Date(mon); sun.setDate(mon.getDate()+6);
+  const wS = ymd(mon), wE = ymd(sun);
+  const thisWk = type => S.filter(v=>v.type===type && v.uploaded && v.uploaded>=wS && v.uploaded<=wE).sort((a,b)=>a.uploaded<b.uploaded?-1:1);
+  const wkBox = type => { const L = thisWk(type), rsv = L.filter(v=>v.status==="예약 공개").length;
+    return `<h4 style="margin:10px 0 4px">${type} ${L.length}개${rsv?` <small class="na">(공개 ${L.length-rsv} · 예약 ${rsv})</small>`:""}</h4>
+      <div class="scroll"><table><tr><th>업로드일</th><th>브랜드</th><th>제목</th><th>상태</th><th class="r">조회수</th><th class="r">${type==="쇼츠"?"본 비율":"노출 클릭률"}</th><th class="r">평균 시청</th></tr>${L.map(row).join("")||`<tr><td colspan="7" class="na">이번 주 ${type} 없음</td></tr>`}</table></div>`; };
+  const weekBox = `<div class="row"><div class="card"><h3>이번 주 영상 <small>${md2(wS)}(월) ~ ${md2(wE)}(일) · 공개한 영상과 예약해 둔 영상 · 제목을 누르면 유튜브로 이동</small></h3>${wkBox("롱폼")}${wkBox("쇼츠")}</div></div>`;
+
+  const results = now.map(({v,r,n},i)=>{
+    const tot = sum(r.sources,s=>s[1]) || 1;
+    const src = r.sources.slice().sort((a,b)=>b[1]-a[1]).map(([k,c])=>[k,c/tot*100]);
+    return `<details class="grpbox"${i===0?" open":""}><summary><span>${v.title}</span><b>${fmt(n[1])}회</b></summary>
+      <div class="sub" style="margin:2px 0 8px">게시 ${md2(r.published)} ${r.published.slice(11)} · 업로드 ${since(r.published,n[0])} 후 기준 (${md2(n[0])} ${n[0].slice(11)} 확인)</div>
+      <div class="stats"><div>조회수<b>${fmt(n[1])}</b></div><div>시청 시간<b>${nv(n[2],x=>x+"시간")}</b></div><div>노출수<b>${nv(n[3],fmt)}</b></div>
+        <div>노출 클릭률<b>${nv(n[4],x=>x+"%")}</b></div><div>평균 시청<b>${n[5]==null?"-":`${mmss(n[5])} (${n[6]}%)`}</b></div><div>좋아요<b>${nv(n[7],fmt)}</b></div>
+        <div>댓글<b>${nv(n[8],fmt)}</b></div><div>구독자 증가<b>${nv(n[9],sgn)}</b></div></div>${r.note?`<div class="sub" style="margin:0 0 8px">${r.note}</div>`:""}
+      ${r.sources.length?`<div class="sub" style="margin:0 0 2px">시청자가 영상을 찾은 경로</div>${srcBars(src,col)}`:""}</details>`;
+  }).join("") || `<div class="sub">아직 올라간 영상이 없습니다.</div>`;
+
+  // 일별 조회수 — 고른 주에 올라온 영상 전체의 하루 조회수 (2026-11-28 사용자 지시)
+  //   공개 페이지 누적 조회수(YT.results log, 매일 18시 자동)를 확인한 날끼리 뺀 값. 확인 안 한 날(주말)은 비우고 다음 확인일에 합쳐짐
+  //   게시일 이후에 처음 확인한 영상은 첫 확인일 값이 며칠치 합이라 그날은 비움
+  const daily = id => { const r = YT.results[id], byDay = new Map(); r.log.forEach(l=>byDay.set(l[0].slice(0,10),l[1]));
+    const days = [...byDay.keys()].sort(), out = new Map(); let prev = days[0]===r.published.slice(0,10) ? 0 : null;
+    days.forEach(d=>{ if(prev!=null) out.set(d,Math.max(0,byDay.get(d)-prev)); prev = byDay.get(d); }); return out; };
+  const wks = [...new Map(now.map(x=>{ const w=weekLabel(x.v.uploaded); return [w.key,w]; })).values()].sort((a,b)=>b.key-a.key);
+  if(!wks.some(w=>w.key===ytWeek)) ytWeek = wks.length ? wks[0].key : null;
+  const wkVids = now.filter(x=>weekLabel(x.v.uploaded).key===ytWeek).sort((a,b)=>a.v.uploaded<b.v.uploaded?-1:1);
+  const lastDay = last ? last.slice(0,10) : TODAY, wkDays = [];
+  for(let d=new Date(ytWeek||Date.now()); wkDays.length<14 && ymd(d)<=lastDay; d.setDate(d.getDate()+1)) wkDays.push(ymd(d));
+  const wkRange = wkDays.length ? `${md2(wkDays[0])} ~ ${md2(wkDays[wkDays.length-1])}` : "";
+
+  document.getElementById("view").innerHTML = `
+    <div class="row kpis">${kpis}</div>
+    ${wkVids.length?`<div class="row"><div class="card"><h3>일별 조회수 <small>그 주에 올라온 영상 ${wkVids.length}개 · 영상별 선, 점선은 합계 · ${wkRange}</small></h3>
+      <div class="controls" style="margin:4px 0 8px">${wks.map(w=>`<button class="${ytWeek===w.key?"on":""}" onclick="ytWeek=${w.key};draw()">${w.label} 업로드</button>`).join("")}</div>
+      <div class="chart"><canvas id="c0"></canvas></div>
+      <div class="sub" style="margin-top:6px">유튜브 공개 페이지 조회수를 매일 오후 6시 무렵 확인해 전날과 뺀 값입니다. 확인하지 못한 날은 비어 있고, 그 사이 조회수는 다음 확인일에 합쳐집니다. 게시하고 며칠 뒤에 처음 확인한 영상(예: 이지 사용가이드 01~06)은 그 전 조회수를 날짜별로 나눌 수 없어 다음 확인일부터 선이 그려집니다. 마지막 날은 확인 시각(${last?last.slice(11):"-"})까지입니다.</div></div></div>`:""}
+    ${weekBox}
+    <h3 style="font-size:16px;margin:24px 0 4px">영상 등록 일정표</h3>
+    <div class="sub" style="margin:0 0 12px">통계 안잡힘: 클릭률·평균 시청은 유튜브 스튜디오에서 공개 1~2일 뒤 집계되고, 스튜디오를 확인한 날 반영됩니다.</div>
+    ${schedBox("롱폼")}${schedBox("쇼츠")}
+    <div class="row"><div class="card"><h3>영상별 결과 <small>제목을 누르면 상세</small></h3>${results}</div></div>
+    <h3 style="font-size:16px;margin:24px 0 4px">${YT.channel} 최근 영상과 비교</h3>
+    <div class="controls" style="margin:8px 0 12px">${Object.entries(CMP_PER).map(([k,[l]])=>`<button class="${cmpPer===k?"on":""}" onclick="cmpPer='${k}';draw()">${l}</button>`).join("")}
+      <span class="period">기간 안에 채널에 올라온 영상 TOP 5와 우리 영상 · 우리 영상은 빨간 줄</span></div>
+    <div class="row">${cmpBox("롱폼",now)}</div><div class="row">${cmpBox("쇼츠",now)}</div>
+    <div class="sub">조회수는 올린 지 오래될수록 쌓이므로 '며칠째'를 함께 보세요. 노출 클릭률·평균 시청률은 기간과 상관없이 비교할 수 있는 숫자입니다. 쇼츠는 대부분 피드에서 바로 재생되어 클릭률보다 평균 시청률(100% 넘으면 반복 시청)이 중요합니다.<br>
+      ${YT.channel} 영상 조회수는 ${md2(YT.compare.checked)} ${YT.compare.checked.slice(11)} 스튜디오 콘텐츠 목록, 클릭률·시청률은 스튜디오 분석(${md2(YT.compare.statsTo)}까지 집계) 기준입니다.</div>
+    <div class="sub" style="margin-top:8px">${YT.channel} 채널 전체 숫자는 네오비 영상이 섞여 있어 빼고, 우리가 올린 영상만 집계합니다. 수치는 YouTube 스튜디오 동영상 분석에서 옮겨 적으며, 업데이트는 data.js의 YT에 반영합니다.</div>`;
+
+  const pal = [col,"#2f5bea","#f59e0b","#8b5cf6","#03a94d","#94a3b8"];
+  if(wkVids.length){
+    // 영상별 선 + 하루 합계 점선 (공개 전·확인 안 한 날은 비워 둠)
+    const per = wkVids.map(x=>{ const m=daily(x.v.id); return wkDays.map(d=>m.has(d)?m.get(d):null); });
+    const ds = wkVids.map((x,i)=>({label:`${x.v.brand.replace("부동산","")} ${x.v.type} · ${x.v.title.slice(0,20)}`,data:per[i],borderColor:pal[i%pal.length],backgroundColor:pal[i%pal.length]+"22",tension:.3,spanGaps:true,pointRadius:3}));
+    ds.push({label:"합계",data:wkDays.map((d,j)=>per.some(p=>p[j]!=null)?sum(per,p=>p[j]||0):null),borderColor:"#94a3b8",borderDash:[5,4],tension:.3,spanGaps:true,pointRadius:3});
+    charts.push(new Chart(document.getElementById("c0"),{type:"line",data:{labels:wkDays.map(dash),datasets:ds},
+      options:{maintainAspectRatio:false,scales:{y:{beginAtZero:true}},plugins:{tooltip:{mode:"index",intersect:false}}}}));
+  }
+}
+// ===== 인스타그램 (회사 계정, 메타 공식 통로 · collector/instagram.py가 social.js에 씀) =====
+const dash = s => s.slice(5,10).replace("-","/");
+const nz = x => x==null ? '<span class="na">-</span>' : fmt(x);
+function postWeeks(list, unit, cols, rowFn){
+  const weeks = new Map();
+  list.forEach(p=>{ const w=weekLabel(p.date.slice(0,10)); if(!weeks.has(w.key)) weeks.set(w.key,{label:w.label,items:[]}); weeks.get(w.key).items.push(p); });
+  return [...weeks.entries()].sort((a,b)=>b[0]-a[0]).map(([key,w],wi)=>`<details class="grpbox"${wi===0?" open":""}><summary><span>${w.label} <small style="color:var(--mute);font-weight:400">${unit} ${w.items.length}개</small></span><b>${fmt(sum(w.items,p=>p.views||0))}회</b></summary>
+    <div class="scroll"><table><tr>${cols}</tr>${w.items.map(rowFn).join("")}</table></div></details>`).join("");
+}
+function drawIG(){
+  const S = SOCIAL.ig, col = CFG.ig.color, H = S.history, F = H[H.length-1];
+  const D = S.daily.map(r=>({date:new Date(r[0]),reach:r[1],views:r[2],eng:r[3],act:r[4],newf:r[5]}));
+  const cur = D.slice(-days), prev = D.slice(0,D.length-cur.length).slice(-days), prevOk = prev.length===cur.length;
+  document.getElementById("updated").textContent = S.updated;
+  document.getElementById("period").textContent = `${md(cur[0].date)} ~ ${md(cur[cur.length-1].date)} (어제까지)` + (cur.length<days?` · 인스타는 최근 ${D.length}일치만 기록됨`:"");
+  const s0 = ymd(cur[0].date), posted = S.posts.filter(p=>p.date.slice(0,10)>=s0);
+  const newf = sum(cur,f=>f.newf||0);
+  const card = (l,v,sub)=>`<div class="card kpi"><div class="label">${l}</div><div class="num">${v}</div>${sub}</div>`;
+  const kpis =
+    card("팔로워", fmt(F[1]), `<div class="na">기간 중 새 팔로워 +${fmt(newf)}</div>`) +
+    // 직전 기간이 거의 0이면 % 가 수천%로 튀므로 회수로 보여줌
+    card("조회수", fmt(sum(cur,f=>f.views)), prevOk && sum(prev,f=>f.views)<50 ? `<div class="na">직전 ${days}일 ${fmt(sum(prev,f=>f.views))}회</div>` : delta(sum(cur,f=>f.views),sum(prev,f=>f.views),prevOk)) +
+    card("하루 평균 도달", fmt(avg(cur,f=>f.reach)), `<div class="na">하루에 본 사람 수(중복 제외) 평균</div>`) +
+    card("반응", fmt(sum(cur,f=>f.act)), `<div class="na">좋아요·댓글·저장·공유 합계</div>`) +
+    card("올린 게시물", `${posted.length}개`, `<div class="na">기간 중 · 전체 ${fmt(F[3])}개</div>`);
+  const cols = `<th>내용 (첫 줄)</th><th>게시일</th><th>형식</th><th class="r">조회</th><th class="r">도달</th><th class="r">좋아요</th><th class="r">댓글</th><th class="r">저장</th><th class="r">공유</th>`;
+  const row = p=>`<tr><td class="t"><a href="${p.url}" target="_blank">${p.title}</a></td><td>${dash(p.date)}</td><td>${p.type}</td>
+    <td class="r">${nz(p.views)}</td><td class="r">${nz(p.reach)}</td><td class="r">${nz(p.likes)}</td><td class="r">${nz(p.comments)}</td><td class="r">${nz(p.saved)}</td><td class="r">${nz(p.shares)}</td></tr>`;
+  const best = S.posts.filter(p=>p.views!=null).sort((a,b)=>b.views-a.views).slice(0,5);
+  document.getElementById("view").innerHTML = `
+    <div class="row kpis">${kpis}</div>
+    <div class="row"><div class="card"><h3>일별 조회·도달 <small>선택 기간 · 한국 날짜 기준</small></h3><div class="chart"><canvas id="c1"></canvas></div></div></div>
+    <div class="row"><div class="card"><h3>게시물별 성과 <small>최근 ${S.posts.length}개 · 주차를 누르면 목록, 내용을 누르면 인스타로 이동</small></h3>${postWeeks(S.posts,"게시물",cols,row)}</div></div>
+    <div class="row"><div class="card"><h3>조회수 TOP 5 <small>최근 ${S.posts.length}개 게시물 중</small></h3><div class="scroll"><table><tr>${cols}</tr>${best.map(row).join("")}</table></div></div></div>
+    <div class="sub" style="margin-top:8px">계정 <a href="${S.url}" target="_blank">@${S.account}</a> · 인스타그램 공식 통계(읽기 전용 연결)에서 자동으로 가져온 숫자이며, ${S.updated} 기준입니다.
+      게시물 숫자는 올린 날부터 누적입니다. 새 팔로워는 인스타 기준 날짜(미국 시간)로 집계되어 하루 정도 어긋날 수 있습니다.</div>`;
+  charts.push(new Chart(document.getElementById("c1"),{type:"line",data:{labels:cur.map(f=>md(f.date)),datasets:[
+    {label:"조회수",data:cur.map(f=>f.views),borderColor:col,backgroundColor:col+"22",fill:true,tension:.3,pointRadius:3},
+    {label:"도달한 계정",data:cur.map(f=>f.reach),borderColor:"#94a3b8",borderDash:[5,4],tension:.3,pointRadius:3}]},options:{maintainAspectRatio:false,scales:{y:{beginAtZero:true}}}}));
+}
+// ===== 틱톡 (공개 프로필 · tools/tiktok_stats.py가 social.js에 씀) =====
+function drawTT(){
+  if(!SOCIAL.tt) return drawPending("tt");
+  const S = SOCIAL.tt, col = CFG.tt.color, H = S.history, F = H[H.length-1], B = H[0];
+  document.getElementById("updated").textContent = S.updated;
+  document.getElementById("period").textContent = H.length>1 ? `기록 시작 ${dash(B[0])} 이후 변화` : `${dash(F[0])} 첫 기록 · 다음 갱신부터 변화가 표시됩니다`;
+  const chg = (i)=> H.length>1 ? `<div class="${F[i]>=B[i]?"up":"down"}">${dash(B[0])} 이후 ${sgn(F[i]-B[i])}</div>` : `<div class="na">${dash(F[0])} 첫 기록</div>`;
+  const card = (l,v,sub)=>`<div class="card kpi"><div class="label">${l}</div><div class="num">${v}</div>${sub}</div>`;
+  const kpis = card("팔로워",fmt(F[1]),chg(1)) + card("받은 좋아요 합계",fmt(F[2]),chg(2)) + card("올린 영상",`${fmt(F[3])}개`,chg(3));
+  const V = S.videos||[];
+  const cols = `<th>내용 (첫 줄)</th><th>게시일</th><th class="r">조회</th><th class="r">좋아요</th><th class="r">댓글</th><th class="r">공유</th>`;
+  const row = v=>`<tr><td class="t"><a href="${v.url}" target="_blank">${v.title}</a></td><td>${dash(v.date)}</td><td class="r">${nz(v.views)}</td><td class="r">${nz(v.likes)}</td><td class="r">${nz(v.comments)}</td><td class="r">${nz(v.shares)}</td></tr>`;
+  const vids = V.length ? postWeeks(V,"영상",cols,row) + `<div class="sub" style="margin-top:8px">영상별 숫자 ${S.videosChecked} 확인</div>`
+    : `<div class="sub">영상별 숫자가 아직 없습니다. 틱톡 공식 연결(tools/tiktok_auth.py) 후 자동으로 채워집니다.</div>`;
+  document.getElementById("view").innerHTML = `
+    <div class="row kpis">${kpis}</div>
+    ${V.length?`<div class="row"><div class="card"><h3>영상별 조회수 <small>게시일 순 · 최근 ${V.length}개 · 점선은 평균</small></h3><div class="chart"><canvas id="c0"></canvas></div></div></div>`:""}
+    ${H.length>1?`<div class="row"><div class="card"><h3>팔로워 추이 <small>갱신할 때마다 한 점</small></h3><div class="chart"><canvas id="c1"></canvas></div></div></div>`:""}
+    <div class="row"><div class="card"><h3>영상별 성과</h3>${vids}</div></div>
+    <div class="sub" style="margin-top:8px">계정 <a href="${S.url}" target="_blank">@${S.account}</a> · 틱톡 ${S.source||"공개 프로필"}에서 자동으로 가져온 숫자이며, ${S.updated} 기준입니다. 매일 오후 6시 무렵 자동으로 갱신됩니다.</div>`;
+  if(V.length){
+    const asc = V.slice().sort((a,b)=>a.date<b.date?-1:1), mean = avg(asc,v=>v.views||0);
+    charts.push(new Chart(document.getElementById("c0"),{type:"line",data:{labels:asc.map(v=>dash(v.date)),datasets:[
+      {label:"조회수",data:asc.map(v=>v.views),borderColor:col,backgroundColor:col+"22",fill:true,tension:.3,pointRadius:3},
+      {label:"평균 "+fmt(mean),data:asc.map(()=>mean),borderColor:"#94a3b8",borderDash:[5,4],pointRadius:0}]},
+      options:{maintainAspectRatio:false,scales:{y:{beginAtZero:true}}}}));
+  }
+  if(H.length>1) charts.push(new Chart(document.getElementById("c1"),{type:"line",data:{labels:H.map(h=>dash(h[0])),datasets:[
+    {label:"팔로워",data:H.map(h=>h[1]),borderColor:col,backgroundColor:col+"22",fill:true,tension:.3,pointRadius:3}]},options:{maintainAspectRatio:false}}));
+}
+// ===== 스레드 (회사 계정, 메타 공식 통로 · collector/threads.py가 social.js에 씀) =====
+function drawTH(){
+  const S = SOCIAL.th, col = CFG.th.color, H = S.history, F = H[H.length-1], B = H[0];
+  const D = S.daily.map(r=>({date:new Date(r[0]),pv:r[1]}));
+  // 기간은 갱신일 기준 '어제까지'로 고정 — 프로필 방문은 메타가 하루 늦게 주므로 마지막 집계일을 따로 적음 (글 수·기간 표시가 어긋나지 않게)
+  const end = new Date(S.updated.slice(0,10)); end.setDate(end.getDate()-1);
+  const start = new Date(end); start.setDate(start.getDate()-days+1);
+  // 프로필 방문은 자기 마지막 집계일까지 같은 일수끼리 비교 (어제까지 칸에 맞추면 날 수가 달라져 비교가 틀어짐)
+  const cur = D.slice(-days), prev = D.slice(0,D.length-cur.length).slice(-days), prevOk = prev.length===cur.length;
+  const lastPv = D.length ? D[D.length-1].date : end, first = D.length && D[0].date>start ? D[0].date : start;
+  document.getElementById("updated").textContent = S.updated;
+  document.getElementById("period").textContent = `${md(first)} ~ ${md(end)} (어제까지)` + (first>start?" · 스레드 기록 시작일부터":"") + (lastPv<end?` · 프로필 방문은 ${md(lastPv)}까지 집계`:"");
+  const posted = S.posts.filter(p=>{ const d=p.date.slice(0,10); return d>=ymd(start) && d<=ymd(end); });
+  const react = p => (p.likes||0)+(p.replies||0)+(p.reposts||0)+(p.quotes||0)+(p.shares||0);
+  const card = (l,v,sub)=>`<div class="card kpi"><div class="label">${l}</div><div class="num">${v}</div>${sub}</div>`;
+  const kpis =
+    card("팔로워", fmt(F[1]), H.length>1 ? `<div class="${F[1]>=B[1]?"up":"down"}">${dash(B[0])} 이후 ${sgn(F[1]-B[1])}</div>` : `<div class="na">${dash(F[0])} 첫 기록</div>`) +
+    card("올린 글", `${posted.length}개`, `<div class="na">기간 중 · 최근 ${S.posts.length}개까지 집계</div>`) +
+    card("글 조회수", fmt(sum(posted,p=>p.views||0)), `<div class="na">기간 중 올린 글의 누적 조회</div>`) +
+    card("반응", fmt(sum(posted,react)), `<div class="na">좋아요·답글·리포스트·인용·공유</div>`) +
+    card("프로필 방문", fmt(sum(cur,f=>f.pv)), prevOk && sum(prev,f=>f.pv)<50 ? `<div class="na">직전 ${days}일 ${fmt(sum(prev,f=>f.pv))}회</div>` : delta(sum(cur,f=>f.pv),sum(prev,f=>f.pv),prevOk));
+  const cols = `<th>내용 (첫 줄)</th><th>게시일</th><th class="r">조회</th><th class="r">좋아요</th><th class="r">답글</th><th class="r">리포스트</th><th class="r">인용</th><th class="r">공유</th>`;
+  const row = p=>`<tr><td class="t"><a href="${p.url}" target="_blank">${p.title}</a></td><td>${dash(p.date)} ${p.date.slice(11)}</td>
+    <td class="r">${nz(p.views)}</td><td class="r">${nz(p.likes)}</td><td class="r">${nz(p.replies)}</td><td class="r">${nz(p.reposts)}</td><td class="r">${nz(p.quotes)}</td><td class="r">${nz(p.shares)}</td></tr>`;
+  const best = S.posts.filter(p=>p.views!=null).sort((a,b)=>b.views-a.views).slice(0,5);
+  document.getElementById("view").innerHTML = `
+    <div class="row kpis">${kpis}</div>
+    <div class="row two">
+      <div class="card"><h3>글별 조회수 <small>게시 순 · 최근 ${S.posts.length}개 · 점선은 평균</small></h3><div class="chart"><canvas id="c0"></canvas></div></div>
+      <div class="card"><h3>일별 프로필 방문 <small>${cur.length?`${md(cur[0].date)} ~ ${md(lastPv)}`:"선택 기간"}</small></h3><div class="chart"><canvas id="c1"></canvas></div></div>
+    </div>
+    <div class="row"><div class="card"><h3>글별 성과 <small>주차를 누르면 목록, 내용을 누르면 스레드로 이동</small></h3>${postWeeks(S.posts,"글",cols,row)}</div></div>
+    <div class="row"><div class="card"><h3>조회수 TOP 5 <small>최근 ${S.posts.length}개 글 중</small></h3><div class="scroll"><table><tr>${cols}</tr>${best.map(row).join("")}</table></div></div></div>
+    <div class="sub" style="margin-top:8px">계정 <a href="${S.url}" target="_blank">@${S.account}</a> · 스레드 공식 통계(자동 게시와 같은 연결)에서 자동으로 가져온 숫자이며, ${S.updated} 기준입니다.
+      글 숫자는 올린 날부터 누적입니다. 남의 글을 리포스트한 것은 우리 통계가 없어 빠집니다. 프로필 방문은 스레드 기준 날짜(미국 시간)로 집계되어 하루 정도 어긋날 수 있습니다.</div>`;
+  const asc = S.posts.slice().sort((a,b)=>a.date<b.date?-1:1), mean = avg(asc,p=>p.views||0);
+  charts.push(new Chart(document.getElementById("c0"),{type:"line",data:{labels:asc.map(p=>dash(p.date)),datasets:[
+    {label:"조회수",data:asc.map(p=>p.views),borderColor:col,backgroundColor:col+"22",fill:true,tension:.3,pointRadius:3},
+    {label:"평균 "+fmt(mean),data:asc.map(()=>mean),borderColor:"#94a3b8",borderDash:[5,4],pointRadius:0}]},
+    options:{maintainAspectRatio:false,scales:{y:{beginAtZero:true}},plugins:{tooltip:{callbacks:{title:c=>asc[c[0].dataIndex].title}}}}}));
+  charts.push(new Chart(document.getElementById("c1"),{type:"line",data:{labels:cur.map(f=>md(f.date)),datasets:[
+    {label:"프로필 방문",data:cur.map(f=>f.pv),borderColor:col,backgroundColor:col+"22",fill:true,tension:.3,pointRadius:3}]},
+    options:{maintainAspectRatio:false,scales:{y:{beginAtZero:true}}}}));
+}
+// ===== 네이버 클립 (클립 크리에이터 스튜디오 · tools/naver_clip_stats.py가 social.js에 씀) =====
+function drawCLIP(){
+  if(!SOCIAL.clip) return drawPending("clip");
+  const S = SOCIAL.clip, col = CFG.clip.color, H = S.history, F = H[H.length-1], B = H[0];
+  const D = S.daily.map(r=>({date:new Date(r[0]),plays:r[1]}));
+  const cur = D.slice(-days), prev = D.slice(0,D.length-cur.length).slice(-days), prevOk = prev.length===cur.length;
+  document.getElementById("updated").textContent = S.updated;
+  document.getElementById("period").textContent = `${md(cur[0].date)} ~ ${md(cur[cur.length-1].date)} (어제까지)` + (cur.length<days?` · 첫 클립을 올린 ${md(D[0].date)}부터 기록됨`:"");
+  const s0 = ymd(cur[0].date), s1 = ymd(cur[cur.length-1].date), posted = S.clips.filter(c=>c.date.slice(0,10)>=s0 && c.date.slice(0,10)<=s1);
+  const best = cur.reduce((a,b)=>b.plays>a.plays?b:a);
+  const card = (l,v,sub)=>`<div class="card kpi"><div class="label">${l}</div><div class="num">${v}</div>${sub}</div>`;
+  const kpis =
+    card("재생수", fmt(sum(cur,f=>f.plays)), prevOk && sum(prev,f=>f.plays)<50 ? `<div class="na">직전 ${days}일 ${fmt(sum(prev,f=>f.plays))}회</div>` : delta(sum(cur,f=>f.plays),sum(prev,f=>f.plays),prevOk)) +
+    card("하루 평균 재생", fmt(avg(cur,f=>f.plays)), `<div class="na">최고 ${md(best.date)} ${fmt(best.plays)}회</div>`) +
+    card("올린 클립", `${posted.length}개`, `<div class="na">기간 중 · 전체 ${fmt(S.clips.length)}개</div>`) +
+    card("팔로워", fmt(F[1]), H.length>1 ? `<div class="${F[1]>=B[1]?"up":"down"}">${dash(B[0])} 이후 ${sgn(F[1]-B[1])}</div>` : `<div class="na">${dash(F[0])} 첫 기록</div>`) +
+    card("받은 좋아요", fmt(sum(S.clips,c=>c.likes||0)), `<div class="na">전체 클립 누적</div>`);
+  const cols = `<th>내용 (첫 줄)</th><th>게시일</th><th class="r">길이</th><th class="r">누적 재생</th><th class="r">좋아요</th>`;
+  const row = c=>`<tr><td class="t"><a href="${S.url}" target="_blank">${c.title}</a>${c.public?"":' <span class="pill" style="background:#94a3b8">비공개</span>'}</td><td>${dash(c.date)} ${c.date.slice(11)}</td>
+    <td class="r">${c.sec}초</td><td class="r">${nz(c.views)}</td><td class="r">${nz(c.likes)}</td></tr>`;
+  const ageTot = sum(S.ages,a=>a[1]) || 1;
+  document.getElementById("view").innerHTML = `
+    <div class="row kpis">${kpis}</div>
+    <div class="row"><div class="card"><h3>일별 재생수 <small>선택 기간 · 채널 전체 클립 합계</small></h3><div class="chart"><canvas id="c1"></canvas></div></div></div>
+    <div class="row two">
+      <div class="card"><h3>유입 경로 <small>${S.weekLabel} 재생 기준</small></h3>${srcBars(S.sources.map(s=>[s[0],s[2]]),col)}</div>
+      <div class="card"><h3>본 사람 연령대 <small>${S.weekLabel} 재생 기준</small></h3>${srcBars(S.ages.map(a=>[a[0],a[1]/ageTot*100]),col)}</div>
+    </div>
+    <div class="row"><div class="card"><h3>클립별 성과 <small>주차를 누르면 목록 · 내용을 누르면 클립 채널로 이동</small></h3>${postWeeks(S.clips,"클립",cols,row)}</div></div>
+    <div class="sub" style="margin-top:8px">채널 <a href="${S.url}" target="_blank">${S.account}</a> · 네이버 클립 크리에이터 스튜디오에서 자동으로 가져온 숫자이며, ${S.updated} 기준입니다.
+      일별 재생수는 네이버가 하루 늦게 집계해 어제까지 표시됩니다. 클립별 재생은 올린 날부터 누적입니다.</div>`;
+  charts.push(new Chart(document.getElementById("c1"),{type:"line",data:{labels:cur.map(f=>md(f.date)),datasets:[
+    {label:"재생수",data:cur.map(f=>f.plays),borderColor:col,backgroundColor:col+"22",fill:true,tension:.3,pointRadius:3}]},
+    options:{maintainAspectRatio:false,scales:{y:{beginAtZero:true}}}}));
+}
+function draw(){
+  charts.forEach(c=>c.destroy()); charts=[];
+  renderTabs();
+  const badge = document.getElementById("sampleBadge");
+  badge.style.display = tab==="link" && !LINKS_REAL.length ? "" : "none";
+  badge.textContent = "⚠ 예시 화면입니다 — 링크를 data.js에 넣으면 실제 숫자로 바뀝니다";
+  document.getElementById("range").style.display = tab==="yt"||tab==="tt" ? "none" : "";
+  document.getElementById("updated").textContent = SOCIAL.updated || "";
+  if(tab==="blog") drawBlog(); else if(tab==="link") drawLinks(); else if(tab==="ig") drawIG(); else if(tab==="tt") drawTT(); else if(tab==="th") drawTH(); else if(tab==="clip") drawCLIP(); else drawYT();
+}
+draw();
+</script>
+</body>
+</html>
