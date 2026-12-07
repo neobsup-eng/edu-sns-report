@@ -68,7 +68,7 @@ def video_page(vid):
     for i, wait in enumerate([0, 5, 15, 30, 45]):
         time.sleep(wait)
         s = get(urls[i % len(urls)], {"Cookie": "CONSENT=YES+1; SOCS=CAI"})
-        if '"viewCount":"' in s:
+        if re.search(r'"viewCount":"\d+"', s):
             return s
     return s
 
