@@ -496,7 +496,7 @@ const SOCIAL = {
    [
     "2026-12-06",
     12979,
-    15150,
+    15326,
     575,
     788,
     null
@@ -520,7 +520,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 215023,
+    "views": 215059,
     "reach": 194937,
     "likes": 747,
     "comments": 7,
@@ -864,7 +864,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-07 14:18"
+  "updated": "2026-12-07 14:21"
  },
  "th": {
   "account": "neob121014",
@@ -1190,7 +1190,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-07 14:19"
+  "updated": "2026-12-07 14:22"
  },
  "blog": {
   "account": "neovoll",
@@ -1497,7 +1497,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-07 14:11"
+  "updated": "2026-12-07 14:20"
  },
- "updated": "2026-12-07 14:19"
+ "updated": "2026-12-07 14:22"
 };
