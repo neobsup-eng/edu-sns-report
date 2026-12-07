@@ -103,7 +103,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-07",
-    574,
+    576,
     153,
     154
    ]
@@ -267,7 +267,7 @@ const SOCIAL = {
     0,
     0,
     0,
-    0
+    null
    ],
    [
     "2026-11-08",
@@ -488,18 +488,18 @@ const SOCIAL = {
    [
     "2026-12-05",
     10663,
-    12495,
+    12496,
     515,
     670,
     0
    ],
    [
     "2026-12-06",
-    13367,
-    15524,
-    579,
-    795,
-    null
+    15197,
+    17719,
+    645,
+    876,
+    0
    ]
   ],
   "posts": [
@@ -508,7 +508,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 잔금 날, 이거 하나 놓치면 수억 원이 묶입니다!",
     "url": "https://www.instagram.com/reel/DgeLIX7AeRW/",
-    "views": 5490,
+    "views": 5498,
     "reach": 4694,
     "likes": 16,
     "comments": 0,
@@ -520,12 +520,12 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 215287,
-    "reach": 195097,
-    "likes": 747,
+    "views": 218667,
+    "reach": 198163,
+    "likes": 760,
     "comments": 7,
-    "saved": 3667,
-    "shares": 953
+    "saved": 3747,
+    "shares": 976
    },
    {
     "date": "2026-12-01 12:13",
@@ -544,8 +544,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "계약하고 나서 후회하기 싫으면, 도장 찍기 전에 이거 먼저 하세요 ✋",
     "url": "https://www.instagram.com/reel/DgWsn8bAVB4/",
-    "views": 503,
-    "reach": 424,
+    "views": 504,
+    "reach": 425,
     "likes": 6,
     "comments": 0,
     "saved": 4,
@@ -556,8 +556,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "종부세 모르면 수백만 원 손해 봅니다 🚨",
     "url": "https://www.instagram.com/reel/DgRlbUegNba/",
-    "views": 2934,
-    "reach": 2444,
+    "views": 2936,
+    "reach": 2450,
     "likes": 12,
     "comments": 4,
     "saved": 12,
@@ -568,8 +568,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "💸10억 아파트로 갈아타면 내 돈 6억. 한 달 이자는 얼마일까?💸",
     "url": "https://www.instagram.com/reel/DgKHXcxAlFE/",
-    "views": 2104,
-    "reach": 1746,
+    "views": 2107,
+    "reach": 1751,
     "likes": 8,
     "comments": 0,
     "saved": 7,
@@ -580,8 +580,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "💰10억 아파트를 생애최초로 사면 내 돈 4억. 한 달 이자는 얼마일까?💰",
     "url": "https://www.instagram.com/reel/DgHkxXngnQg/",
-    "views": 1718,
-    "reach": 1382,
+    "views": 1720,
+    "reach": 1386,
     "likes": 6,
     "comments": 0,
     "saved": 5,
@@ -592,8 +592,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나옵니다",
     "url": "https://www.instagram.com/reel/DgE-7BJgYU4/",
-    "views": 44919,
-    "reach": 40499,
+    "views": 44944,
+    "reach": 40520,
     "likes": 82,
     "comments": 60,
     "saved": 67,
@@ -864,7 +864,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-07 14:37"
+  "updated": "2026-12-07 18:39"
  },
  "th": {
   "account": "neob121014",
@@ -880,7 +880,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-07",
-    40
+    41
    ]
   ],
   "daily": [
@@ -954,7 +954,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-05",
-    161
+    174
+   ],
+   [
+    "2026-12-06",
+    4
    ]
   ],
   "posts": [
@@ -962,10 +966,10 @@ const SOCIAL = {
     "date": "2026-12-07 08:40",
     "title": "싱크대 문 열어 봐도 돼요?",
     "url": "https://www.threads.com/@neob121014/post/DgoDnbMlAQP",
-    "views": 109,
-    "likes": 2,
+    "views": 126,
+    "likes": 3,
     "replies": 3,
-    "reposts": 0,
+    "reposts": 1,
     "quotes": 0,
     "shares": 0
    },
@@ -1190,7 +1194,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-07 14:38"
+  "updated": "2026-12-07 18:40"
  },
  "blog": {
   "account": "neovoll",
@@ -1200,7 +1204,7 @@ const SOCIAL = {
    [
     "2026-12-07",
     827,
-    61707
+    61709
    ]
   ],
   "visitors": [
@@ -1222,7 +1226,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-07",
-    3
+    5
    ]
   ],
   "posts": [
@@ -1497,7 +1501,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-07 14:22"
+  "updated": "2026-12-07 18:25"
  },
- "updated": "2026-12-07 14:38"
+ "updated": "2026-12-07 18:40"
 };
