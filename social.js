@@ -495,10 +495,10 @@ const SOCIAL = {
    ],
    [
     "2026-12-06",
-    12792,
-    14921,
-    573,
-    786,
+    12979,
+    15147,
+    575,
+    789,
     null
    ]
   ],
@@ -520,12 +520,12 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 214848,
+    "views": 214893,
     "reach": 194937,
-    "likes": 745,
+    "likes": 746,
     "comments": 7,
-    "saved": 3662,
-    "shares": 938
+    "saved": 3663,
+    "shares": 953
    },
    {
     "date": "2026-12-01 12:13",
@@ -545,7 +545,7 @@ const SOCIAL = {
     "title": "계약하고 나서 후회하기 싫으면, 도장 찍기 전에 이거 먼저 하세요 ✋",
     "url": "https://www.instagram.com/reel/DgWsn8bAVB4/",
     "views": 503,
-    "reach": 423,
+    "reach": 424,
     "likes": 6,
     "comments": 0,
     "saved": 4,
@@ -557,7 +557,7 @@ const SOCIAL = {
     "title": "종부세 모르면 수백만 원 손해 봅니다 🚨",
     "url": "https://www.instagram.com/reel/DgRlbUegNba/",
     "views": 2934,
-    "reach": 2441,
+    "reach": 2444,
     "likes": 12,
     "comments": 4,
     "saved": 12,
@@ -593,7 +593,7 @@ const SOCIAL = {
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나옵니다",
     "url": "https://www.instagram.com/reel/DgE-7BJgYU4/",
     "views": 44919,
-    "reach": 40497,
+    "reach": 40498,
     "likes": 82,
     "comments": 60,
     "saved": 67,
@@ -864,7 +864,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-07 14:05"
+  "updated": "2026-12-07 14:09"
  },
  "th": {
   "account": "neob121014",
@@ -1190,7 +1190,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-07 14:05"
+  "updated": "2026-12-07 14:10"
  },
  "blog": {
   "account": "neovoll",
@@ -1497,7 +1497,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-07 14:04"
+  "updated": "2026-12-07 14:08"
  },
- "updated": "2026-12-07 14:06"
+ "updated": "2026-12-07 14:10"
 };
