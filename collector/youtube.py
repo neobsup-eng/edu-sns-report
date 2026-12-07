@@ -63,13 +63,12 @@ def read_compare_long(text):
 
 # ───────────────────────── 유튜브 공개 페이지 ─────────────────────────
 def video_page(vid):
-    """공개 페이지에서 조회수가 보일 때까지 최대 4번 (클라우드 서버 주소는 유튜브가 가끔 숫자 없는 페이지를 줌 → 쉬었다 다른 주소로)"""
-    for i, url in enumerate([f"https://www.youtube.com/watch?v={vid}", f"https://www.youtube.com/shorts/{vid}",
-                             f"https://m.youtube.com/watch?v={vid}", f"https://www.youtube.com/watch?v={vid}"]):
-        if i:
-            time.sleep(4 * i)
-        s = get(url, {"Cookie": "CONSENT=YES+1; SOCS=CAI"})
-        if re.search(r'"viewCount":"(\d+)"', s):
+    """공개 페이지에서 조회수가 보일 때까지 최대 5번 (클라우드 서버 주소는 유튜브가 가끔 숫자 없는 페이지를 줌 → 쉬었다 다른 주소로)"""
+    urls = [f"https://www.youtube.com/watch?v={vid}", f"https://www.youtube.com/shorts/{vid}", f"https://m.youtube.com/watch?v={vid}"]
+    for i, wait in enumerate([0, 5, 15, 30, 45]):
+        time.sleep(wait)
+        s = get(urls[i % len(urls)], {"Cookie": "CONSENT=YES+1; SOCS=CAI"})
+        if '"viewCount":"' in s:
             return s
     return s
 
