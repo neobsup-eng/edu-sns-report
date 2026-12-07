@@ -496,9 +496,9 @@ const SOCIAL = {
    [
     "2026-12-06",
     12979,
-    15147,
+    15150,
     575,
-    789,
+    788,
     null
    ]
   ],
@@ -520,11 +520,11 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 214893,
+    "views": 215023,
     "reach": 194937,
-    "likes": 746,
+    "likes": 747,
     "comments": 7,
-    "saved": 3663,
+    "saved": 3665,
     "shares": 953
    },
    {
@@ -864,7 +864,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-07 14:09"
+  "updated": "2026-12-07 14:18"
  },
  "th": {
   "account": "neob121014",
@@ -954,7 +954,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-05",
-    158
+    160
    ]
   ],
   "posts": [
@@ -962,7 +962,7 @@ const SOCIAL = {
     "date": "2026-12-07 08:40",
     "title": "싱크대 문 열어 봐도 돼요?",
     "url": "https://www.threads.com/@neob121014/post/DgoDnbMlAQP",
-    "views": 105,
+    "views": 107,
     "likes": 2,
     "replies": 3,
     "reposts": 0,
@@ -1190,7 +1190,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-07 14:10"
+  "updated": "2026-12-07 14:19"
  },
  "blog": {
   "account": "neovoll",
@@ -1497,7 +1497,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-07 14:08"
+  "updated": "2026-12-07 14:11"
  },
- "updated": "2026-12-07 14:10"
+ "updated": "2026-12-07 14:19"
 };
