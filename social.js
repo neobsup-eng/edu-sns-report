@@ -1288,6 +1288,11 @@ const SOCIAL = {
     "2026-12-10",
     848,
     61765
+   ],
+   [
+    "2026-12-11",
+    849,
+    61778
    ]
   ],
   "visitors": [
@@ -1321,7 +1326,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-10",
-    13
+    15
+   ],
+   [
+    "2026-12-11",
+    11
    ]
   ],
   "posts": [
@@ -1331,7 +1340,7 @@ const SOCIAL = {
     "url": "https://blog.naver.com/neovoll/224498616301",
     "category": "중개업 노하우",
     "likes": 4,
-    "comments": 3,
+    "comments": 4,
     "shares": 1
    },
    {
@@ -1596,7 +1605,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-10 18:57"
+  "updated": "2026-12-11 18:32"
  },
  "updated": "2026-12-10 18:59"
 };
