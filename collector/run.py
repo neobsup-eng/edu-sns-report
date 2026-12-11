@@ -19,8 +19,13 @@ def main():
     failed = []
     for step in STEPS:
         print(f"── {step}", flush=True)
-        r = subprocess.run([sys.executable, str(HERE / step)], cwd=HERE, timeout=900,
-                           env={**os.environ, "PYTHONIOENCODING": "utf-8"})
+        try:
+            r = subprocess.run([sys.executable, str(HERE / step)], cwd=HERE, timeout=900,
+                               env={**os.environ, "PYTHONIOENCODING": "utf-8"})
+        except subprocess.TimeoutExpired:   # 2026-12-11: 유튜브가 시간 초과로 멈추자 뒤 채널까지 통째로 건너뛰었음
+            print(f"{step} 15분 넘어 중단", flush=True)
+            failed.append(step)
+            continue
         if r.returncode != 0:
             failed.append(step)
     data = c.load()

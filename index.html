@@ -129,8 +129,10 @@ function srcBars(list,col){
 }
 function togglePost(el){ const n=el.nextElementSibling; const on=n.style.display==="none"; n.style.display=on?"":"none"; el.firstElementChild.firstChild.nodeValue=(on?"▾ ":"▸ "); }
 function weekLabel(ds){
+  // 주차는 그 주 목요일이 속한 달 기준 (달력 관례: 12/7~13 = 12월 2주차, 11/30~12/6 = 12월 1주차) — 2026-12-11 월요일 기준이라 한 주씩 밀려 보이던 것 고침
   const d=new Date(ds); d.setDate(d.getDate()-((d.getDay()+6)%7));
-  return {key:d.getTime(), label:`${d.getMonth()+1}월 ${Math.ceil(d.getDate()/7)}주차`};
+  const th=new Date(d); th.setDate(d.getDate()+3);
+  return {key:d.getTime(), label:`${th.getMonth()+1}월 ${Math.ceil(th.getDate()/7)}주차`};
 }
 function postsSection(k){
   const real = POSTS_REAL[k]||[], isEx = !real.length, list = isEx ? SAMPLE_POSTS[k] : real, col = CFG[k].color, unit = k==="blog"?"글":"영상";
@@ -381,12 +383,18 @@ function drawYT(){
       <td class="t">${title}</td><td><span class="pill" style="background:${ST_COLOR[st]||"#94a3b8"}">${st}</span></td>
       <td class="r">${n?fmt(n[1]):na()}</td><td class="r">${ctr}</td><td class="r">${watch}</td></tr>`;
   };
-  // 롱폼·쇼츠를 박스로 나눠 표시
+  // 롱폼·쇼츠를 박스로 나눠 표시, 박스 안은 인스타처럼 'N월 N주차'로 접어 둠 — 최신 주만 펼침 (2026-12-11 대표님 지시)
+  const byWeek = (list, dateOf) => { const m = new Map();
+    list.forEach(x=>{ const w=weekLabel(dateOf(x)); if(!m.has(w.key)) m.set(w.key,{key:w.key,label:w.label,items:[]}); m.get(w.key).items.push(x); });
+    return [...m.values()].sort((a,b)=>b.key-a.key); };
   const schedBox = type=>{
     // 업로드일이 정해지지 않은(미정) 영상은 표에서 뺌 (2026-11-28 사용자 지시)
     const L = S.filter(v=>v.type===type && v.uploaded).sort((a,b)=>a.uploaded<b.uploaded?-1:1);
-    return `<div class="row"><div class="card"><h3>${type} <small>업로드 ${L.length}개 · 제목을 누르면 유튜브로 이동</small></h3>
-      <div class="scroll"><table><tr><th>업로드일</th><th>브랜드</th><th>제목</th><th>상태</th><th class="r">조회수</th><th class="r">${type==="쇼츠"?"본 비율":"노출 클릭률"}</th><th class="r">평균 시청</th></tr>${L.map(row).join("")}</table></div></div></div>`;
+    const head = `<tr><th>업로드일</th><th>브랜드</th><th>제목</th><th>상태</th><th class="r">조회수</th><th class="r">${type==="쇼츠"?"본 비율":"노출 클릭률"}</th><th class="r">평균 시청</th></tr>`;
+    const weeks = byWeek(L, v=>v.uploaded).map((w,wi)=>{ const tv = sum(w.items,v=>{ const n=v.id?ytNow(v.id):null; return n?n[1]:0; });
+      return `<details class="grpbox"${wi===0?" open":""}><summary><span>${w.label} <small style="color:var(--mute);font-weight:400">${type} ${w.items.length}개</small></span><b>${fmt(tv)}회</b></summary>
+        <div class="scroll"><table>${head}${w.items.map(row).join("")}</table></div></details>`; }).join("");
+    return `<div class="row"><div class="card"><h3>${type} <small>업로드 ${L.length}개 · 주차를 누르면 목록, 제목을 누르면 유튜브로 이동</small></h3>${weeks}</div></div>`;
   };
 
   // 이번 주(월~일) 올린 영상 + 예약 영상 — 교수님이 그 주 목록을 바로 보시게 (2026-12-05 대표님 지시)
@@ -399,16 +407,20 @@ function drawYT(){
       <div class="scroll"><table><tr><th>업로드일</th><th>브랜드</th><th>제목</th><th>상태</th><th class="r">조회수</th><th class="r">${type==="쇼츠"?"본 비율":"노출 클릭률"}</th><th class="r">평균 시청</th></tr>${L.map(row).join("")||`<tr><td colspan="7" class="na">이번 주 ${type} 없음</td></tr>`}</table></div>`; };
   const weekBox = `<div class="row"><div class="card"><h3>이번 주 영상 <small>${md2(wS)}(월) ~ ${md2(wE)}(일) · 공개한 영상과 예약해 둔 영상 · 제목을 누르면 유튜브로 이동</small></h3>${wkBox("롱폼")}${wkBox("쇼츠")}</div></div>`;
 
-  const results = now.map(({v,r,n},i)=>{
+  const result = ({v,r,n})=>{
     const tot = sum(r.sources,s=>s[1]) || 1;
     const src = r.sources.slice().sort((a,b)=>b[1]-a[1]).map(([k,c])=>[k,c/tot*100]);
-    return `<details class="grpbox"${i===0?" open":""}><summary><span>${v.title}</span><b>${fmt(n[1])}회</b></summary>
+    return `<details class="grpbox"><summary><span>${v.title}</span><b>${fmt(n[1])}회</b></summary>
       <div class="sub" style="margin:2px 0 8px">게시 ${md2(r.published)} ${r.published.slice(11)} · 업로드 ${since(r.published,n[0])} 후 기준 (${md2(n[0])} ${n[0].slice(11)} 확인)</div>
       <div class="stats"><div>조회수<b>${fmt(n[1])}</b></div><div>시청 시간<b>${nv(n[2],x=>x+"시간")}</b></div><div>노출수<b>${nv(n[3],fmt)}</b></div>
         <div>노출 클릭률<b>${nv(n[4],x=>x+"%")}</b></div><div>평균 시청<b>${n[5]==null?"-":`${mmss(n[5])} (${n[6]}%)`}</b></div><div>좋아요<b>${nv(n[7],fmt)}</b></div>
         <div>댓글<b>${nv(n[8],fmt)}</b></div><div>구독자 증가<b>${nv(n[9],sgn)}</b></div></div>${r.note?`<div class="sub" style="margin:0 0 8px">${r.note}</div>`:""}
       ${r.sources.length?`<div class="sub" style="margin:0 0 2px">시청자가 영상을 찾은 경로</div>${srcBars(src,col)}`:""}</details>`;
-  }).join("") || `<div class="sub">아직 올라간 영상이 없습니다.</div>`;
+  };
+  // 영상별 결과도 주차로 묶음 — 주차를 누르면 그 주 영상, 영상을 누르면 상세
+  const results = byWeek(now, x=>x.v.uploaded).map((w,wi)=>`<details class="grpbox"${wi===0?" open":""}><summary><span>${w.label} <small style="color:var(--mute);font-weight:400">영상 ${w.items.length}개</small></span><b>${fmt(sum(w.items,x=>x.n[1]))}회</b></summary>
+      <div style="padding:4px 0 4px 12px">${w.items.slice().sort((a,b)=>a.v.uploaded<b.v.uploaded?-1:1).map(result).join("")}</div></details>`).join("")
+    || `<div class="sub">아직 올라간 영상이 없습니다.</div>`;
 
   // 일별 조회수 — 고른 주에 올라온 영상 전체의 하루 조회수 (2026-11-28 사용자 지시)
   //   공개 페이지 누적 조회수(YT.results log, 매일 17시 자동)를 확인한 날끼리 뺀 값. 확인 안 한 날(주말)은 비우고 다음 확인일에 합쳐짐
@@ -433,7 +445,7 @@ function drawYT(){
     <h3 style="font-size:16px;margin:24px 0 4px">영상 등록 일정표</h3>
     <div class="sub" style="margin:0 0 12px">통계 안잡힘: 클릭률·평균 시청은 유튜브 스튜디오에서 공개 1~2일 뒤 집계되고, 스튜디오를 확인한 날 반영됩니다.</div>
     ${schedBox("롱폼")}${schedBox("쇼츠")}
-    <div class="row"><div class="card"><h3>영상별 결과 <small>제목을 누르면 상세</small></h3>${results}</div></div>
+    <div class="row"><div class="card"><h3>영상별 결과 <small>주차를 누르면 그 주 영상, 제목을 누르면 상세</small></h3>${results}</div></div>
     <h3 style="font-size:16px;margin:24px 0 4px">${YT.channel} 최근 영상과 비교</h3>
     <div class="controls" style="margin:8px 0 12px">${Object.entries(CMP_PER).map(([k,[l]])=>`<button class="${cmpPer===k?"on":""}" onclick="cmpPer='${k}';draw()">${l}</button>`).join("")}
       <span class="period">기간 안에 채널에 올라온 영상 TOP 5와 우리 영상 · 우리 영상은 빨간 줄</span></div>

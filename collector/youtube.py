@@ -62,14 +62,22 @@ def read_compare_long(text):
 
 
 # ───────────────────────── 유튜브 공개 페이지 ─────────────────────────
+MISSES = [0]   # 재시도 끝에도 숫자 못 받은 영상 수
+
+
 def video_page(vid):
-    """공개 페이지에서 조회수가 보일 때까지 최대 5번 (클라우드 서버 주소는 유튜브가 가끔 숫자 없는 페이지를 줌 → 쉬었다 다른 주소로)"""
+    """공개 페이지에서 조회수가 보일 때까지 최대 5번 (클라우드 서버 주소는 유튜브가 가끔 숫자 없는 페이지를 줌 → 쉬었다 다른 주소로)
+    2026-12-11: 유튜브가 서버를 통째로 막은 날은 영상마다 95초씩 기다리다 15분을 넘겨 인스타·스레드까지 못 돌았음
+    → 3편 연속 실패하면 막힌 날로 보고 나머지는 한 번씩만 시도"""
     urls = [f"https://www.youtube.com/watch?v={vid}", f"https://www.youtube.com/shorts/{vid}", f"https://m.youtube.com/watch?v={vid}"]
-    for i, wait in enumerate([0, 5, 15, 30, 45]):
+    waits = [0] if MISSES[0] >= 3 else [0, 5, 15, 30, 45]
+    for i, wait in enumerate(waits):
         time.sleep(wait)
         s = get(urls[i % len(urls)], {"Cookie": "CONSENT=YES+1; SOCS=CAI"})
         if re.search(r'"viewCount":"\d+"', s):
+            MISSES[0] = 0
             return s
+    MISSES[0] += 1
     return s
 
 
