@@ -112,6 +112,12 @@ const SOCIAL = {
     608,
     153,
     155
+   ],
+   [
+    "2026-12-12",
+    625,
+    153,
+    155
    ]
   ],
   "daily": [
@@ -400,7 +406,7 @@ const SOCIAL = {
     25900,
     28964,
     176,
-    253,
+    207,
     22
    ],
    [
@@ -408,7 +414,7 @@ const SOCIAL = {
     5878,
     6850,
     63,
-    103,
+    80,
     14
    ],
    [
@@ -416,7 +422,7 @@ const SOCIAL = {
     3269,
     3956,
     47,
-    78,
+    65,
     5
    ],
    [
@@ -424,7 +430,7 @@ const SOCIAL = {
     1372,
     1607,
     9,
-    14,
+    10,
     2
    ],
    [
@@ -432,7 +438,7 @@ const SOCIAL = {
     1299,
     1425,
     12,
-    17,
+    15,
     9
    ],
    [
@@ -440,7 +446,7 @@ const SOCIAL = {
     2190,
     2615,
     27,
-    31,
+    30,
     7
    ],
    [
@@ -456,7 +462,7 @@ const SOCIAL = {
     2138,
     2445,
     29,
-    76,
+    53,
     15
    ],
    [
@@ -464,7 +470,7 @@ const SOCIAL = {
     14803,
     16222,
     348,
-    437,
+    381,
     102
    ],
    [
@@ -472,7 +478,7 @@ const SOCIAL = {
     128528,
     139605,
     2389,
-    3134,
+    2704,
     43
    ],
    [
@@ -480,7 +486,7 @@ const SOCIAL = {
     23211,
     26635,
     775,
-    1031,
+    856,
     19
    ],
    [
@@ -488,7 +494,7 @@ const SOCIAL = {
     11417,
     12832,
     481,
-    649,
+    525,
     19
    ],
    [
@@ -496,7 +502,7 @@ const SOCIAL = {
     10663,
     12497,
     515,
-    670,
+    566,
     28
    ],
    [
@@ -504,7 +510,7 @@ const SOCIAL = {
     15207,
     17730,
     645,
-    876,
+    722,
     13
    ],
    [
@@ -512,7 +518,7 @@ const SOCIAL = {
     11197,
     13080,
     525,
-    714,
+    591,
     13
    ],
    [
@@ -520,16 +526,32 @@ const SOCIAL = {
     10052,
     11514,
     468,
-    621,
-    0
+    520,
+    11
    ],
    [
     "2026-12-09",
-    6157,
-    7016,
+    6160,
+    7021,
     326,
-    426,
+    353,
+    15
+   ],
+   [
+    "2026-12-10",
+    5197,
+    5996,
+    296,
+    337,
     0
+   ],
+   [
+    "2026-12-11",
+    3821,
+    4664,
+    253,
+    271,
+    null
    ]
   ],
   "posts": [
@@ -538,8 +560,8 @@ const SOCIAL = {
     "type": "사진",
     "title": "14년 검증된 방법에, AI를 더했습니다! 🚀",
     "url": "https://www.instagram.com/p/Dgq7mnuA2pl/",
-    "views": 171,
-    "reach": 111,
+    "views": 195,
+    "reach": 123,
     "likes": 3,
     "comments": 1,
     "saved": 0,
@@ -550,11 +572,11 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 잔금 날, 이거 하나 놓치면 수억 원이 묶입니다!",
     "url": "https://www.instagram.com/reel/DgeLIX7AeRW/",
-    "views": 5584,
-    "reach": 4764,
+    "views": 5623,
+    "reach": 4785,
     "likes": 16,
     "comments": 0,
-    "saved": 87,
+    "saved": 89,
     "shares": 28
    },
    {
@@ -562,21 +584,21 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 249046,
-    "reach": 224550,
-    "likes": 936,
-    "comments": 8,
-    "saved": 4669,
-    "shares": 1267
+    "views": 258956,
+    "reach": 232980,
+    "likes": 1004,
+    "comments": 9,
+    "saved": 5046,
+    "shares": 1373
    },
    {
     "date": "2026-12-01 12:13",
     "type": "릴스",
     "title": "중개사님 계약서, AI한테 실수 걸리는 순간 손님은 떠납니다 🚨",
     "url": "https://www.instagram.com/reel/DgY_L6CMO6H/",
-    "views": 399,
-    "reach": 336,
-    "likes": 7,
+    "views": 414,
+    "reach": 352,
+    "likes": 8,
     "comments": 0,
     "saved": 1,
     "shares": 2
@@ -586,8 +608,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "계약하고 나서 후회하기 싫으면, 도장 찍기 전에 이거 먼저 하세요 ✋",
     "url": "https://www.instagram.com/reel/DgWsn8bAVB4/",
-    "views": 539,
-    "reach": 444,
+    "views": 560,
+    "reach": 460,
     "likes": 6,
     "comments": 0,
     "saved": 4,
@@ -598,8 +620,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "종부세 모르면 수백만 원 손해 봅니다 🚨",
     "url": "https://www.instagram.com/reel/DgRlbUegNba/",
-    "views": 2958,
-    "reach": 2457,
+    "views": 2972,
+    "reach": 2464,
     "likes": 12,
     "comments": 4,
     "saved": 12,
@@ -610,8 +632,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "💸10억 아파트로 갈아타면 내 돈 6억. 한 달 이자는 얼마일까?💸",
     "url": "https://www.instagram.com/reel/DgKHXcxAlFE/",
-    "views": 2125,
-    "reach": 1775,
+    "views": 2130,
+    "reach": 1777,
     "likes": 8,
     "comments": 0,
     "saved": 7,
@@ -622,8 +644,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "💰10억 아파트를 생애최초로 사면 내 돈 4억. 한 달 이자는 얼마일까?💰",
     "url": "https://www.instagram.com/reel/DgHkxXngnQg/",
-    "views": 1734,
-    "reach": 1394,
+    "views": 1737,
+    "reach": 1396,
     "likes": 6,
     "comments": 0,
     "saved": 5,
@@ -634,11 +656,11 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나옵니다",
     "url": "https://www.instagram.com/reel/DgE-7BJgYU4/",
-    "views": 45355,
-    "reach": 40888,
-    "likes": 82,
-    "comments": 62,
-    "saved": 67,
+    "views": 45497,
+    "reach": 41019,
+    "likes": 83,
+    "comments": 64,
+    "saved": 69,
     "shares": 128
    },
    {
@@ -646,8 +668,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "AI 쓰는데 계약은 그대로라면?",
     "url": "https://www.instagram.com/reel/Df6v2kggJnI/",
-    "views": 125,
-    "reach": 93,
+    "views": 127,
+    "reach": 95,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -658,8 +680,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "AI가 어디까지 할 수 있을까요?",
     "url": "https://www.instagram.com/reel/Df1r2hLhVQH/",
-    "views": 207,
-    "reach": 165,
+    "views": 209,
+    "reach": 167,
     "likes": 4,
     "comments": 0,
     "saved": 1,
@@ -670,8 +692,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "AI 활용, 어디까지 알고 계십니까?",
     "url": "https://www.instagram.com/reel/DfzCofZgmfb/",
-    "views": 191,
-    "reach": 154,
+    "views": 193,
+    "reach": 156,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -682,8 +704,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "계약 끝났다고 고객 관리도 끝내셨나요?\" 🤦‍♂️",
     "url": "https://www.instagram.com/reel/Det5ClTEYza/",
-    "views": 433,
-    "reach": 368,
+    "views": 436,
+    "reach": 371,
     "likes": 6,
     "comments": 2,
     "saved": 0,
@@ -694,8 +716,8 @@ const SOCIAL = {
     "type": "여러 장",
     "title": "오늘은 협회 강의 중입니다! 😊",
     "url": "https://www.instagram.com/p/Dei_GYUEhtO/",
-    "views": 175,
-    "reach": 82,
+    "views": 176,
+    "reach": 83,
     "likes": 6,
     "comments": 0,
     "saved": 0,
@@ -706,8 +728,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "실무를 배우고 싶은데, 받아주는 곳이 없다면? 🤔",
     "url": "https://www.instagram.com/reel/Dearm9mgJrW/",
-    "views": 232,
-    "reach": 193,
+    "views": 235,
+    "reach": 195,
     "likes": 7,
     "comments": 0,
     "saved": 0,
@@ -718,8 +740,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "9월 16일, 실제 특강 현장입니다",
     "url": "https://www.instagram.com/reel/DeOBbLkxjE0/",
-    "views": 190,
-    "reach": 155,
+    "views": 192,
+    "reach": 157,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -730,8 +752,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "9월 16일, 실제 특강 현장입니다!",
     "url": "https://www.instagram.com/reel/DeLTmczAvXA/",
-    "views": 199,
-    "reach": 174,
+    "views": 201,
+    "reach": 176,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -742,8 +764,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "9월 16일, 실제 특강 현장입니다.",
     "url": "https://www.instagram.com/reel/Dd-SkBQojWL/",
-    "views": 189,
-    "reach": 167,
+    "views": 191,
+    "reach": 169,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -754,8 +776,8 @@ const SOCIAL = {
     "type": "사진",
     "title": "🚨 부동산이지 사용후기 이벤트 진행 중!",
     "url": "https://www.instagram.com/p/Dd8rfsXgG6Y/",
-    "views": 82,
-    "reach": 43,
+    "views": 83,
+    "reach": 44,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -766,8 +788,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "9월 16일, 실제 특강 현장입니다.",
     "url": "https://www.instagram.com/reel/Dd5-0qDgDbT/",
-    "views": 217,
-    "reach": 187,
+    "views": 218,
+    "reach": 188,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -778,8 +800,8 @@ const SOCIAL = {
     "type": "여러 장",
     "title": "더 나은 중개를 위한 준비, 부동산이즈는 오늘도 진행 중 ✨",
     "url": "https://www.instagram.com/p/Dd3IDLQEUJi/",
-    "views": 127,
-    "reach": 51,
+    "views": 128,
+    "reach": 52,
     "likes": 6,
     "comments": 0,
     "saved": 0,
@@ -790,8 +812,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "중개사무소 창업 자금, 과연 얼마나 필요할까요? 🤔",
     "url": "https://www.instagram.com/reel/Dd1RM-Ihhia/",
-    "views": 239,
-    "reach": 196,
+    "views": 240,
+    "reach": 197,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -802,8 +824,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "9월 16일, 실제 특강 현장입니다.",
     "url": "https://www.instagram.com/reel/DdnzgtyRkdH/",
-    "views": 223,
-    "reach": 192,
+    "views": 224,
+    "reach": 193,
     "likes": 3,
     "comments": 0,
     "saved": 2,
@@ -814,8 +836,8 @@ const SOCIAL = {
     "type": "여러 장",
     "title": "9월 21일, 정기 모임에서 파트너사 대표님들을 만나 즐거운 시간을 보냈습니다 😊",
     "url": "https://www.instagram.com/p/DdnT1HzEZQg/",
-    "views": 204,
-    "reach": 81,
+    "views": 205,
+    "reach": 82,
     "likes": 6,
     "comments": 0,
     "saved": 0,
@@ -826,8 +848,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "아직도 네이버 부동산만 광고하고 계신가요? 🧐",
     "url": "https://www.instagram.com/reel/Ddl1FvMmExG/",
-    "views": 259,
-    "reach": 230,
+    "views": 261,
+    "reach": 232,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -838,8 +860,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "매번 신규 고객만 찾고 계신가요?",
     "url": "https://www.instagram.com/reel/DdeGnslkS-v/",
-    "views": 219,
-    "reach": 178,
+    "views": 220,
+    "reach": 179,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -850,8 +872,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "AI가 가져올 2030년 부동산 시장의 대변혁!",
     "url": "https://www.instagram.com/reel/DdWYNyvGECP/",
-    "views": 254,
-    "reach": 221,
+    "views": 255,
+    "reach": 222,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -862,8 +884,8 @@ const SOCIAL = {
     "type": "사진",
     "title": "오늘도 강의 현장은 뜨겁습니다 🔥",
     "url": "https://www.instagram.com/p/DdV5qiAxyM2/",
-    "views": 109,
-    "reach": 59,
+    "views": 110,
+    "reach": 60,
     "likes": 6,
     "comments": 0,
     "saved": 0,
@@ -875,7 +897,7 @@ const SOCIAL = {
     "title": "🌕 한가위, 쉬는 시간을 배움의 시간으로",
     "url": "https://www.instagram.com/reel/DdTO34ZxNVS/",
     "views": 95,
-    "reach": 42,
+    "reach": 43,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -894,7 +916,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-10 18:58"
+  "updated": "2026-12-12 13:11"
  },
  "th": {
   "account": "neob121014",
@@ -915,6 +937,10 @@ const SOCIAL = {
    [
     "2026-12-10",
     45
+   ],
+   [
+    "2026-12-12",
+    46
    ]
   ],
   "daily": [
@@ -1004,17 +1030,54 @@ const SOCIAL = {
    ],
    [
     "2026-12-09",
-    1
+    154
+   ],
+   [
+    "2026-12-10",
+    61
    ]
   ],
   "posts": [
    {
+    "date": "2026-12-11 21:28",
+    "title": "일을 24년 했는데",
+    "url": "https://www.threads.com/@neob121014/post/DgzuobGlFUE",
+    "views": 28,
+    "likes": 3,
+    "replies": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   },
+   {
+    "date": "2026-12-11 09:07",
+    "title": "이런 집이 나왔다고 쳐 봐.",
+    "url": "https://www.threads.com/@neob121014/post/DgyZ6zqDBFR",
+    "views": 105,
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   },
+   {
+    "date": "2026-12-10 21:35",
+    "title": "밖에서는 하루 종일 친절한 사람이야.",
+    "url": "https://www.threads.com/@neob121014/post/DgxKrPNHMMm",
+    "views": 22,
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   },
+   {
     "date": "2026-12-10 09:00",
     "title": "저 까다로운 사람 아니에요.",
     "url": "https://www.threads.com/@neob121014/post/Dgv0Om1DRDo",
-    "views": 61,
-    "likes": 0,
-    "replies": 0,
+    "views": 73,
+    "likes": 1,
+    "replies": 1,
     "reposts": 0,
     "quotes": 0,
     "shares": 0
@@ -1023,7 +1086,7 @@ const SOCIAL = {
     "date": "2026-12-09 12:41",
     "title": "괜찮겠죠?",
     "url": "https://www.threads.com/@neob121014/post/DgtoyUhDUmx",
-    "views": 62,
+    "views": 69,
     "likes": 2,
     "replies": 1,
     "reposts": 0,
@@ -1034,7 +1097,7 @@ const SOCIAL = {
     "date": "2026-12-07 08:40",
     "title": "싱크대 문 열어 봐도 돼요?",
     "url": "https://www.threads.com/@neob121014/post/DgoDnbMlAQP",
-    "views": 174,
+    "views": 178,
     "likes": 4,
     "replies": 5,
     "reposts": 2,
@@ -1045,7 +1108,7 @@ const SOCIAL = {
     "date": "2026-12-04 20:57",
     "title": "퇴근하고 집 앞까지 와서",
     "url": "https://www.threads.com/@neob121014/post/Dghpl_3lMb8",
-    "views": 59,
+    "views": 61,
     "likes": 3,
     "replies": 1,
     "reposts": 0,
@@ -1056,7 +1119,7 @@ const SOCIAL = {
     "date": "2026-12-04 11:35",
     "title": "오늘은 공인중개사협회 교육 현장에서 창업 관련 강의를 진행하고 있어!",
     "url": "https://www.threads.com/@neob121014/post/DggpQwzkREC",
-    "views": 903,
+    "views": 910,
     "likes": 25,
     "replies": 7,
     "reposts": 2,
@@ -1067,7 +1130,7 @@ const SOCIAL = {
     "date": "2026-12-04 10:12",
     "title": "신혼부부가 집 보러 오면",
     "url": "https://www.threads.com/@neob121014/post/Dggfx-4Dlvy",
-    "views": 39,
+    "views": 41,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -1078,7 +1141,7 @@ const SOCIAL = {
     "date": "2026-12-03 22:15",
     "title": "잠깐 통화 가능해?",
     "url": "https://www.threads.com/@neob121014/post/DgfNt5-FG4H",
-    "views": 31,
+    "views": 33,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -1089,7 +1152,7 @@ const SOCIAL = {
     "date": "2026-12-03 09:54",
     "title": "부모님이랑 같이 가면 좀 애 같아 보이죠?",
     "url": "https://www.threads.com/@neob121014/post/Dgd44W2lreD",
-    "views": 35,
+    "views": 37,
     "likes": 2,
     "replies": 0,
     "reposts": 1,
@@ -1100,7 +1163,7 @@ const SOCIAL = {
     "date": "2026-12-02 21:59",
     "title": "평일 아침엔",
     "url": "https://www.threads.com/@neob121014/post/DgcnGEukWPp",
-    "views": 44,
+    "views": 45,
     "likes": 2,
     "replies": 0,
     "reposts": 1,
@@ -1111,7 +1174,7 @@ const SOCIAL = {
     "date": "2026-12-02 12:25",
     "title": "오늘 37회 공인중개사 합격자 발표 날이야! 🎊",
     "url": "https://www.threads.com/@neob121014/post/DgblYs-ES4F",
-    "views": 82,
+    "views": 84,
     "likes": 3,
     "replies": 0,
     "reposts": 1,
@@ -1122,7 +1185,7 @@ const SOCIAL = {
     "date": "2026-12-02 12:21",
     "title": "AI를 쓰고 있는데, 왜 계약 건수는 그대로일까요?",
     "url": "https://www.threads.com/@neob121014/post/Dgbk5ljkaRe",
-    "views": 26,
+    "views": 28,
     "likes": 1,
     "replies": 0,
     "reposts": 1,
@@ -1133,7 +1196,7 @@ const SOCIAL = {
     "date": "2026-12-02 09:36",
     "title": "이삿짐센터는 후기 끝까지 다 읽고 고르면서",
     "url": "https://www.threads.com/@neob121014/post/DgbSEuLICaV",
-    "views": 31,
+    "views": 33,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -1144,7 +1207,7 @@ const SOCIAL = {
     "date": "2026-12-01 22:07",
     "title": "12월 첫날인데",
     "url": "https://www.threads.com/@neob121014/post/DgaDLN2kbrw",
-    "views": 16,
+    "views": 18,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -1155,7 +1218,7 @@ const SOCIAL = {
     "date": "2026-12-01 12:19",
     "title": "계약하고 나서 후회하기 싫으면, 도장 찍기 전에 이거 먼저 하세요",
     "url": "https://www.threads.com/@neob121014/post/DgY_2p6kkpG",
-    "views": 17,
+    "views": 18,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -1166,7 +1229,7 @@ const SOCIAL = {
     "date": "2026-12-01 12:17",
     "title": "중개사님 계약서, AI한테 실수 걸리는 순간 손님은 떠납니다",
     "url": "https://www.threads.com/@neob121014/post/DgY_uc7Ek6s",
-    "views": 16,
+    "views": 17,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -1177,7 +1240,7 @@ const SOCIAL = {
     "date": "2026-12-01 08:56",
     "title": "계약할 때",
     "url": "https://www.threads.com/@neob121014/post/DgYol9wkVIX",
-    "views": 16,
+    "views": 17,
     "likes": 2,
     "replies": 0,
     "reposts": 1,
@@ -1188,7 +1251,7 @@ const SOCIAL = {
     "date": "2026-11-30 20:55",
     "title": "오래 일해 보니까",
     "url": "https://www.threads.com/@neob121014/post/DgXWHXZm5ub",
-    "views": 12,
+    "views": 13,
     "likes": 2,
     "replies": 0,
     "reposts": 1,
@@ -1199,7 +1262,7 @@ const SOCIAL = {
     "date": "2026-11-30 11:06",
     "title": "집 처음 보러 온 사람들 특",
     "url": "https://www.threads.com/@neob121014/post/DgWSwJVGzHn",
-    "views": 14,
+    "views": 15,
     "likes": 3,
     "replies": 0,
     "reposts": 1,
@@ -1210,7 +1273,7 @@ const SOCIAL = {
     "date": "2026-11-26 12:41",
     "title": "종부세 모르면 수백만 원 손해 봅니다 🚨",
     "url": "https://www.threads.com/@neob121014/post/DgMKfkkEnP8",
-    "views": 20,
+    "views": 21,
     "likes": 3,
     "replies": 0,
     "reposts": 1,
@@ -1221,7 +1284,7 @@ const SOCIAL = {
     "date": "2026-11-25 17:36",
     "title": "💸10억 아파트로 갈아타면 내 돈 6억. 한 달 이자는 얼마일까?💸",
     "url": "https://www.threads.com/@neob121014/post/DgKHbHDEkrF",
-    "views": 40,
+    "views": 41,
     "likes": 2,
     "replies": 0,
     "reposts": 1,
@@ -1232,7 +1295,7 @@ const SOCIAL = {
     "date": "2026-11-25 09:37",
     "title": "이제는 AI 없이 일하는 게 더 어색해지는 시대가 오는 것 같아.",
     "url": "https://www.threads.com/@neob121014/post/DgJQmdyknM3",
-    "views": 274,
+    "views": 275,
     "likes": 5,
     "replies": 0,
     "reposts": 1,
@@ -1243,7 +1306,7 @@ const SOCIAL = {
     "date": "2026-11-24 17:29",
     "title": "🏠 생애최초라도 10억 넘는 집이면 대출은 6억에서 멈춰",
     "url": "https://www.threads.com/@neob121014/post/DgHhymjDHGd",
-    "views": 79,
+    "views": 80,
     "likes": 1,
     "replies": 0,
     "reposts": 1,
@@ -1254,7 +1317,7 @@ const SOCIAL = {
     "date": "2026-11-23 17:12",
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나와",
     "url": "https://www.threads.com/@neob121014/post/DgE61JUDGFo",
-    "views": 30,
+    "views": 31,
     "likes": 1,
     "replies": 0,
     "reposts": 1,
@@ -1262,7 +1325,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-10 18:59"
+  "updated": "2026-12-12 13:12"
  },
  "blog": {
   "account": "neovoll",
@@ -1293,6 +1356,11 @@ const SOCIAL = {
     "2026-12-11",
     849,
     61778
+   ],
+   [
+    "2026-12-12",
+    850,
+    61781
    ]
   ],
   "visitors": [
@@ -1330,7 +1398,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-11",
-    11
+    13
+   ],
+   [
+    "2026-12-12",
+    1
    ]
   ],
   "posts": [
@@ -1605,7 +1677,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-11 18:32"
+  "updated": "2026-12-12 12:57"
  },
- "updated": "2026-12-10 18:59"
+ "updated": "2026-12-12 13:12"
 };
