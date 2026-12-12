@@ -115,7 +115,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-12",
-    625,
+    629,
     153,
     155
    ]
@@ -319,7 +319,7 @@ const SOCIAL = {
     2,
     0,
     0,
-    1
+    null
    ],
    [
     "2026-11-13",
@@ -547,11 +547,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-11",
-    3821,
-    4664,
-    253,
-    271,
-    null
+    5122,
+    6008,
+    324,
+    344,
+    0
    ]
   ],
   "posts": [
@@ -560,8 +560,8 @@ const SOCIAL = {
     "type": "사진",
     "title": "14년 검증된 방법에, AI를 더했습니다! 🚀",
     "url": "https://www.instagram.com/p/Dgq7mnuA2pl/",
-    "views": 195,
-    "reach": 123,
+    "views": 202,
+    "reach": 125,
     "likes": 3,
     "comments": 1,
     "saved": 0,
@@ -572,8 +572,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 잔금 날, 이거 하나 놓치면 수억 원이 묶입니다!",
     "url": "https://www.instagram.com/reel/DgeLIX7AeRW/",
-    "views": 5623,
-    "reach": 4785,
+    "views": 5629,
+    "reach": 4795,
     "likes": 16,
     "comments": 0,
     "saved": 89,
@@ -584,20 +584,20 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 258956,
-    "reach": 232980,
-    "likes": 1004,
+    "views": 260280,
+    "reach": 234188,
+    "likes": 1007,
     "comments": 9,
-    "saved": 5046,
-    "shares": 1373
+    "saved": 5089,
+    "shares": 1387
    },
    {
     "date": "2026-12-01 12:13",
     "type": "릴스",
     "title": "중개사님 계약서, AI한테 실수 걸리는 순간 손님은 떠납니다 🚨",
     "url": "https://www.instagram.com/reel/DgY_L6CMO6H/",
-    "views": 414,
-    "reach": 352,
+    "views": 418,
+    "reach": 354,
     "likes": 8,
     "comments": 0,
     "saved": 1,
@@ -608,7 +608,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "계약하고 나서 후회하기 싫으면, 도장 찍기 전에 이거 먼저 하세요 ✋",
     "url": "https://www.instagram.com/reel/DgWsn8bAVB4/",
-    "views": 560,
+    "views": 564,
     "reach": 460,
     "likes": 6,
     "comments": 0,
@@ -656,8 +656,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나옵니다",
     "url": "https://www.instagram.com/reel/DgE-7BJgYU4/",
-    "views": 45497,
-    "reach": 41019,
+    "views": 45514,
+    "reach": 41035,
     "likes": 83,
     "comments": 64,
     "saved": 69,
@@ -668,8 +668,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "AI 쓰는데 계약은 그대로라면?",
     "url": "https://www.instagram.com/reel/Df6v2kggJnI/",
-    "views": 127,
-    "reach": 95,
+    "views": 128,
+    "reach": 96,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -916,7 +916,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-12 13:11"
+  "updated": "2026-12-12 17:15"
  },
  "th": {
   "account": "neob121014",
@@ -1034,7 +1034,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-10",
-    61
+    65
+   ],
+   [
+    "2026-12-11",
+    0
    ]
   ],
   "posts": [
@@ -1042,7 +1046,7 @@ const SOCIAL = {
     "date": "2026-12-11 21:28",
     "title": "일을 24년 했는데",
     "url": "https://www.threads.com/@neob121014/post/DgzuobGlFUE",
-    "views": 28,
+    "views": 29,
     "likes": 3,
     "replies": 3,
     "reposts": 0,
@@ -1097,7 +1101,7 @@ const SOCIAL = {
     "date": "2026-12-07 08:40",
     "title": "싱크대 문 열어 봐도 돼요?",
     "url": "https://www.threads.com/@neob121014/post/DgoDnbMlAQP",
-    "views": 178,
+    "views": 179,
     "likes": 4,
     "replies": 5,
     "reposts": 2,
@@ -1119,7 +1123,7 @@ const SOCIAL = {
     "date": "2026-12-04 11:35",
     "title": "오늘은 공인중개사협회 교육 현장에서 창업 관련 강의를 진행하고 있어!",
     "url": "https://www.threads.com/@neob121014/post/DggpQwzkREC",
-    "views": 910,
+    "views": 912,
     "likes": 25,
     "replies": 7,
     "reposts": 2,
@@ -1325,7 +1329,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-12 13:12"
+  "updated": "2026-12-12 17:16"
  },
  "blog": {
   "account": "neovoll",
@@ -1677,7 +1681,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-12 12:57"
+  "updated": "2026-12-12 17:01"
  },
- "updated": "2026-12-12 13:12"
+ "updated": "2026-12-12 17:16"
 };
