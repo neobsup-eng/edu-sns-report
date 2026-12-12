@@ -115,7 +115,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-12",
-    629,
+    631,
     153,
     155
    ]
@@ -547,9 +547,9 @@ const SOCIAL = {
    ],
    [
     "2026-12-11",
-    5122,
-    6008,
-    324,
+    5139,
+    6036,
+    327,
     344,
     0
    ]
@@ -560,8 +560,8 @@ const SOCIAL = {
     "type": "사진",
     "title": "14년 검증된 방법에, AI를 더했습니다! 🚀",
     "url": "https://www.instagram.com/p/Dgq7mnuA2pl/",
-    "views": 202,
-    "reach": 125,
+    "views": 204,
+    "reach": 126,
     "likes": 3,
     "comments": 1,
     "saved": 0,
@@ -572,7 +572,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 잔금 날, 이거 하나 놓치면 수억 원이 묶입니다!",
     "url": "https://www.instagram.com/reel/DgeLIX7AeRW/",
-    "views": 5629,
+    "views": 5630,
     "reach": 4795,
     "likes": 16,
     "comments": 0,
@@ -584,12 +584,12 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 260280,
-    "reach": 234188,
-    "likes": 1007,
+    "views": 260656,
+    "reach": 234462,
+    "likes": 1012,
     "comments": 9,
-    "saved": 5089,
-    "shares": 1387
+    "saved": 5099,
+    "shares": 1397
    },
    {
     "date": "2026-12-01 12:13",
@@ -608,8 +608,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "계약하고 나서 후회하기 싫으면, 도장 찍기 전에 이거 먼저 하세요 ✋",
     "url": "https://www.instagram.com/reel/DgWsn8bAVB4/",
-    "views": 564,
-    "reach": 460,
+    "views": 565,
+    "reach": 461,
     "likes": 6,
     "comments": 0,
     "saved": 4,
@@ -656,8 +656,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나옵니다",
     "url": "https://www.instagram.com/reel/DgE-7BJgYU4/",
-    "views": 45514,
-    "reach": 41035,
+    "views": 45519,
+    "reach": 41037,
     "likes": 83,
     "comments": 64,
     "saved": 69,
@@ -916,7 +916,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-12 17:15"
+  "updated": "2026-12-12 18:31"
  },
  "th": {
   "account": "neob121014",
@@ -1329,7 +1329,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-12 17:16"
+  "updated": "2026-12-12 18:31"
  },
  "blog": {
   "account": "neovoll",
@@ -1364,7 +1364,7 @@ const SOCIAL = {
    [
     "2026-12-12",
     850,
-    61781
+    61783
    ]
   ],
   "visitors": [
@@ -1406,7 +1406,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-12",
-    1
+    3
    ]
   ],
   "posts": [
@@ -1681,7 +1681,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-12 17:01"
+  "updated": "2026-12-12 18:16"
  },
- "updated": "2026-12-12 17:16"
+ "updated": "2026-12-12 18:31"
 };
