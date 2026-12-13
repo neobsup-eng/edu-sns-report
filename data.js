@@ -106,9 +106,10 @@ const YT = {
             ["2026-12-12 12:57",255,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",263,null,null,null,null,null,1,null,null],
             ["2026-12-12 17:01",255,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",266,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",266,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",311,null,null,null,null,null,null,null,null]],
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준 (스튜디오 상세 수치는 확인 후 반영)"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준 (스튜디오 상세 수치는 확인 후 반영)"
     },
     "NfWY3WyGRNc": {
       published: "2026-12-10 11:30",
@@ -117,9 +118,10 @@ const YT = {
             ["2026-12-12 12:57",162,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",162,null,null,null,null,null,0,null,null],
             ["2026-12-12 17:01",162,null,null,null,null,null,0,null,null],
-            ["2026-12-12 18:16",162,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",162,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",164,null,null,null,null,null,null,null,null]],
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준 (스튜디오 상세 수치는 확인 후 반영)"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준 (스튜디오 상세 수치는 확인 후 반영)"
     },
     "KVuITzliJ_4": {
       published: "2026-12-10 20:00",
@@ -128,9 +130,10 @@ const YT = {
             ["2026-12-12 12:57",237,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",238,null,null,null,null,null,0,null,null],
             ["2026-12-12 17:01",237,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",240,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",240,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",247,null,null,null,null,null,null,null,null]],
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준 (스튜디오 상세 수치는 확인 후 반영)"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준 (스튜디오 상세 수치는 확인 후 반영)"
     },
     "lDqkwegoYRw": {
       published: "2026-12-11 09:00",
@@ -139,9 +142,10 @@ const YT = {
             ["2026-12-12 12:57",102,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",102,null,null,null,null,null,0,null,null],
             ["2026-12-12 17:01",104,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",104,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",104,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",128,null,null,null,null,null,null,null,null]],
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준 (스튜디오 상세 수치는 확인 후 반영)"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준 (스튜디오 상세 수치는 확인 후 반영)"
     },
     "3vRe8i4MGEo": {
       published: "2026-12-06 10:00",
@@ -154,9 +158,10 @@ const YT = {
             ["2026-12-12 12:57",1053,null,null,null,null,null,2,null,null],
             ["2026-12-12 17:00",1054,null,null,null,null,null,2,null,null],
             ["2026-12-12 17:01",1054,null,null,null,null,null,2,null,null],
-            ["2026-12-12 18:16",1054,null,null,null,null,null,2,null,null]],
+            ["2026-12-12 18:16",1054,null,null,null,null,null,2,null,null],
+            ["2026-12-13 18:41",1057,null,null,null,null,null,2,null,null]],
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준 (스튜디오 상세 수치는 확인 후 반영)"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준 (스튜디오 상세 수치는 확인 후 반영)"
     },
     "Wt86iExdmkw": {
       published: "2026-12-06 12:00",
@@ -171,9 +176,10 @@ const YT = {
             ["2026-12-12 12:57",988,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",988,null,null,null,null,null,3,null,null],
             ["2026-12-12 17:01",988,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",988,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",988,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",993,null,null,null,null,null,null,null,null]],
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준 (스튜디오 상세 수치는 확인 후 반영)"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준 (스튜디오 상세 수치는 확인 후 반영)"
     },
     "D2xFwbRlkVw": {
       published: "2026-12-05 11:30",
@@ -204,10 +210,11 @@ const YT = {
             ["2026-12-12 12:57",1120,null,null,null,null,null,7,null,null],
             ["2026-12-12 17:00",1120,null,null,null,null,null,7,null,null],
             ["2026-12-12 17:01",1120,null,null,null,null,null,7,null,null],
-            ["2026-12-12 18:16",1120,null,null,null,null,null,7,null,null]],
+            ["2026-12-12 18:16",1120,null,null,null,null,null,7,null,null],
+            ["2026-12-13 18:41",1121,null,null,null,null,null,7,null,null]],
       stayed: 33.7,
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 12/05 18:42 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 12/05 18:42 스튜디오 확인값"
     },
     "k-_qdKLhjl8": {
       published: "2026-12-05 18:00",
@@ -224,10 +231,11 @@ const YT = {
             ["2026-12-12 12:57",451,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",451,null,null,null,null,null,1,null,null],
             ["2026-12-12 17:01",451,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",452,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",452,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",457,null,null,null,null,null,null,null,null]],
       stayed: 18.9,
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 12/05 18:42 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 12/05 18:42 스튜디오 확인값"
     },
     "Gzsl4X08-R0": {
       published: "2026-12-02 10:30",
@@ -262,10 +270,11 @@ const YT = {
             ["2026-12-12 12:57",1181,null,null,null,null,null,4,null,null],
             ["2026-12-12 17:00",1181,null,null,null,null,null,4,null,null],
             ["2026-12-12 17:01",1181,null,null,null,null,null,4,null,null],
-            ["2026-12-12 18:16",1181,null,null,null,null,null,4,null,null]],
+            ["2026-12-12 18:16",1181,null,null,null,null,null,4,null,null],
+            ["2026-12-13 18:41",1184,null,null,null,null,null,4,null,null]],
       stayed: 49.0,
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 12/05 18:28 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 12/05 18:28 스튜디오 확인값"
     },
     "yf-sFjhTYQU": {
       published: "2026-12-02 10:30",
@@ -284,10 +293,11 @@ const YT = {
             ["2026-12-12 12:57",1369,null,null,null,null,null,7,null,null],
             ["2026-12-12 17:00",1369,null,null,null,null,null,7,null,null],
             ["2026-12-12 17:01",1369,null,null,null,null,null,7,null,null],
-            ["2026-12-12 18:16",1369,null,null,null,null,null,7,null,null]],
+            ["2026-12-12 18:16",1369,null,null,null,null,null,7,null,null],
+            ["2026-12-13 18:41",1372,null,null,null,null,null,7,null,null]],
       stayed: 45.2,
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 12/05 18:28 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 12/05 18:28 스튜디오 확인값"
     },
     "F6gV27X1zrQ": {
       published: "2026-12-02 10:52",
@@ -307,10 +317,11 @@ const YT = {
             ["2026-12-12 12:57",273,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",273,null,null,null,null,null,1,null,null],
             ["2026-12-12 17:01",273,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",273,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",273,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",275,null,null,null,null,null,null,null,null]],
       stayed: 21.8,
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 12/05 18:28 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 12/05 18:28 스튜디오 확인값"
     },
     "G8PXmmqQKfg": {
       published: "2026-12-02 11:00",
@@ -331,10 +342,11 @@ const YT = {
             ["2026-12-12 12:57",870,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",870,null,null,null,null,null,1,null,null],
             ["2026-12-12 17:01",870,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",870,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",870,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",873,null,null,null,null,null,null,null,null]],
       stayed: 25.7,
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 12/05 18:28 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 12/05 18:28 스튜디오 확인값"
     },
     "e57vQJmn6Fw": {
       published: "2026-12-01 11:45",
@@ -356,9 +368,10 @@ const YT = {
             ["2026-12-12 12:57",789,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",789,null,null,null,null,null,6,null,null],
             ["2026-12-12 17:01",789,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",789,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",789,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",789,null,null,null,null,null,null,null,null]],
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 12/03 17:23 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 12/03 17:23 스튜디오 확인값"
     },
     "L2bkOI99Usw": {
       published: "2026-11-26 10:00",
@@ -381,9 +394,10 @@ const YT = {
             ["2026-12-12 12:57",456,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",457,null,null,null,null,null,3,null,null],
             ["2026-12-12 17:01",457,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",457,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",457,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",461,null,null,null,null,null,null,null,null]],
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:40 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:40 스튜디오 확인값"
     },
     "62l88Tc8Ays": {
       published: "2026-11-26 10:45",
@@ -406,9 +420,10 @@ const YT = {
             ["2026-12-12 12:57",485,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",485,null,null,null,null,null,5,null,null],
             ["2026-12-12 17:01",486,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",486,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",486,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",488,null,null,null,null,null,null,null,null]],
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:40 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:40 스튜디오 확인값"
     },
     "yyhlkcgbwmE": {
       published: "2026-11-26 11:00",
@@ -431,9 +446,10 @@ const YT = {
             ["2026-12-12 12:57",483,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",483,null,null,null,null,null,1,null,null],
             ["2026-12-12 17:01",483,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",483,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",483,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",484,null,null,null,null,null,null,null,null]],
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:40 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:40 스튜디오 확인값"
     },
     "-gtZ39Wa_Xc": {
       published: "2026-11-27 10:00",
@@ -457,9 +473,10 @@ const YT = {
             ["2026-12-12 12:57",315,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",315,null,null,null,null,null,5,null,null],
             ["2026-12-12 17:01",315,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",315,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",315,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",316,null,null,null,null,null,null,null,null]],
       sources: [["탐색 기능",246],["알림",18],["기타",14]],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/30 15:40 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/30 15:40 스튜디오 확인값"
     },
     "PwuRTb636fg": {
       published: "2026-11-27 10:30",
@@ -483,9 +500,10 @@ const YT = {
             ["2026-12-12 12:57",268,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",270,null,null,null,null,null,4,null,null],
             ["2026-12-12 17:01",268,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",270,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",270,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",273,null,null,null,null,null,null,null,null]],
       sources: [["탐색 기능",168],["알림",27],["기타",23]],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/30 15:40 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/30 15:40 스튜디오 확인값"
     },
     "3sCtI_RJmfk": {
       published: "2026-11-27 11:00",
@@ -509,9 +527,10 @@ const YT = {
             ["2026-12-12 12:57",383,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",387,null,null,null,null,null,0,null,null],
             ["2026-12-12 17:01",387,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",387,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",387,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",399,null,null,null,null,null,null,null,null]],
       sources: [["탐색 기능",211],["외부",36],["기타",37]],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/30 15:40 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/30 15:40 스튜디오 확인값"
     },
     "s7RNnvmi2qU": {
       published: "2026-11-28 10:00",
@@ -535,9 +554,10 @@ const YT = {
             ["2026-12-12 12:57",570,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",570,null,null,null,null,null,3,null,null],
             ["2026-12-12 17:01",570,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",570,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",570,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",573,null,null,null,null,null,null,null,null]],
       sources: [["탐색 기능",316],["외부",73],["기타",36]],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/30 15:40 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/30 15:40 스튜디오 확인값"
     },
     "DgFDdMX7TAQ": {
       published: "2026-11-28 10:30",
@@ -561,9 +581,10 @@ const YT = {
             ["2026-12-12 12:57",528,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",528,null,null,null,null,null,2,null,null],
             ["2026-12-12 17:01",528,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",528,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",528,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",532,null,null,null,null,null,null,null,null]],
       sources: [["탐색 기능",296],["외부",67],["기타",38]],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/30 15:40 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/30 15:40 스튜디오 확인값"
     },
     "renKqW0ORQA": {
       published: "2026-11-28 11:00",
@@ -587,9 +608,10 @@ const YT = {
             ["2026-12-12 12:57",448,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",452,null,null,null,null,null,2,null,null],
             ["2026-12-12 17:01",452,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",452,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",452,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",455,null,null,null,null,null,null,null,null]],
       sources: [["탐색 기능",240],["YouTube 검색",14],["기타",29]],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/30 15:40 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/30 15:40 스튜디오 확인값"
     },
     "D0Ri2BMV11Q": {
       published: "2026-11-28 11:30",
@@ -613,9 +635,10 @@ const YT = {
             ["2026-12-12 12:57",571,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",572,null,null,null,null,null,3,null,null],
             ["2026-12-12 17:01",572,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",572,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",572,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",577,null,null,null,null,null,null,null,null]],
       sources: [["탐색 기능",306],["YouTube 검색",21],["기타",28]],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/30 15:40 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/30 15:40 스튜디오 확인값"
     },
     "HQg3TPb9Vgw": {
       published: "2026-11-26 07:30",
@@ -639,10 +662,11 @@ const YT = {
             ["2026-12-12 12:57",1624,null,null,null,null,null,15,null,null],
             ["2026-12-12 17:00",1624,null,null,null,null,null,15,null,null],
             ["2026-12-12 17:01",1624,null,null,null,null,null,15,null,null],
-            ["2026-12-12 18:16",1625,null,null,null,null,null,15,null,null]],
+            ["2026-12-12 18:16",1625,null,null,null,null,null,15,null,null],
+            ["2026-12-13 18:41",1629,null,null,null,null,null,15,null,null]],
       stayed: 60.2,
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:05 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:05 스튜디오 확인값"
     },
     "HDVjHeQIC9Y": {
       published: "2026-11-24 07:30",
@@ -669,10 +693,11 @@ const YT = {
             ["2026-12-12 12:57",1138,null,null,null,null,null,7,null,null],
             ["2026-12-12 17:00",1138,null,null,null,null,null,7,null,null],
             ["2026-12-12 17:01",1138,null,null,null,null,null,7,null,null],
-            ["2026-12-12 18:16",1138,null,null,null,null,null,7,null,null]],
+            ["2026-12-12 18:16",1138,null,null,null,null,null,7,null,null],
+            ["2026-12-13 18:41",1138,null,null,null,null,null,7,null,null]],
       stayed: 28.0,
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:05 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:05 스튜디오 확인값"
     },
     "naFcedRcYK8": {
       published: "2026-11-22 07:30",
@@ -699,10 +724,11 @@ const YT = {
             ["2026-12-12 12:57",1424,null,null,null,null,null,3,null,null],
             ["2026-12-12 17:00",1424,null,null,null,null,null,3,null,null],
             ["2026-12-12 17:01",1424,null,null,null,null,null,3,null,null],
-            ["2026-12-12 18:16",1424,null,null,null,null,null,3,null,null]],
+            ["2026-12-12 18:16",1424,null,null,null,null,null,3,null,null],
+            ["2026-12-13 18:41",1424,null,null,null,null,null,3,null,null]],
       stayed: 34.4,
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:05 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:05 스튜디오 확인값"
     },
     "4q-ipiHg36w": {
       published: "2026-11-21 18:30",
@@ -756,10 +782,11 @@ const YT = {
             ["2026-12-12 12:57",1156,null,null,null,null,null,3,null,null],
             ["2026-12-12 17:00",1156,null,null,null,null,null,3,null,null],
             ["2026-12-12 17:01",1156,null,null,null,null,null,3,null,null],
-            ["2026-12-12 18:16",1156,null,null,null,null,null,3,null,null]],
+            ["2026-12-12 18:16",1156,null,null,null,null,null,3,null,null],
+            ["2026-12-13 18:41",1156,null,null,null,null,null,3,null,null]],
       stayed: 36.0,
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:05 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:05 스튜디오 확인값"
     },
     "JkT9AnFXLFA": {
       published: "2026-11-17 18:30",
@@ -795,9 +822,10 @@ const YT = {
             ["2026-12-12 12:57",636,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",636,null,null,null,null,null,8,null,null],
             ["2026-12-12 17:01",636,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",636,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",636,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",636,null,null,null,null,null,null,null,null]],
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:05 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:05 스튜디오 확인값"
     },
     "nKEjdzGH_ek": {
       published: "2026-11-11 18:30",
@@ -835,9 +863,10 @@ const YT = {
             ["2026-12-12 12:57",951,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",952,null,null,null,null,null,9,null,null],
             ["2026-12-12 17:01",952,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",953,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",953,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",953,null,null,null,null,null,null,null,null]],
       sources: [["탐색 기능",317],["알림",26],["기타",58]],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:05 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:05 스튜디오 확인값"
     },
     // 스튜디오(크롬 확장) 연결이 안 될 때는 공개 페이지 숫자(조회수·좋아요)만 적고 나머지는 null → 화면에 "-"
     "IBrG8XjfaZA": {
@@ -873,10 +902,11 @@ const YT = {
             ["2026-12-12 12:57",1156,null,null,null,null,null,9,null,null],
             ["2026-12-12 17:00",1156,null,null,null,null,null,9,null,null],
             ["2026-12-12 17:01",1156,null,null,null,null,null,9,null,null],
-            ["2026-12-12 18:16",1156,null,null,null,null,null,9,null,null]],
+            ["2026-12-12 18:16",1156,null,null,null,null,null,9,null,null],
+            ["2026-12-13 18:41",1156,null,null,null,null,null,9,null,null]],
       stayed: 51.5,
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:05 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:05 스튜디오 확인값"
     },
     "i_tVqryxVKs": {
       published: "2026-11-14 18:30",
@@ -914,10 +944,11 @@ const YT = {
             ["2026-12-12 12:57",849,null,null,null,null,null,null,null,null],
             ["2026-12-12 17:00",849,null,null,null,null,null,5,null,null],
             ["2026-12-12 17:01",849,null,null,null,null,null,null,null,null],
-            ["2026-12-12 18:16",849,null,null,null,null,null,null,null,null]],
+            ["2026-12-12 18:16",849,null,null,null,null,null,null,null,null],
+            ["2026-12-13 18:41",851,null,null,null,null,null,null,null,null]],
       stayed: 35.9,
       sources: [],
-      note: "조회수·좋아요는 12/12 18:16 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:05 스튜디오 확인값"
+      note: "조회수·좋아요는 12/13 18:41 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·댓글·구독은 11/28 16:05 스튜디오 확인값"
     }
   },
   // 네오비TV 채널 비교 — 최근 3개월 동안 채널에 올라온 영상(우리 영상 제외). 유튜브 탭 '네오비TV 최근 영상과 비교'에 표시
