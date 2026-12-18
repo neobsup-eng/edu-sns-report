@@ -11,15 +11,15 @@
 | `social.js` | 블로그·인스타·스레드(·틱톡·클립) 숫자. **collector가 통째로 다시 쓰는 파일이라 손으로 고치지 않는다** |
 | `data.js` | 유튜브 일정표(`YT.schedule`)·영상별 기록(`YT.results`)·채널 비교(`YT.compare`)·링크 전환(`LINKS_REAL`). 일정표·스튜디오 값·링크는 손으로 고침 |
 | `collector/` | 숫자 모으는 프로그램. `run.py`가 `STEPS` 순서대로 실행 |
-| `.github/workflows/daily.yml` | 매일 17:00(한국) 클라우드에서 `collector/run.py` 실행(블로그·인스타·스레드·틱톡) → 바뀐 숫자 commit → 링크 자동 반영 |
+| `.github/workflows/daily.yml` | 매일 17시 무렵(한국, 대표님 PC가 16:50 수집 뒤 바로 부름 · 예비 예약 17:37) 클라우드에서 `collector/run.py` 실행(블로그·인스타·스레드·틱톡) → 바뀐 숫자 commit → 링크 자동 반영 |
 
 채널별 수집 방법:
 - **네이버 블로그 neovoll** (`collector/naver_blog.py`) — 로그인 없이 공개 정보: 이웃 수·누적 방문자·일별 방문자(최근 5일씩, 매일 쌓임)·최근 글 30개의 공감·댓글·공유. 글별 조회수·유입 경로는 블로그 주인 로그인이 있어야 해서 없음. 블로그를 바꾸려면 `BLOG_ID`만 바꾼다.
-- **유튜브 네오비TV** (`collector/youtube.py`) — 공개 페이지 조회수·좋아요. **12/17부터 유튜브가 클라우드 서버를 막아(429) 대표님 PC가 매일 16:40에 돌려 push한다**(아래 네이버 클립과 같은 도구 `tools/edu_pc_collect.py`). 설명란에 `OUR_LINKS` 측정 링크가 있거나 제목에 `OUR_TITLES` 시리즈 이름(예: "중개사 AI 활용")이 있는 새 영상은 일정표에 자동 추가. 그 외 교육팀 영상은 `YT.schedule`에 직접 넣거나, 교육팀이 쓰는 측정 링크 코드를 `OUR_LINKS`에 추가. 클릭률·평균 시청은 스튜디오에서만 보여서 자동이 아니다.
+- **유튜브 네오비TV** (`collector/youtube.py`) — 공개 페이지 조회수·좋아요. **12/17부터 유튜브가 클라우드 서버를 막아(429) 대표님 PC가 매일 16:50에 돌려 push한다**(아래 네이버 클립과 같은 도구 `tools/edu_pc_collect.py`). 설명란에 `OUR_LINKS` 측정 링크가 있거나 제목에 `OUR_TITLES` 시리즈 이름(예: "중개사 AI 활용")이 있는 새 영상은 일정표에 자동 추가. 그 외 교육팀 영상은 `YT.schedule`에 직접 넣거나, 교육팀이 쓰는 측정 링크 코드를 `OUR_LINKS`에 추가. 클릭률·평균 시청은 스튜디오에서만 보여서 자동이 아니다.
 - **인스타그램 neob121014** (`collector/instagram.py`) — 메타 공식 통계, 열쇠 `INSTAGRAM_ACCESS_TOKEN`(만료 없음).
 - **스레드 neob121014** (`collector/threads.py`) — 메타 공식 통계. 열쇠는 60일 수명이라 `threads_token.py`가 7일마다 갱신해 암호 건 파일 `collector/threads_token.enc`에 남긴다(비밀번호 `TOKEN_KEY`는 Secrets에만).
 - **틱톡 neob_official** (`collector/tiktok.py`, 12/18 연결) — 틱톡 공식 통계(개발자 앱 샌드박스): 팔로워·받은 좋아요·영상 수 + 영상별 조회·좋아요·댓글·공유. 열쇠 `TIKTOK_CLIENT_KEY`·`TIKTOK_CLIENT_SECRET`·`TIKTOK_REFRESH_TOKEN`. 갱신 열쇠가 바뀔 수 있어 스레드처럼 `collector/tiktok_token.enc`(TOKEN_KEY로 풂)에 남긴다.
-- **네이버 클립 neob_official** (12/18 연결) — 통계는 네이버 로그인이 있어야 해서 **클라우드가 아니라 대표님 PC**에서 모은다: `부동산이즈블로그/tools/edu_pc_collect.py`가 매일 16:40(작업 스케줄러 「교육팀 유튜브·클립 숫자」) 유튜브와 클립 스튜디오 숫자를 넣고 push. 그 PC가 꺼져 있던 날은 유튜브·클립 숫자가 전날 그대로다(다음에 켜지면 바로 돔). 로그인이 풀리면 그 PC에서 `python -X utf8 tools/edu_pc_collect.py --login`. 공개 주소는 `https://clip.naver.com/@neob_official`('@' 필수).
+- **네이버 클립 neob_official** (12/18 연결) — 통계는 네이버 로그인이 있어야 해서 **클라우드가 아니라 대표님 PC**에서 모은다: `부동산이즈블로그/tools/edu_pc_collect.py`가 매일 16:50(작업 스케줄러 「교육팀 유튜브·클립 숫자」, 다 올리면 클라우드 갱신을 바로 부름) 유튜브와 클립 스튜디오 숫자를 넣고 push. 그 PC가 꺼져 있던 날은 유튜브·클립 숫자가 전날 그대로다(다음에 켜지면 바로 돔). 로그인이 풀리면 그 PC에서 `python -X utf8 tools/edu_pc_collect.py --login`. 공개 주소는 `https://clip.naver.com/@neob_official`('@' 필수).
 
 ## 수정 요청을 받았을 때
 1. 저장소를 받아(`git clone`) 고칠 파일을 찾는다. 화면 글자·표·그래프는 `index.html`, 유튜브 영상 목록은 `data.js`.
