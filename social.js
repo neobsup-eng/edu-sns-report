@@ -2198,7 +2198,7 @@ const SOCIAL = {
     "public": true
    }
   ],
-  "updated": "2026-12-18 15:49"
+  "updated": "2026-12-18 16:24"
  },
  "tt": {
   "account": "neob_official",
