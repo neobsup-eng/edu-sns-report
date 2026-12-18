@@ -2102,7 +2102,7 @@ const SOCIAL = {
     "date": "2026-12-17 18:30",
     "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=BED3FE3E386214B63725A1F9C4B3F1CB3996",
-    "views": 2,
+    "views": 6,
     "likes": 0,
     "sec": 94,
     "public": true
@@ -2111,7 +2111,7 @@ const SOCIAL = {
     "date": "2026-12-15 18:30",
     "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=ED9B7BA655AAFCCE6AE4ACB9DC3074B7360C",
-    "views": 14,
+    "views": 17,
     "likes": 0,
     "sec": 63,
     "public": true
@@ -2120,7 +2120,7 @@ const SOCIAL = {
     "date": "2026-12-13 18:30",
     "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=8FEBBC1A670FC2429A556B6B5B9D32A30733",
-    "views": 22,
+    "views": 24,
     "likes": 0,
     "sec": 60,
     "public": true
@@ -2192,13 +2192,13 @@ const SOCIAL = {
     "date": "2026-11-28 18:30",
     "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=CEC29D501694AE3418AC231E17F531B10E29",
-    "views": 51,
+    "views": 52,
     "likes": 0,
     "sec": 127,
     "public": true
    }
   ],
-  "updated": "2026-12-18 15:40"
+  "updated": "2026-12-18 15:49"
  },
  "tt": {
   "account": "neob_official",
