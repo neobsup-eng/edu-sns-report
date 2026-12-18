@@ -151,7 +151,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-18",
-    715,
+    718,
     152,
     156
    ]
@@ -631,10 +631,10 @@ const SOCIAL = {
    ],
    [
     "2026-12-17",
-    5673,
-    5918,
-    324,
-    360,
+    6053,
+    6221,
+    347,
+    376,
     null
    ]
   ],
@@ -644,20 +644,20 @@ const SOCIAL = {
     "type": "릴스",
     "title": "공인중개사 자격증 취득했다고 바로 중개업을 시작해도 될까요? 🤔",
     "url": "https://www.instagram.com/reel/DhC3GP3hD_f/",
-    "views": 1229,
-    "reach": 1114,
-    "likes": 11,
+    "views": 1294,
+    "reach": 1161,
+    "likes": 12,
     "comments": 0,
     "saved": 3,
-    "shares": 1
+    "shares": 2
    },
    {
     "date": "2026-12-08 11:28",
     "type": "사진",
     "title": "14년 검증된 방법에, AI를 더했습니다! 🚀",
     "url": "https://www.instagram.com/p/Dgq7mnuA2pl/",
-    "views": 257,
-    "reach": 155,
+    "views": 260,
+    "reach": 157,
     "likes": 6,
     "comments": 1,
     "saved": 0,
@@ -668,7 +668,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 잔금 날, 이거 하나 놓치면 수억 원이 묶입니다!",
     "url": "https://www.instagram.com/reel/DgeLIX7AeRW/",
-    "views": 5750,
+    "views": 5751,
     "reach": 4891,
     "likes": 17,
     "comments": 0,
@@ -680,19 +680,19 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 310674,
-    "reach": 278752,
-    "likes": 1364,
+    "views": 310973,
+    "reach": 279012,
+    "likes": 1366,
     "comments": 11,
-    "saved": 6909,
-    "shares": 1993
+    "saved": 6924,
+    "shares": 1997
    },
    {
     "date": "2026-12-01 12:13",
     "type": "릴스",
     "title": "중개사님 계약서, AI한테 실수 걸리는 순간 손님은 떠납니다 🚨",
     "url": "https://www.instagram.com/reel/DgY_L6CMO6H/",
-    "views": 458,
+    "views": 459,
     "reach": 385,
     "likes": 9,
     "comments": 0,
@@ -704,8 +704,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "계약하고 나서 후회하기 싫으면, 도장 찍기 전에 이거 먼저 하세요 ✋",
     "url": "https://www.instagram.com/reel/DgWsn8bAVB4/",
-    "views": 613,
-    "reach": 499,
+    "views": 614,
+    "reach": 500,
     "likes": 7,
     "comments": 0,
     "saved": 5,
@@ -752,8 +752,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나옵니다",
     "url": "https://www.instagram.com/reel/DgE-7BJgYU4/",
-    "views": 45935,
-    "reach": 41408,
+    "views": 45936,
+    "reach": 41409,
     "likes": 83,
     "comments": 66,
     "saved": 69,
@@ -1000,7 +1000,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-18 15:24"
+  "updated": "2026-12-18 16:25"
  },
  "th": {
   "account": "neob121014",
@@ -1166,7 +1166,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-16",
-    90
+    93
    ]
   ],
   "posts": [
@@ -1174,7 +1174,7 @@ const SOCIAL = {
     "date": "2026-12-18 08:29",
     "title": "12월에 집 보러 오는 손님들은",
     "url": "https://www.threads.com/@neob121014/post/DhEXETBDo9N",
-    "views": 20,
+    "views": 22,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -1240,7 +1240,7 @@ const SOCIAL = {
     "date": "2026-12-14 08:57",
     "title": "장사는 참 못하는 중개사야, 나.",
     "url": "https://www.threads.com/@neob121014/post/Dg6HFS-oJDX",
-    "views": 603,
+    "views": 604,
     "likes": 9,
     "replies": 0,
     "reposts": 1,
@@ -1534,7 +1534,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-18 15:25"
+  "updated": "2026-12-18 16:25"
  },
  "blog": {
   "account": "neovoll",
@@ -1942,7 +1942,7 @@ const SOCIAL = {
   ],
   "updated": "2026-12-18 15:09"
  },
- "updated": "2026-12-18 15:26",
+ "updated": "2026-12-18 16:26",
  "clip": {
   "account": "neob_official",
   "url": "https://clip.naver.com/@neob_official",
@@ -2271,7 +2271,7 @@ const SOCIAL = {
     "date": "2026-12-02 13:00",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요! 집을 구할 때 등기부…",
     "url": "https://www.tiktok.com/@neob_official/video/7714551702568946965",
-    "views": 183024,
+    "views": 183050,
     "likes": 2863,
     "comments": 27,
     "shares": 2306
@@ -2481,7 +2481,7 @@ const SOCIAL = {
     "date": "2026-10-13 18:30",
     "title": "10/13 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7695655343535262982",
-    "views": 118,
+    "views": 119,
     "likes": 0,
     "comments": 0,
     "shares": 0
@@ -2957,8 +2957,8 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "videosChecked": "2026-12-18 15:26",
-  "updated": "2026-12-18 15:26",
+  "videosChecked": "2026-12-18 16:26",
+  "updated": "2026-12-18 16:26",
   "history": [
    [
     "2026-12-18",
