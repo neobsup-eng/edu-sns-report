@@ -18,7 +18,8 @@
 - **유튜브 네오비TV** (`collector/youtube.py`) — 공개 페이지 조회수·좋아요. 설명란에 `OUR_LINKS` 측정 링크가 있는 새 영상은 일정표에 자동 추가. 그 외 교육팀 영상은 `YT.schedule`에 직접 넣거나, 교육팀이 쓰는 측정 링크 코드를 `OUR_LINKS`에 추가. 클릭률·평균 시청은 스튜디오에서만 보여서 자동이 아니다.
 - **인스타그램 neob121014** (`collector/instagram.py`) — 메타 공식 통계, 열쇠 `INSTAGRAM_ACCESS_TOKEN`(만료 없음).
 - **스레드 neob121014** (`collector/threads.py`) — 메타 공식 통계. 열쇠는 60일 수명이라 `threads_token.py`가 7일마다 갱신해 암호 건 파일 `collector/threads_token.enc`에 남긴다(비밀번호 `TOKEN_KEY`는 Secrets에만).
-- **틱톡·네이버 클립** — 교육팀 계정 연결 전. `social.js`에 `tt`·`clip`이 없으면 화면에 "계정 연결 준비 중"이 뜬다.
+- **틱톡 neob_official** (`collector/tiktok.py`, 12/18 연결) — 틱톡 공식 통계(개발자 앱 샌드박스): 팔로워·받은 좋아요·영상 수 + 영상별 조회·좋아요·댓글·공유. 열쇠 `TIKTOK_CLIENT_KEY`·`TIKTOK_CLIENT_SECRET`·`TIKTOK_REFRESH_TOKEN`. 갱신 열쇠가 바뀔 수 있어 스레드처럼 `collector/tiktok_token.enc`(TOKEN_KEY로 풂)에 남긴다.
+- **네이버 클립 neob_official** (12/18 연결) — 통계는 네이버 로그인이 있어야 해서 **클라우드가 아니라 대표님 PC**에서 모은다: `부동산이즈블로그/tools/edu_clip_stats.py`가 매일 16:40(작업 스케줄러 「교육팀 클립 숫자」) 클립 스튜디오 숫자를 `social.js`의 `clip`에 넣고 push. 그 PC가 꺼져 있던 날은 클립 숫자가 전날 그대로다. 로그인이 풀리면 그 PC에서 `python -X utf8 tools/edu_clip_stats.py --login`. 공개 주소는 `https://clip.naver.com/@neob_official`('@' 필수).
 
 ## 수정 요청을 받았을 때
 1. 저장소를 받아(`git clone`) 고칠 파일을 찾는다. 화면 글자·표·그래프는 `index.html`, 유튜브 영상 목록은 `data.js`.
@@ -40,9 +41,12 @@
 | `INSTAGRAM_ACCESS_TOKEN` | 인스타 읽기 전용 시스템 사용자 토큰(만료 없음) |
 | `THREADS_ACCESS_TOKEN` | 스레드 처음 열쇠 (이후 갱신본은 `threads_token.enc`) |
 | `THREADS_USER_ID` | 스레드 계정 번호 |
-| `TOKEN_KEY` | `threads_token.enc`를 푸는 비밀번호 |
+| `TOKEN_KEY` | `threads_token.enc`·`tiktok_token.enc`를 푸는 비밀번호 |
+| `TIKTOK_CLIENT_KEY`·`TIKTOK_CLIENT_SECRET` | 틱톡 개발자 앱 열쇠 |
+| `TIKTOK_REFRESH_TOKEN` | 틱톡 처음 갱신 열쇠 (이후 갱신본은 `tiktok_token.enc`) |
 
 - 열쇠는 Secrets에만 둔다. 코드·화면·commit·채팅에 열쇠 값을 적거나 출력하지 않는다. 넣을 때는 `gh secret set 이름`에 표준입력으로 넘긴다.
+- **틱톡 열쇠가 끊겼을 때**(Actions에 "틱톡 열쇠 갱신 실패"): 대표님 PC에서 `tools/tiktok_auth.py`로 다시 연결 → 새 갱신 열쇠를 `TIKTOK_REFRESH_TOKEN`에 넣고 `collector/tiktok_token.enc`를 지운 뒤 Actions를 돌린다.
 - **스레드 열쇠가 끊겼을 때**(60일 넘게 갱신 못 함, Actions에 스레드 실패): 메타 개발자 화면에서 새 토큰을 만들어 `THREADS_ACCESS_TOKEN`을 바꾸고 `collector/threads_token.enc`를 지운 뒤 Actions를 돌린다.
 - 실패하면 GitHub가 저장소 주인 메일로 알린다. 한 채널이 실패해도 나머지 채널은 갱신된다.
 

@@ -12,7 +12,7 @@ from pathlib import Path
 import common as c
 
 HERE = Path(__file__).resolve().parent
-STEPS = ["naver_blog.py", "youtube.py", "instagram.py", "threads.py"]
+STEPS = ["naver_blog.py", "youtube.py", "instagram.py", "threads.py", "tiktok.py"]   # 네이버 클립은 로그인이 필요해 이 PC(tools/edu_clip_stats.py)에서
 
 
 def main():
