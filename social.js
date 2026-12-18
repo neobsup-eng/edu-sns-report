@@ -1945,7 +1945,7 @@ const SOCIAL = {
  "updated": "2026-12-18 15:26",
  "clip": {
   "account": "neob_official",
-  "url": "https://clip.naver.com/neob_official",
+  "url": "https://clip.naver.com/@neob_official",
   "history": [
    [
     "2026-12-18",
@@ -2187,7 +2187,7 @@ const SOCIAL = {
     "public": true
    }
   ],
-  "updated": "2026-12-18 15:07"
+  "updated": "2026-12-18 15:26"
  },
  "tt": {
   "account": "neob_official",
