@@ -15,6 +15,8 @@ HERE = Path(__file__).resolve().parent
 # 유튜브·네이버 클립은 대표님 PC(부동산이즈블로그/tools/edu_pc_collect.py, 매일 16:40)에서 모아 push
 #   유튜브: 12/17~ 클라우드 서버를 유튜브가 막음(429·시간 초과) / 클립: 네이버 로그인이 필요
 STEPS = ["naver_blog.py", "instagram.py", "threads.py", "tiktok.py"]
+# 블로그는 대표님 PC도 16:50에 먼저 모아 둠 → 클라우드에서 네이버가 막아도(12/18 403) 실패로 치지 않음
+SOFT = {"naver_blog.py"}
 
 
 def main():
@@ -29,6 +31,9 @@ def main():
             failed.append(step)
             continue
         if r.returncode != 0:
+            if step in SOFT:
+                print(f"{step} 실패 — 대표님 PC 수집값 유지", flush=True)
+                continue
             failed.append(step)
     data = c.load()
     data["updated"] = c.now().strftime("%Y-%m-%d %H:%M")   # 화면 위 '마지막 업데이트'
