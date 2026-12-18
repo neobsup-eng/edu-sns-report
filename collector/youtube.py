@@ -1,7 +1,7 @@
 """네오비TV 우리 영상 → data.js 의 YT.results / YT.schedule  (유튜브 공개 페이지, 로그인·열쇠 필요 없음)
 
   1. 일정표에서 '비공개 업로드'였던 영상이 공개됐으면 제목으로 찾아 '업로드 완료' 처리
-  2. 일정표에 없는 영상이라도 설명란에 우리 측정 링크(OUR_LINKS)가 있으면 자동으로 일정표에 추가
+  2. 일정표에 없는 영상이라도 설명란에 우리 측정 링크(OUR_LINKS)가 있거나 제목에 우리 시리즈 이름(OUR_TITLES)이 있으면 자동으로 일정표에 추가
   3. 공개 영상마다 조회수·좋아요를 YT.results log에 한 줄 추가
 클릭률·평균 시청·시청시간 같은 스튜디오 값은 공개 페이지에 없어 자동으로 못 채운다(스튜디오에서 보고 손으로).
 교육팀 새 영상에 다른 측정 링크를 쓰면 OUR_LINKS 에 코드를 추가한다 (옛 코드는 지우지 말 것).
@@ -18,6 +18,8 @@ from common import KST, get
 
 CHANNEL = "UCu573dHQd6y_PxBEpoITkpA"   # 네오비TV
 OUR_LINKS = {"6Dx1tVr": "부동산이지", "ZYLOWWv": "부동산이즈", "nYReUVC": "부동산이즈", "rPjzYvY": "부동산이즈"}
+# 측정 링크 없이 올리는 우리 시리즈는 제목에 들어간 말로 알아봄 (12/18: 피클 AI 활용 1편이 링크가 없어 빠졌음)
+OUR_TITLES = {"중개사 AI 활용": "네오비AI"}
 NOW = c.now()
 STAMP = NOW.strftime("%Y-%m-%d %H:%M")
 
@@ -165,9 +167,10 @@ def update_youtube(text):
         codes = [c for c in re.findall(r"vo\.la/(\w+)", desc) if c in OUR_LINKS]
         if "bdseasy.com/sign-up" in desc:   # 2026-11-30부터 부동산이지 측정 링크
             codes.append("6Dx1tVr")
-        if not info or not codes:
+        series = next((b for k, b in OUR_TITLES.items() if k in title), None)
+        if not info or not (codes or series):
             continue
-        brand = "부동산이즈" if any(OUR_LINKS[c] == "부동산이즈" for c in codes) else "부동산이지"
+        brand = series or ("부동산이즈" if any(OUR_LINKS[c] == "부동산이즈" for c in codes) else "부동산이지")
         kind = "쇼츠" if vid in SHORTS_SEEN else "롱폼"
         day = (info["published"] or STAMP)[:10]
         line = (f'    {{plan:"{day}", uploaded:"{day}", brand:"{brand}", type:"{kind}", status:"업로드 완료", id:"{vid}",\n'

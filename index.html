@@ -460,6 +460,11 @@ function drawYT(){
     const per = wkVids.map(x=>{ const m=daily(x.v.id); return wkDays.map(d=>m.has(d)?m.get(d):null); });
     const ds = wkVids.map((x,i)=>({label:`${x.v.brand.replace("부동산","")} ${x.v.type} · ${x.v.title.slice(0,20)}`,data:per[i],borderColor:pal[i%pal.length],backgroundColor:pal[i%pal.length]+"22",tension:.3,spanGaps:true,pointRadius:3}));
     ds.push({label:"합계",data:wkDays.map((d,j)=>per.some(p=>p[j]!=null)?sum(per,p=>p[j]||0):null),borderColor:"#94a3b8",borderDash:[5,4],tension:.3,spanGaps:true,pointRadius:3});
+    // 그 주 영상을 아직 하루밖에 확인 못 했으면 빈 그래프 대신 안내 (12/18: 처음 확인한 날 빈 칸이 오류처럼 보였음)
+    if(!per.some(p=>p.some(v=>v!=null))){
+      document.getElementById("c0").parentElement.outerHTML = `<div class="sub" style="padding:28px 0;text-align:center">이 주 영상은 ${md2(lastDay)}에 처음 확인했습니다. 하루 조회수는 전날과 뺀 값이라 다음 확인일부터 선이 그려집니다.</div>`;
+      return;
+    }
     charts.push(new Chart(document.getElementById("c0"),{type:"line",data:{labels:wkDays.map(dash),datasets:ds},
       options:{maintainAspectRatio:false,scales:{y:{beginAtZero:true}},plugins:{tooltip:{mode:"index",intersect:false}}}}));
   }
