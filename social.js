@@ -1599,7 +1599,7 @@ const SOCIAL = {
    [
     "2026-12-18",
     850,
-    61827
+    61829
    ]
   ],
   "visitors": [
@@ -1665,7 +1665,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-18",
-    2
+    4
    ]
   ],
   "posts": [
@@ -1940,7 +1940,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-18 16:29"
+  "updated": "2026-12-18 16:52"
  },
  "updated": "2026-12-18 16:30",
  "clip": {
@@ -2198,7 +2198,7 @@ const SOCIAL = {
     "public": true
    }
   ],
-  "updated": "2026-12-18 16:28"
+  "updated": "2026-12-18 16:52"
  },
  "tt": {
   "account": "neob_official",
