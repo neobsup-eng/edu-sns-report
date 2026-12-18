@@ -596,7 +596,7 @@ function drawCLIP(){
     card("팔로워", fmt(F[1]), H.length>1 ? `<div class="${F[1]>=B[1]?"up":"down"}">${dash(B[0])} 이후 ${sgn(F[1]-B[1])}</div>` : `<div class="na">${dash(F[0])} 첫 기록</div>`) +
     card("받은 좋아요", fmt(sum(S.clips,c=>c.likes||0)), `<div class="na">전체 클립 누적</div>`);
   const cols = `<th>내용 (첫 줄)</th><th>게시일</th><th class="r">길이</th><th class="r">누적 재생</th><th class="r">좋아요</th>`;
-  const row = c=>`<tr><td class="t"><a href="${S.url}" target="_blank">${c.title}</a>${c.public?"":' <span class="pill" style="background:#94a3b8">비공개</span>'}</td><td>${dash(c.date)} ${c.date.slice(11)}</td>
+  const row = c=>`<tr><td class="t"><a href="${c.url||S.url}" target="_blank">${c.title}</a>${c.public?"":' <span class="pill" style="background:#94a3b8">비공개</span>'}</td><td>${dash(c.date)} ${c.date.slice(11)}</td>
     <td class="r">${c.sec}초</td><td class="r">${nz(c.views)}</td><td class="r">${nz(c.likes)}</td></tr>`;
   const ageTot = sum(S.ages,a=>a[1]) || 1;
   document.getElementById("view").innerHTML = `
@@ -606,7 +606,7 @@ function drawCLIP(){
       <div class="card"><h3>유입 경로 <small>${S.weekLabel} 재생 기준</small></h3>${srcBars(S.sources.map(s=>[s[0],s[2]]),col)}</div>
       <div class="card"><h3>본 사람 연령대 <small>${S.weekLabel} 재생 기준</small></h3>${srcBars(S.ages.map(a=>[a[0],a[1]/ageTot*100]),col)}</div>
     </div>
-    <div class="row"><div class="card"><h3>클립별 성과 <small>주차를 누르면 목록 · 내용을 누르면 클립 채널로 이동</small></h3>${postWeeks(S.clips,"클립",cols,row)}</div></div>
+    <div class="row"><div class="card"><h3>클립별 성과 <small>주차를 누르면 목록 · 내용을 누르면 그 클립으로 이동</small></h3>${postWeeks(S.clips,"클립",cols,row)}</div></div>
     <div class="sub" style="margin-top:8px">채널 <a href="${S.url}" target="_blank">${S.account}</a> · 네이버 클립 크리에이터 스튜디오에서 자동으로 가져온 숫자이며, ${S.updated} 기준입니다.
       일별 재생수는 네이버가 하루 늦게 집계해 어제까지 표시됩니다. 클립별 재생은 올린 날부터 누적입니다.</div>`;
   charts.push(new Chart(document.getElementById("c1"),{type:"line",data:{labels:cur.map(f=>md(f.date)),datasets:[
