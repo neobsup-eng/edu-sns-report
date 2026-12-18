@@ -1940,7 +1940,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-18 15:09"
+  "updated": "2026-12-18 16:28"
  },
  "updated": "2026-12-18 16:26",
  "clip": {
@@ -2198,7 +2198,7 @@ const SOCIAL = {
     "public": true
    }
   ],
-  "updated": "2026-12-18 16:24"
+  "updated": "2026-12-18 16:28"
  },
  "tt": {
   "account": "neob_official",
