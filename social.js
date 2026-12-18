@@ -151,7 +151,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-18",
-    718,
+    719,
     152,
     156
    ]
@@ -403,7 +403,7 @@ const SOCIAL = {
     29,
     1,
     1,
-    1
+    null
    ],
    [
     "2026-11-19",
@@ -631,11 +631,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-17",
-    6179,
-    6443,
-    354,
-    386,
-    null
+    6346,
+    6612,
+    355,
+    391,
+    0
    ]
   ],
   "posts": [
@@ -644,8 +644,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "공인중개사 자격증 취득했다고 바로 중개업을 시작해도 될까요? 🤔",
     "url": "https://www.instagram.com/reel/DhC3GP3hD_f/",
-    "views": 1333,
-    "reach": 1196,
+    "views": 1407,
+    "reach": 1279,
     "likes": 13,
     "comments": 0,
     "saved": 3,
@@ -668,11 +668,11 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 잔금 날, 이거 하나 놓치면 수억 원이 묶입니다!",
     "url": "https://www.instagram.com/reel/DgeLIX7AeRW/",
-    "views": 5752,
+    "views": 5754,
     "reach": 4891,
     "likes": 17,
     "comments": 0,
-    "saved": 91,
+    "saved": 92,
     "shares": 28
    },
    {
@@ -680,12 +680,12 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 311116,
-    "reach": 279085,
-    "likes": 1366,
+    "views": 311622,
+    "reach": 279590,
+    "likes": 1368,
     "comments": 11,
-    "saved": 6928,
-    "shares": 1997
+    "saved": 6944,
+    "shares": 2002
    },
    {
     "date": "2026-12-01 12:13",
@@ -752,8 +752,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나옵니다",
     "url": "https://www.instagram.com/reel/DgE-7BJgYU4/",
-    "views": 45937,
-    "reach": 41410,
+    "views": 45939,
+    "reach": 41412,
     "likes": 83,
     "comments": 66,
     "saved": 69,
@@ -1000,7 +1000,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-18 16:53"
+  "updated": "2026-12-18 18:24"
  },
  "th": {
   "account": "neob121014",
@@ -1167,6 +1167,10 @@ const SOCIAL = {
    [
     "2026-12-16",
     93
+   ],
+   [
+    "2026-12-17",
+    1
    ]
   ],
   "posts": [
@@ -1174,7 +1178,7 @@ const SOCIAL = {
     "date": "2026-12-18 08:29",
     "title": "12월에 집 보러 오는 손님들은",
     "url": "https://www.threads.com/@neob121014/post/DhEXETBDo9N",
-    "views": 22,
+    "views": 23,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -1534,7 +1538,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-18 16:54"
+  "updated": "2026-12-18 18:25"
  },
  "blog": {
   "account": "neovoll",
@@ -1940,9 +1944,9 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-18 16:52"
+  "updated": "2026-12-18 18:24"
  },
- "updated": "2026-12-18 16:54",
+ "updated": "2026-12-18 18:26",
  "clip": {
   "account": "neob_official",
   "url": "https://clip.naver.com/@neob_official",
@@ -2211,7 +2215,7 @@ const SOCIAL = {
     "date": "2026-12-17 18:30",
     "title": "12/17 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7719767081465433345",
-    "views": 90,
+    "views": 92,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -2271,10 +2275,10 @@ const SOCIAL = {
     "date": "2026-12-02 13:00",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요! 집을 구할 때 등기부…",
     "url": "https://www.tiktok.com/@neob_official/video/7714551702568946965",
-    "views": 183065,
-    "likes": 2863,
+    "views": 183136,
+    "likes": 2864,
     "comments": 27,
-    "shares": 2306
+    "shares": 2308
    },
    {
     "id": "7714168907791158548",
@@ -2957,13 +2961,13 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "videosChecked": "2026-12-18 16:54",
-  "updated": "2026-12-18 16:54",
+  "videosChecked": "2026-12-18 18:26",
+  "updated": "2026-12-18 18:26",
   "history": [
    [
     "2026-12-18",
     468,
-    2995,
+    2996,
     74
    ]
   ]
