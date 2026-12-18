@@ -632,9 +632,9 @@ const SOCIAL = {
    [
     "2026-12-17",
     6053,
-    6221,
+    6323,
     347,
-    376,
+    382,
     null
    ]
   ],
@@ -644,7 +644,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "공인중개사 자격증 취득했다고 바로 중개업을 시작해도 될까요? 🤔",
     "url": "https://www.instagram.com/reel/DhC3GP3hD_f/",
-    "views": 1294,
+    "views": 1301,
     "reach": 1161,
     "likes": 12,
     "comments": 0,
@@ -680,12 +680,12 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 310973,
+    "views": 310996,
     "reach": 279012,
     "likes": 1366,
     "comments": 11,
     "saved": 6924,
-    "shares": 1997
+    "shares": 1998
    },
    {
     "date": "2026-12-01 12:13",
@@ -693,7 +693,7 @@ const SOCIAL = {
     "title": "중개사님 계약서, AI한테 실수 걸리는 순간 손님은 떠납니다 🚨",
     "url": "https://www.instagram.com/reel/DgY_L6CMO6H/",
     "views": 459,
-    "reach": 385,
+    "reach": 386,
     "likes": 9,
     "comments": 0,
     "saved": 1,
@@ -1000,7 +1000,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-18 16:25"
+  "updated": "2026-12-18 16:29"
  },
  "th": {
   "account": "neob121014",
@@ -1534,7 +1534,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-18 16:25"
+  "updated": "2026-12-18 16:29"
  },
  "blog": {
   "account": "neovoll",
@@ -1940,9 +1940,9 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-18 16:28"
+  "updated": "2026-12-18 16:29"
  },
- "updated": "2026-12-18 16:26",
+ "updated": "2026-12-18 16:30",
  "clip": {
   "account": "neob_official",
   "url": "https://clip.naver.com/@neob_official",
@@ -2271,7 +2271,7 @@ const SOCIAL = {
     "date": "2026-12-02 13:00",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요! 집을 구할 때 등기부…",
     "url": "https://www.tiktok.com/@neob_official/video/7714551702568946965",
-    "views": 183050,
+    "views": 183053,
     "likes": 2863,
     "comments": 27,
     "shares": 2306
@@ -2957,8 +2957,8 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "videosChecked": "2026-12-18 16:26",
-  "updated": "2026-12-18 16:26",
+  "videosChecked": "2026-12-18 16:30",
+  "updated": "2026-12-18 16:30",
   "history": [
    [
     "2026-12-18",
