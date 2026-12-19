@@ -443,7 +443,7 @@ function drawYT(){
       <div class="sub" style="margin-top:6px">유튜브 공개 페이지 조회수를 매일 오후 5시 무렵 확인해 전날과 뺀 값입니다. 확인하지 못한 날은 비어 있고, 그 사이 조회수는 다음 확인일에 합쳐집니다. 게시하고 며칠 뒤에 처음 확인한 영상(예: 이지 사용가이드 01~06)은 그 전 조회수를 날짜별로 나눌 수 없어 다음 확인일부터 선이 그려집니다. 마지막 날은 확인 시각(${last?last.slice(11):"-"})까지입니다.</div></div></div>`:""}
     ${weekBox}
     <h3 style="font-size:16px;margin:24px 0 4px">영상 등록 일정표</h3>
-    <div class="sub" style="margin:0 0 12px">통계 안잡힘: 클릭률·평균 시청은 유튜브 스튜디오에서 공개 1~2일 뒤 집계되고, 스튜디오를 확인한 날 반영됩니다.</div>
+    <div class="sub" style="margin:0 0 12px">클릭률·평균 시청·쇼츠 본 비율은 매일 17시 유튜브 스튜디오에서 자동으로 읽습니다. 공개 1~2일 안 영상은 스튜디오 개요 화면의 실시간 값입니다.</div>
     ${schedBox("롱폼")}${schedBox("쇼츠")}
     <div class="row"><div class="card"><h3>영상별 결과 <small>주차를 누르면 그 주 영상, 제목을 누르면 상세</small></h3>${results}</div></div>
     <h3 style="font-size:16px;margin:24px 0 4px">${YT.channel} 최근 영상과 비교</h3>
