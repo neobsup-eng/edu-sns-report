@@ -37,7 +37,8 @@ def norm(t):
 SCHED_RE = re.compile(
     r'\{plan:"(?P<plan>[^"]*)"(?:, uploaded:"(?P<uploaded>[^"]*)")?, brand:"(?P<brand>[^"]*)", type:"(?P<type>[^"]*)", '
     r'status:"(?P<status>[^"]*)"(?:, id:"(?P<id>[^"]*)")?,\s*title:"(?P<title>(?:[^"\\]|\\.)*)"\}')
-RESULT_RE = re.compile(r'"(?P<id>[\w-]{11})": \{\s*published: "(?P<pub>[^"]+)",\s*log: (?P<log>\[\[.*?\]\])', re.S)
+# log: [] (아직 조회수를 한 번도 못 읽은 영상)도 읽어야 다음 실행에서 채움 (12/19: 스튜디오 목록으로 넣은 44편이 빈 채로 남았음)
+RESULT_RE = re.compile(r'"(?P<id>[\w-]{11})": \{\s*published: "(?P<pub>[^"]+)",\s*log: (?P<log>\[\[.*?\]\]|\[\])', re.S)
 
 
 def read_schedule(text):

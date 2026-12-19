@@ -375,7 +375,7 @@ function drawYT(){
     const st = ytStatus(v), n = v.id ? ytNow(v.id) : null, r = n ? YT.results[v.id] : null;
     const title = v.id ? `<a href="https://youtu.be/${v.id}" target="_blank">${v.title}</a>` : v.title;
     const why = r && new Date()-dt(r.published) < 48*36e5 ? "1~2일 뒤 집계" : "스튜디오 확인 전";   // 스튜디오 상세는 이틀 늦게 집계됨
-    const na = () => `<span class="na">${n ? `통계 안잡힘<br>(${why})` : v.status==="예약 공개" ? "공개 전" : "업로드 전"}</span>`;
+    const na = () => `<span class="na">${n ? `통계 안잡힘<br>(${why})` : v.status==="예약 공개" ? "공개 전" : v.status==="비공개 업로드" ? "비공개" : "업로드 전"}</span>`;
     // 쇼츠는 노출 클릭률이 없어 '본 비율'(넘기지 않고 본 비율)을 대신 적음 — 주간보고 PDF와 같은 기준
     const ctr = v.type==="쇼츠" ? (r && r.stayed!=null ? `본 비율 ${Math.round(r.stayed)}%` : na()) : (n && n[4]!=null ? n[4].toFixed(1)+"%" : na());
     const watch = n && n[5]!=null ? mmss(n[5]) + (n[6]!=null ? ` (${Math.round(n[6])}%)` : "") : na();
