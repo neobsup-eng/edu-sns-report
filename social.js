@@ -1986,7 +1986,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-19 18:12"
+  "updated": "2026-12-19 18:47"
  },
  "updated": "2026-12-19 18:14",
  "clip": {
@@ -2159,6 +2159,15 @@ const SOCIAL = {
   "weekLabel": "12/12 ~ 12/18",
   "clips": [
    {
+    "date": "2026-12-19 18:30",
+    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
+    "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=D3FA95F4D188C3904BB327FF4BA9A0C00BDF",
+    "views": 0,
+    "likes": 0,
+    "sec": 92,
+    "public": true
+   },
+   {
     "date": "2026-12-17 18:30",
     "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=BED3FE3E386214B63725A1F9C4B3F1CB3996",
@@ -2258,7 +2267,7 @@ const SOCIAL = {
     "public": true
    }
   ],
-  "updated": "2026-12-19 17:42"
+  "updated": "2026-12-19 18:47"
  },
  "tt": {
   "account": "neob_official",
