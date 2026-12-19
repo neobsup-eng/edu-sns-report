@@ -310,7 +310,7 @@ function drawLinks(){
   });
   charts.push(new Chart(document.getElementById("c1"),{type:"bar",data:{labels,datasets:ds},options:{maintainAspectRatio:false,scales:{y:{beginAtZero:true}}}}));
 }
-// ===== 유튜브: 영상 등록 일정표 + 영상별 결과 (네오비TV 채널 중 우리 영상만) =====
+// ===== 유튜브: 영상 등록 일정표 + 영상별 결과 (네오비TV 11/11 이후 영상 전부 + 예약, 12/19 대표님 지시) =====
 const ST_COLOR = {"업로드 완료":"#16a34a","비공개 업로드":"#7c3aed","예약 공개":"#0891b2","제작 완료":"#2f5bea","제작 중":"#f59e0b","기획 중":"#94a3b8","지연":"#dc2626"};
 const TODAY = ymd(new Date());
 const ytStatus = v => v.status!=="업로드 완료" && v.plan && v.plan<TODAY ? "지연" : v.status;
@@ -356,7 +356,7 @@ function drawYT(){
   const now = up.map(v=>({v, r:YT.results[v.id], n:ytNow(v.id)})).filter(x=>x.n);
   const last = now.map(x=>x.n[0]).sort().pop();
   document.getElementById("updated").textContent = last || "-";
-  document.getElementById("period").textContent = `${YT.channel} 채널에 올린 우리 영상만 집계 · 게시 이후 누적`;
+  document.getElementById("period").textContent = `${YT.channel} 채널 11/11 이후 영상 전체(예약 포함) · 게시 이후 누적`;
   const V = sum(now,x=>x.n[1]), H = sum(now,x=>x.n[2]), I = sum(now,x=>x.n[3]);
   const ctr = I ? sum(now,x=>x.n[3]*x.n[4]/100)/I*100 : null;
   const late = S.filter(v=>ytStatus(v)==="지연").length, ready = S.filter(v=>v.status==="제작 완료"||v.status==="비공개 업로드"||v.status==="예약 공개").length;
@@ -364,11 +364,11 @@ function drawYT(){
   const kpis =
     // 교수님 요청(2026-11-28): 업로드한 영상을 롱폼·쇼츠로 구분
     card("업로드한 영상", `<span style="font-size:22px;line-height:1.35">롱폼 ${up.filter(v=>v.type==="롱폼").length}개<br>쇼츠 ${up.filter(v=>v.type==="쇼츠").length}개</span>`, `합계 ${up.length}개${ready?` · 업로드 대기 ${ready}개`:""}${late?` · <b style="color:#dc2626">지연 ${late}개</b>`:""}`) +
-    card("누적 조회수", fmt(V), "우리 영상 합계") +
-    card("시청 시간", `${H.toFixed(1)}시간`, "우리 영상 합계") +
-    card("노출 클릭률", ctr===null?"-":ctr.toFixed(1)+"%", "우리 영상 · 썸네일을 보고 누른 비율") +
-    card("평균 시청률", now.some(x=>x.n[6]!=null)?Math.round(avg(now.filter(x=>x.n[6]!=null),x=>x.n[6]))+"%":"-", "우리 영상 · 영상 길이 대비 본 비율") +
-    card("구독자 증가", sgn(sum(now,x=>x.n[9])), "우리 영상을 보고 구독");
+    card("누적 조회수", fmt(V), "업로드한 영상 합계") +
+    card("시청 시간", `${H.toFixed(1)}시간`, "업로드한 영상 합계") +
+    card("노출 클릭률", ctr===null?"-":ctr.toFixed(1)+"%", "썸네일을 보고 누른 비율") +
+    card("평균 시청률", now.some(x=>x.n[6]!=null)?Math.round(avg(now.filter(x=>x.n[6]!=null),x=>x.n[6]))+"%":"-", "영상 길이 대비 본 비율") +
+    card("구독자 증가", sgn(sum(now,x=>x.n[9])), "영상을 보고 구독");
 
   // 일정표: 예정일 칸 없음, 브랜드는 이지/이즈, 숫자가 없으면 빈칸 대신 '통계 안잡힘 (사유)' (2026-11-28 사용자 지시)
   const row = v=>{
@@ -448,11 +448,11 @@ function drawYT(){
     <div class="row"><div class="card"><h3>영상별 결과 <small>주차를 누르면 그 주 영상, 제목을 누르면 상세</small></h3>${results}</div></div>
     <h3 style="font-size:16px;margin:24px 0 4px">${YT.channel} 최근 영상과 비교</h3>
     <div class="controls" style="margin:8px 0 12px">${Object.entries(CMP_PER).map(([k,[l]])=>`<button class="${cmpPer===k?"on":""}" onclick="cmpPer='${k}';draw()">${l}</button>`).join("")}
-      <span class="period">기간 안에 채널에 올라온 영상 TOP 5와 우리 영상 · 우리 영상은 빨간 줄</span></div>
-    <div class="row">${cmpBox("롱폼",now)}</div><div class="row">${cmpBox("쇼츠",now)}</div>
+      <span class="period">기간 안에 채널에 올라온 영상 TOP 5와 이지·이즈·네오비AI 영상 · 빨간 줄</span></div>
+    <div class="row">${cmpBox("롱폼",now.filter(x=>x.v.brand!=="네오비"))}</div><div class="row">${cmpBox("쇼츠",now.filter(x=>x.v.brand!=="네오비"))}</div>
     <div class="sub">조회수는 올린 지 오래될수록 쌓이므로 '며칠째'를 함께 보세요. 노출 클릭률·평균 시청률은 기간과 상관없이 비교할 수 있는 숫자입니다. 쇼츠는 대부분 피드에서 바로 재생되어 클릭률보다 평균 시청률(100% 넘으면 반복 시청)이 중요합니다.<br>
       ${YT.channel} 영상 조회수는 ${md2(YT.compare.checked)} ${YT.compare.checked.slice(11)} 스튜디오 콘텐츠 목록, 클릭률·시청률은 스튜디오 분석(${md2(YT.compare.statsTo)}까지 집계) 기준입니다.</div>
-    <div class="sub" style="margin-top:8px">${YT.channel} 채널 전체 숫자는 네오비 영상이 섞여 있어 빼고, 우리가 올린 영상만 집계합니다. 수치는 YouTube 스튜디오 동영상 분석에서 옮겨 적으며, 업데이트는 data.js의 YT에 반영합니다.</div>`;
+    <div class="sub" style="margin-top:8px">${YT.channel} 채널에 11/11 이후 올라간 영상을 모두 넣습니다(예약·비공개 포함, 스튜디오 콘텐츠 목록 기준 매일 자동). 브랜드 칸 「네오비」는 교육팀 영상, 이지·이즈·네오비AI는 대표님 팀 영상입니다. 조회수는 공개 페이지, 클릭률·평균 시청은 스튜디오 분석 값입니다.</div>`;
 
   const pal = [col,"#2f5bea","#f59e0b","#8b5cf6","#03a94d","#94a3b8"];
   if(wkVids.length){
