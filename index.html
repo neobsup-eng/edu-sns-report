@@ -179,7 +179,7 @@ function drawBlog(){
     <div class="row"><div class="card"><h3>일별 방문자 <small>선택 기간 · 블로그 방문자 수(네이버 공개 카운터)</small></h3><div class="chart"><canvas id="c1"></canvas></div></div></div>
     <div class="row"><div class="card"><h3>최근 글 반응 <small>최근 ${S.posts.length}개 · 제목을 누르면 글로 이동 · 공감·댓글은 올린 날부터 누적</small></h3><div class="scroll"><table><tr>${cols}</tr>${S.posts.map(row).join("")}</table></div></div></div>
     <div class="sub" style="margin-top:8px">블로그 <a href="${S.url}" target="_blank">${S.name} (${S.account})</a> · 네이버 공개 정보에서 자동으로 가져온 숫자이며, ${S.updated} 기준입니다.
-      글별 조회수와 유입 경로는 블로그 주인 로그인으로만 볼 수 있어 공감·댓글·공유로 표시합니다. 누적 방문자 ${fmt(F[2])}명.</div>`;
+      글별 성과는 공감·댓글·공유로 표시합니다. 누적 방문자 ${fmt(F[2])}명.</div>`;
   charts.push(new Chart(document.getElementById("c1"),{type:"line",data:{labels:cur.map(f=>md(f.date)),datasets:[
     {label:"방문자",data:cur.map(f=>f.v),borderColor:col,backgroundColor:col+"22",fill:true,tension:.3,pointRadius:3}]},
     options:{maintainAspectRatio:false,scales:{y:{beginAtZero:true}}}}));
@@ -374,8 +374,7 @@ function drawYT(){
   const row = v=>{
     const st = ytStatus(v), n = v.id ? ytNow(v.id) : null, r = n ? YT.results[v.id] : null;
     const title = v.id ? `<a href="https://youtu.be/${v.id}" target="_blank">${v.title}</a>` : v.title;
-    const why = r && new Date()-dt(r.published) < 48*36e5 ? "1~2일 뒤 집계" : "스튜디오 확인 전";   // 스튜디오 상세는 이틀 늦게 집계됨
-    const na = () => `<span class="na">${n ? `통계 안잡힘<br>(${why})` : v.status==="예약 공개" ? "공개 전" : v.status==="비공개 업로드" ? "비공개" : "업로드 전"}</span>`;
+    const na = () => n ? "-" : `<span class="na">${v.status==="예약 공개" ? "공개 전" : v.status==="비공개 업로드" ? "비공개" : "업로드 전"}</span>`;   // 12/21: '통계 안잡힘' 문구 금지
     // 쇼츠는 노출 클릭률이 없어 '본 비율'(넘기지 않고 본 비율)을 대신 적음 — 주간보고 PDF와 같은 기준
     const ctr = v.type==="쇼츠" ? (r && r.stayed!=null ? `본 비율 ${Math.round(r.stayed)}%` : na()) : (n && n[4]!=null ? n[4].toFixed(1)+"%" : na());
     const watch = n && n[5]!=null ? mmss(n[5]) + (n[6]!=null ? ` (${Math.round(n[6])}%)` : "") : na();
@@ -597,12 +596,12 @@ function drawCLIP(){
   const kpis =
     card("재생수", fmt(sum(cur,f=>f.plays)), prevOk && sum(prev,f=>f.plays)<50 ? `<div class="na">직전 ${days}일 ${fmt(sum(prev,f=>f.plays))}회</div>` : delta(sum(cur,f=>f.plays),sum(prev,f=>f.plays),prevOk)) +
     card("하루 평균 재생", fmt(avg(cur,f=>f.plays)), `<div class="na">최고 ${md(best.date)} ${fmt(best.plays)}회</div>`) +
-    card("올린 클립", `${posted.length}개`, `<div class="na">기간 중 · 전체 ${fmt(S.clips.length)}개</div>`) +
+    card("올린 클립", `${posted.filter(c=>!c.reserved).length}개`, `<div class="na">기간 중 · 전체 ${fmt(S.clips.filter(c=>!c.reserved).length)}개${S.clips.some(c=>c.reserved)?` · 예약 ${S.clips.filter(c=>c.reserved).length}개`:""}</div>`) +
     card("팔로워", fmt(F[1]), H.length>1 ? `<div class="${F[1]>=B[1]?"up":"down"}">${dash(B[0])} 이후 ${sgn(F[1]-B[1])}</div>` : `<div class="na">${dash(F[0])} 첫 기록</div>`) +
     card("받은 좋아요", fmt(sum(S.clips,c=>c.likes||0)), `<div class="na">전체 클립 누적</div>`);
   const cols = `<th>내용 (첫 줄)</th><th>게시일</th><th class="r">길이</th><th class="r">누적 재생</th><th class="r">좋아요</th>`;
-  const row = c=>`<tr><td class="t"><a href="${c.url||S.url}" target="_blank">${c.title}</a>${c.public?"":' <span class="pill" style="background:#94a3b8">비공개</span>'}</td><td>${dash(c.date)} ${c.date.slice(11)}</td>
-    <td class="r">${c.sec}초</td><td class="r">${nz(c.views)}</td><td class="r">${nz(c.likes)}</td></tr>`;
+  const row = c=>`<tr><td class="t"><a href="${c.url||S.url}" target="_blank">${c.title}</a>${c.reserved?' <span class="pill" style="background:#0891b2">예약 공개</span>':c.public?"":' <span class="pill" style="background:#94a3b8">비공개</span>'}</td><td>${dash(c.date)} ${c.date.slice(11)}</td>
+    <td class="r">${c.sec}초</td><td class="r">${c.reserved?'<span class="na">공개 전</span>':nz(c.views)}</td><td class="r">${c.reserved?'<span class="na">공개 전</span>':nz(c.likes)}</td></tr>`;
   const ageTot = sum(S.ages,a=>a[1]) || 1;
   document.getElementById("view").innerHTML = `
     <div class="row kpis">${kpis}</div>
