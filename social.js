@@ -169,7 +169,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-21",
-    743,
+    746,
     153,
     157
    ]
@@ -673,10 +673,10 @@ const SOCIAL = {
    ],
    [
     "2026-12-20",
-    7443,
-    8381,
-    411,
-    455,
+    10111,
+    11453,
+    569,
+    625,
     null
    ]
   ],
@@ -686,8 +686,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "공인중개사 자격증을 땄다면, 이제 개업해도 될까요? 🤔",
     "url": "https://www.instagram.com/reel/DhIAq_HBj7P/",
-    "views": 368,
-    "reach": 331,
+    "views": 374,
+    "reach": 337,
     "likes": 5,
     "comments": 0,
     "saved": 0,
@@ -698,8 +698,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "공인중개사 자격증 취득했다고 바로 중개업을 시작해도 될까요? 🤔",
     "url": "https://www.instagram.com/reel/DhC3GP3hD_f/",
-    "views": 1549,
-    "reach": 1408,
+    "views": 1556,
+    "reach": 1414,
     "likes": 14,
     "comments": 0,
     "saved": 3,
@@ -722,7 +722,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 잔금 날, 이거 하나 놓치면 수억 원이 묶입니다!",
     "url": "https://www.instagram.com/reel/DgeLIX7AeRW/",
-    "views": 5776,
+    "views": 5779,
     "reach": 4902,
     "likes": 18,
     "comments": 0,
@@ -734,20 +734,20 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 337396,
-    "reach": 298887,
-    "likes": 1522,
+    "views": 340423,
+    "reach": 301216,
+    "likes": 1538,
     "comments": 11,
-    "saved": 7905,
-    "shares": 2304
+    "saved": 8008,
+    "shares": 2357
    },
    {
     "date": "2026-12-01 12:13",
     "type": "릴스",
     "title": "중개사님 계약서, AI한테 실수 걸리는 순간 손님은 떠납니다 🚨",
     "url": "https://www.instagram.com/reel/DgY_L6CMO6H/",
-    "views": 463,
-    "reach": 390,
+    "views": 465,
+    "reach": 392,
     "likes": 10,
     "comments": 0,
     "saved": 1,
@@ -758,11 +758,11 @@ const SOCIAL = {
     "type": "릴스",
     "title": "계약하고 나서 후회하기 싫으면, 도장 찍기 전에 이거 먼저 하세요 ✋",
     "url": "https://www.instagram.com/reel/DgWsn8bAVB4/",
-    "views": 622,
-    "reach": 506,
+    "views": 623,
+    "reach": 507,
     "likes": 7,
     "comments": 0,
-    "saved": 5,
+    "saved": 6,
     "shares": 2
    },
    {
@@ -770,7 +770,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "종부세 모르면 수백만 원 손해 봅니다 🚨",
     "url": "https://www.instagram.com/reel/DgRlbUegNba/",
-    "views": 3005,
+    "views": 3006,
     "reach": 2501,
     "likes": 12,
     "comments": 4,
@@ -782,7 +782,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "💸10억 아파트로 갈아타면 내 돈 6억. 한 달 이자는 얼마일까?💸",
     "url": "https://www.instagram.com/reel/DgKHXcxAlFE/",
-    "views": 2156,
+    "views": 2157,
     "reach": 1787,
     "likes": 9,
     "comments": 0,
@@ -794,8 +794,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "💰10억 아파트를 생애최초로 사면 내 돈 4억. 한 달 이자는 얼마일까?💰",
     "url": "https://www.instagram.com/reel/DgHkxXngnQg/",
-    "views": 1756,
-    "reach": 1418,
+    "views": 1757,
+    "reach": 1420,
     "likes": 6,
     "comments": 0,
     "saved": 5,
@@ -806,9 +806,9 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나옵니다",
     "url": "https://www.instagram.com/reel/DgE-7BJgYU4/",
-    "views": 46088,
-    "reach": 41554,
-    "likes": 83,
+    "views": 46101,
+    "reach": 41566,
+    "likes": 84,
     "comments": 66,
     "saved": 71,
     "shares": 129
@@ -1042,7 +1042,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-21 09:59"
+  "updated": "2026-12-21 16:59"
  },
  "th": {
   "account": "neob121014",
@@ -1232,7 +1232,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-19",
-    136
+    182
    ]
   ],
   "posts": [
@@ -1240,7 +1240,7 @@ const SOCIAL = {
     "date": "2026-12-21 08:36",
     "title": "집은 눈으로 고른다고들 하잖아.",
     "url": "https://www.threads.com/@neob121014/post/DhMGPM8EcNK",
-    "views": 115,
+    "views": 162,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1251,7 +1251,7 @@ const SOCIAL = {
     "date": "2026-12-18 20:39",
     "title": "금요일 밤마다 하는 일이 하나 있어.",
     "url": "https://www.threads.com/@neob121014/post/DhFqogVFQrg",
-    "views": 26,
+    "views": 28,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -1262,7 +1262,7 @@ const SOCIAL = {
     "date": "2026-12-18 08:29",
     "title": "12월에 집 보러 오는 손님들은",
     "url": "https://www.threads.com/@neob121014/post/DhEXETBDo9N",
-    "views": 31,
+    "views": 32,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -1622,7 +1622,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-21 09:59"
+  "updated": "2026-12-21 16:59"
  },
  "blog": {
   "account": "neovoll",
@@ -2055,9 +2055,9 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-21 16:58"
+  "updated": "2026-12-21 16:59"
  },
- "updated": "2026-12-21 10:00",
+ "updated": "2026-12-21 17:00",
  "clip": {
   "account": "neob_official",
   "url": "https://clip.naver.com/@neob_official",
@@ -2442,7 +2442,7 @@ const SOCIAL = {
     "date": "2026-12-03 12:41",
     "title": "🏠 잔금 날, 이거 하나 놓치면 수억 원이 묶입니다! 안전한 잔금을 위해 꼭 확인해야 할 10가지 체크리스트…",
     "url": "https://www.tiktok.com/@neob_official/video/7714917868927716628",
-    "views": 732,
+    "views": 733,
     "likes": 16,
     "comments": 0,
     "shares": 13
@@ -2452,10 +2452,10 @@ const SOCIAL = {
     "date": "2026-12-02 13:00",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요! 집을 구할 때 등기부…",
     "url": "https://www.tiktok.com/@neob_official/video/7714551702568946965",
-    "views": 186530,
-    "likes": 2916,
+    "views": 187011,
+    "likes": 2920,
     "comments": 27,
-    "shares": 2354
+    "shares": 2361
    },
    {
     "id": "7714168907791158548",
@@ -2622,7 +2622,7 @@ const SOCIAL = {
     "date": "2026-10-22 18:30",
     "title": "10/22 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7699009178760662278",
-    "views": 129,
+    "views": 130,
     "likes": 11,
     "comments": 0,
     "shares": 0
@@ -3138,8 +3138,8 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "videosChecked": "2026-12-21 10:00",
-  "updated": "2026-12-21 10:00",
+  "videosChecked": "2026-12-21 17:00",
+  "updated": "2026-12-21 17:00",
   "history": [
    [
     "2026-12-18",
@@ -3161,8 +3161,8 @@ const SOCIAL = {
    ],
    [
     "2026-12-21",
-    481,
-    3049,
+    480,
+    3053,
     74
    ]
   ]
