@@ -171,7 +171,7 @@ const SOCIAL = {
     "2026-12-21",
     746,
     153,
-    157
+    158
    ]
   ],
   "daily": [
@@ -445,7 +445,7 @@ const SOCIAL = {
     8,
     1,
     1,
-    0
+    null
    ],
    [
     "2026-11-22",
@@ -673,14 +673,26 @@ const SOCIAL = {
    ],
    [
     "2026-12-20",
-    10111,
-    11453,
+    10168,
+    11522,
     569,
-    625,
-    null
+    627,
+    0
    ]
   ],
   "posts": [
+   {
+    "date": "2026-12-21 18:30",
+    "type": "릴스",
+    "title": "중개사무소 신규 오픈 vs 인수 창업, 뭐가 유리할까요? 🤔",
+    "url": "https://www.instagram.com/reel/DhNKRTjhs0m/",
+    "views": 1,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0
+   },
    {
     "date": "2026-12-19 18:30",
     "type": "릴스",
@@ -698,8 +710,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "공인중개사 자격증 취득했다고 바로 중개업을 시작해도 될까요? 🤔",
     "url": "https://www.instagram.com/reel/DhC3GP3hD_f/",
-    "views": 1556,
-    "reach": 1414,
+    "views": 1557,
+    "reach": 1418,
     "likes": 14,
     "comments": 0,
     "saved": 3,
@@ -734,12 +746,12 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 340423,
-    "reach": 301216,
-    "likes": 1538,
+    "views": 340981,
+    "reach": 301392,
+    "likes": 1540,
     "comments": 11,
-    "saved": 8008,
-    "shares": 2357
+    "saved": 8029,
+    "shares": 2358
    },
    {
     "date": "2026-12-01 12:13",
@@ -806,10 +818,10 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나옵니다",
     "url": "https://www.instagram.com/reel/DgE-7BJgYU4/",
-    "views": 46101,
-    "reach": 41566,
+    "views": 46108,
+    "reach": 41571,
     "likes": 84,
-    "comments": 66,
+    "comments": 68,
     "saved": 71,
     "shares": 129
    },
@@ -1028,21 +1040,9 @@ const SOCIAL = {
     "comments": 0,
     "saved": 0,
     "shares": 0
-   },
-   {
-    "date": "2026-09-16 17:53",
-    "type": "사진",
-    "title": "오늘도 강의 현장은 뜨겁습니다 🔥",
-    "url": "https://www.instagram.com/p/DdV5qiAxyM2/",
-    "views": 111,
-    "reach": 61,
-    "likes": 6,
-    "comments": 0,
-    "saved": 0,
-    "shares": 0
    }
   ],
-  "updated": "2026-12-21 16:59"
+  "updated": "2026-12-21 18:35"
  },
  "th": {
   "account": "neob121014",
@@ -1233,6 +1233,10 @@ const SOCIAL = {
    [
     "2026-12-19",
     182
+   ],
+   [
+    "2026-12-20",
+    2
    ]
   ],
   "posts": [
@@ -1240,7 +1244,7 @@ const SOCIAL = {
     "date": "2026-12-21 08:36",
     "title": "집은 눈으로 고른다고들 하잖아.",
     "url": "https://www.threads.com/@neob121014/post/DhMGPM8EcNK",
-    "views": 162,
+    "views": 165,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1622,7 +1626,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-21 16:59"
+  "updated": "2026-12-21 18:36"
  },
  "blog": {
   "account": "neovoll",
@@ -2055,9 +2059,9 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-21 16:59"
+  "updated": "2026-12-21 18:35"
  },
- "updated": "2026-12-21 17:00",
+ "updated": "2026-12-21 18:36",
  "clip": {
   "account": "neob_official",
   "url": "https://clip.naver.com/@neob_official",
@@ -2388,6 +2392,26 @@ const SOCIAL = {
   "source": "공식 통계",
   "videos": [
    {
+    "id": "7719781693753806132",
+    "date": "2026-12-21 18:30",
+    "title": "12/21 18:30 영상",
+    "url": "https://www.tiktok.com/@neob_official/video/7719781693753806132",
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "id": "7719775250371579137",
+    "date": "2026-12-21 18:30",
+    "title": "12/21 18:30 영상",
+    "url": "https://www.tiktok.com/@neob_official/video/7719775250371579137",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
     "id": "7719767081465433345",
     "date": "2026-12-17 18:30",
     "title": "12/17 18:30 영상",
@@ -2452,8 +2476,8 @@ const SOCIAL = {
     "date": "2026-12-02 13:00",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요! 집을 구할 때 등기부…",
     "url": "https://www.tiktok.com/@neob_official/video/7714551702568946965",
-    "views": 187011,
-    "likes": 2920,
+    "views": 187123,
+    "likes": 2921,
     "comments": 27,
     "shares": 2361
    },
@@ -2512,7 +2536,7 @@ const SOCIAL = {
     "date": "2026-11-24 17:57",
     "title": "💰10억 아파트를 생애최초로 사면 내 돈 4억. 한 달 이자는 얼마일까?💰 집값 5억부터 15억까지, 생애최…",
     "url": "https://www.tiktok.com/@neob_official/video/7711659602437328148",
-    "views": 3112,
+    "views": 3113,
     "likes": 14,
     "comments": 0,
     "shares": 3
@@ -3138,8 +3162,8 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "videosChecked": "2026-12-21 17:00",
-  "updated": "2026-12-21 17:00",
+  "videosChecked": "2026-12-21 18:36",
+  "updated": "2026-12-21 18:36",
   "history": [
    [
     "2026-12-18",
@@ -3162,7 +3186,7 @@ const SOCIAL = {
    [
     "2026-12-21",
     480,
-    3053,
+    3054,
     74
    ]
   ]
