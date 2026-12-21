@@ -1702,7 +1702,7 @@ const SOCIAL = {
    [
     "2026-12-21",
     850,
-    61836
+    61840
    ]
   ],
   "visitors": [
@@ -1780,7 +1780,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-21",
-    0
+    4
    ]
   ],
   "posts": [
@@ -2055,7 +2055,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-21 09:58"
+  "updated": "2026-12-21 16:58"
  },
  "updated": "2026-12-21 10:00",
  "clip": {
@@ -2174,38 +2174,42 @@ const SOCIAL = {
    [
     "2026-12-19",
     6
+   ],
+   [
+    "2026-12-20",
+    53
    ]
   ],
   "sources": [
    [
     "네이버 통합 검색",
-    181,
-    85.3
+    209,
+    84.6
    ],
    [
     "네이버 클립 검색",
-    15,
-    7.0
+    16,
+    6.4
    ],
    [
     "클립프로필 엔드뷰어",
-    9,
-    4.2
+    14,
+    5.6
    ],
    [
     "네이버 동영상 검색",
     4,
-    1.8
+    1.6
    ],
    [
     "기타",
     2,
-    0.9
+    0.8
    ],
    [
     "네이버 클립 구독",
-    1,
-    0.4
+    2,
+    0.8
    ]
   ],
   "ages": [
@@ -2223,18 +2227,18 @@ const SOCIAL = {
    ],
    [
     "40대",
-    44
+    42
    ],
    [
     "50대",
-    38
+    39
    ],
    [
     "60대 이상",
-    71
+    84
    ]
   ],
-  "weekLabel": "12/13 ~ 12/19",
+  "weekLabel": "12/14 ~ 12/20",
   "clips": [
    {
     "date": "2026-12-19 18:30",
@@ -2249,7 +2253,7 @@ const SOCIAL = {
     "date": "2026-12-17 18:30",
     "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=BED3FE3E386214B63725A1F9C4B3F1CB3996",
-    "views": 11,
+    "views": 12,
     "likes": 1,
     "sec": 94,
     "public": true
@@ -2339,13 +2343,43 @@ const SOCIAL = {
     "date": "2026-11-28 18:30",
     "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=CEC29D501694AE3418AC231E17F531B10E29",
-    "views": 56,
+    "views": 58,
     "likes": 0,
     "sec": 127,
     "public": true
+   },
+   {
+    "date": "2026-12-26 18:30",
+    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
+    "url": "https://clip.naver.com/@neob_official",
+    "views": null,
+    "likes": null,
+    "sec": 103,
+    "public": true,
+    "reserved": true
+   },
+   {
+    "date": "2026-12-24 18:30",
+    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
+    "url": "https://clip.naver.com/@neob_official",
+    "views": null,
+    "likes": null,
+    "sec": 99,
+    "public": true,
+    "reserved": true
+   },
+   {
+    "date": "2026-12-21 18:30",
+    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
+    "url": "https://clip.naver.com/@neob_official",
+    "views": null,
+    "likes": null,
+    "sec": 144,
+    "public": true,
+    "reserved": true
    }
   ],
-  "updated": "2026-12-21 09:58"
+  "updated": "2026-12-21 16:58"
  },
  "tt": {
   "account": "neob_official",
