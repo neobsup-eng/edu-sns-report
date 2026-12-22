@@ -2108,7 +2108,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-22 16:01"
+  "updated": "2026-12-22 17:02"
  },
  "updated": "2026-12-22 16:02",
  "clip": {
@@ -2128,6 +2128,11 @@ const SOCIAL = {
    [
     "2026-12-21",
     12,
+    15
+   ],
+   [
+    "2026-12-22",
+    13,
     15
    ]
   ],
@@ -2231,38 +2236,42 @@ const SOCIAL = {
    [
     "2026-12-20",
     53
+   ],
+   [
+    "2026-12-21",
+    14
    ]
   ],
   "sources": [
    [
     "네이버 통합 검색",
-    209,
-    84.6
+    182,
+    81.2
    ],
    [
     "네이버 클립 검색",
-    16,
-    6.4
+    21,
+    9.3
    ],
    [
     "클립프로필 엔드뷰어",
     14,
-    5.6
+    6.2
    ],
    [
     "네이버 동영상 검색",
     4,
-    1.6
-   ],
-   [
-    "기타",
-    2,
-    0.8
+    1.7
    ],
    [
     "네이버 클립 구독",
     2,
     0.8
+   ],
+   [
+    "기타",
+    1,
+    0.4
    ]
   ],
   "ages": [
@@ -2276,26 +2285,35 @@ const SOCIAL = {
    ],
    [
     "30대",
-    6
+    7
    ],
    [
     "40대",
-    42
+    25
    ],
    [
     "50대",
-    39
+    31
    ],
    [
     "60대 이상",
-    84
+    79
    ]
   ],
-  "weekLabel": "12/14 ~ 12/20",
+  "weekLabel": "12/15 ~ 12/21",
   "clips": [
    {
+    "date": "2026-12-21 18:30",
+    "title": "부동산 신규 창업 vs 인수 창업, 장단점은?",
+    "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=59D42DFA31B192D890C6E3C051B007113237",
+    "views": 0,
+    "likes": 0,
+    "sec": 144,
+    "public": true
+   },
+   {
     "date": "2026-12-19 18:30",
-    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
+    "title": "왜 나의 중개사무소에 손님이 와야 할까요?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=D3FA95F4D188C3904BB327FF4BA9A0C00BDF",
     "views": 12,
     "likes": 1,
@@ -2304,7 +2322,7 @@ const SOCIAL = {
    },
    {
     "date": "2026-12-17 18:30",
-    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
+    "title": "개업 공인중개사는 왜 소공을 채용할까요?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=BED3FE3E386214B63725A1F9C4B3F1CB3996",
     "views": 12,
     "likes": 1,
@@ -2313,7 +2331,7 @@ const SOCIAL = {
    },
    {
     "date": "2026-12-15 18:30",
-    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
+    "title": "재개발·재건축 중개 프로는 이렇게 일합니다",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=ED9B7BA655AAFCCE6AE4ACB9DC3074B7360C",
     "views": 22,
     "likes": 0,
@@ -2322,43 +2340,43 @@ const SOCIAL = {
    },
    {
     "date": "2026-12-13 18:30",
-    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
+    "title": "초보 중개사라면 이런 매물은 조심하세요!",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=8FEBBC1A670FC2429A556B6B5B9D32A30733",
-    "views": 31,
+    "views": 34,
     "likes": 0,
     "sec": 60,
     "public": true
    },
    {
     "date": "2026-12-12 18:30",
-    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
+    "title": "프리미엄 10억 한순간에 날아갑니다",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=5FB2065988EC9F77D08B4942ABB4CE7E0336",
-    "views": 18,
+    "views": 22,
     "likes": 0,
     "sec": 77,
     "public": true
    },
    {
     "date": "2026-12-10 18:30",
-    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
+    "title": "계약마다 사정이 다른데 특약은 왜 복사하세요?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=A64794F4D7F0BBEA84AB021DC9E8493B2099",
-    "views": 26,
+    "views": 28,
     "likes": 0,
     "sec": 64,
     "public": true
    },
    {
     "date": "2026-12-09 18:30",
-    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
+    "title": "광고 5개 올리는데 2시간? 초보 중개사의 업무 속도",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=285A50E307C487072760A2EA4505A5913E61",
-    "views": 32,
+    "views": 33,
     "likes": 1,
     "sec": 66,
     "public": true
    },
    {
     "date": "2026-12-08 18:30",
-    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
+    "title": "개업 한 지 4년이 돼서야 깨달은 이것!",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=EE4CB6A65EBD3097131B06D385E1E05F0899",
     "views": 58,
     "likes": 0,
@@ -2367,16 +2385,16 @@ const SOCIAL = {
    },
    {
     "date": "2026-12-07 18:30",
-    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
+    "title": "자영업은 어렵다! 중개업은 어떨까요?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=519FE45CBD06A174157F94529A9807C73D8D",
-    "views": 48,
+    "views": 50,
     "likes": 0,
     "sec": 63,
     "public": true
    },
    {
     "date": "2026-11-30 18:30",
-    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
+    "title": "선수와 초보 중개사의 4가지 차이",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=9216049F30E2CF260D94C10964006B52B35C",
     "views": 40,
     "likes": 1,
@@ -2385,25 +2403,25 @@ const SOCIAL = {
    },
    {
     "date": "2026-11-29 18:30",
-    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
+    "title": "선수 중개사의 오전 업무, 이렇게 다릅니다",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=E12C49A8B7EC803102BB01D2991DD77D6E08",
-    "views": 118,
+    "views": 121,
     "likes": 0,
     "sec": 74,
     "public": true
    },
    {
     "date": "2026-11-28 18:30",
-    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
+    "title": "선수의 클로징은 다르다!",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=CEC29D501694AE3418AC231E17F531B10E29",
-    "views": 58,
+    "views": 66,
     "likes": 0,
     "sec": 127,
     "public": true
    },
    {
     "date": "2026-12-26 18:30",
-    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
+    "title": "상가 중개가 마라톤인 이유",
     "url": "https://clip.naver.com/@neob_official",
     "views": null,
     "likes": null,
@@ -2413,26 +2431,16 @@ const SOCIAL = {
    },
    {
     "date": "2026-12-24 18:30",
-    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
+    "title": "상가 원상복구 분쟁, 이렇게 대비하세요",
     "url": "https://clip.naver.com/@neob_official",
     "views": null,
     "likes": null,
     "sec": 99,
     "public": true,
     "reserved": true
-   },
-   {
-    "date": "2026-12-21 18:30",
-    "title": "\"광고비는 계속 나가는데, 계약서 쓰는 날은 점점 줄어드시나요?\"",
-    "url": "https://clip.naver.com/@neob_official",
-    "views": null,
-    "likes": null,
-    "sec": 144,
-    "public": true,
-    "reserved": true
    }
   ],
-  "updated": "2026-12-21 16:58"
+  "updated": "2026-12-22 17:02"
  },
  "tt": {
   "account": "neob_official",
