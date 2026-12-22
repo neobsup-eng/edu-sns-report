@@ -175,7 +175,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-22",
-    753,
+    754,
     153,
     158
    ]
@@ -459,7 +459,7 @@ const SOCIAL = {
     1,
     0,
     0,
-    26
+    null
    ],
    [
     "2026-11-23",
@@ -687,11 +687,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-21",
-    7253,
-    8523,
-    433,
-    476,
-    null
+    7626,
+    8901,
+    444,
+    491,
+    0
    ]
   ],
   "posts": [
@@ -700,8 +700,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "중개사무소 신규 오픈 vs 인수 창업, 뭐가 유리할까요? 🤔",
     "url": "https://www.instagram.com/reel/DhNKRTjhs0m/",
-    "views": 212,
-    "reach": 189,
+    "views": 214,
+    "reach": 192,
     "likes": 4,
     "comments": 0,
     "saved": 0,
@@ -724,8 +724,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "공인중개사 자격증 취득했다고 바로 중개업을 시작해도 될까요? 🤔",
     "url": "https://www.instagram.com/reel/DhC3GP3hD_f/",
-    "views": 1571,
-    "reach": 1430,
+    "views": 1574,
+    "reach": 1434,
     "likes": 14,
     "comments": 0,
     "saved": 3,
@@ -760,11 +760,11 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 348722,
-    "reach": 306584,
-    "likes": 1589,
+    "views": 349116,
+    "reach": 306645,
+    "likes": 1590,
     "comments": 12,
-    "saved": 8309,
+    "saved": 8322,
     "shares": 2457
    },
    {
@@ -832,7 +832,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나옵니다",
     "url": "https://www.instagram.com/reel/DgE-7BJgYU4/",
-    "views": 46131,
+    "views": 46132,
     "reach": 41592,
     "likes": 84,
     "comments": 66,
@@ -1056,7 +1056,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-22 16:01"
+  "updated": "2026-12-22 17:02"
  },
  "th": {
   "account": "neob121014",
@@ -1254,7 +1254,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-20",
-    64
+    65
+   ],
+   [
+    "2026-12-21",
+    0
    ]
   ],
   "posts": [
@@ -1262,7 +1266,7 @@ const SOCIAL = {
     "date": "2026-12-22 08:31",
     "title": "집 보러 온 가족 중에",
     "url": "https://www.threads.com/@neob121014/post/DhOqe4sG6_W",
-    "views": 28,
+    "views": 29,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1666,7 +1670,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-22 16:02"
+  "updated": "2026-12-22 17:03"
  },
  "blog": {
   "account": "neovoll",
@@ -2110,7 +2114,7 @@ const SOCIAL = {
   ],
   "updated": "2026-12-22 17:02"
  },
- "updated": "2026-12-22 16:02",
+ "updated": "2026-12-22 17:03",
  "clip": {
   "account": "neob_official",
   "url": "https://clip.naver.com/@neob_official",
@@ -2463,7 +2467,7 @@ const SOCIAL = {
     "date": "2026-12-21 18:30",
     "title": "12/21 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7719775250371579137",
-    "views": 76,
+    "views": 77,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -2483,7 +2487,7 @@ const SOCIAL = {
     "date": "2026-12-15 18:30",
     "title": "12/15 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7717539149883968774",
-    "views": 81,
+    "views": 83,
     "likes": 0,
     "comments": 0,
     "shares": 0
@@ -2493,7 +2497,7 @@ const SOCIAL = {
     "date": "2026-12-13 18:30",
     "title": "12/13 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7717538841107713281",
-    "views": 85,
+    "views": 86,
     "likes": 0,
     "comments": 0,
     "shares": 0
@@ -2533,10 +2537,10 @@ const SOCIAL = {
     "date": "2026-12-02 13:00",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요! 집을 구할 때 등기부…",
     "url": "https://www.tiktok.com/@neob_official/video/7714551702568946965",
-    "views": 188720,
+    "views": 188764,
     "likes": 2931,
     "comments": 28,
-    "shares": 2377
+    "shares": 2378
    },
    {
     "id": "7714168907791158548",
@@ -2613,7 +2617,7 @@ const SOCIAL = {
     "date": "2026-11-19 18:30",
     "title": "11/19 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7709433343632248116",
-    "views": 163,
+    "views": 164,
     "likes": 4,
     "comments": 0,
     "shares": 0
@@ -3219,8 +3223,8 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "videosChecked": "2026-12-22 16:02",
-  "updated": "2026-12-22 16:02",
+  "videosChecked": "2026-12-22 17:03",
+  "updated": "2026-12-22 17:03",
   "history": [
    [
     "2026-12-18",
