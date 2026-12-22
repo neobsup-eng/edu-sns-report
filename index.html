@@ -313,7 +313,9 @@ function drawLinks(){
 // ===== 유튜브: 영상 등록 일정표 + 영상별 결과 (네오비TV 11/11 이후 영상 전부 + 예약, 12/19 대표님 지시) =====
 const ST_COLOR = {"업로드 완료":"#16a34a","비공개 업로드":"#7c3aed","예약 공개":"#0891b2","제작 완료":"#2f5bea","제작 중":"#f59e0b","기획 중":"#94a3b8","지연":"#dc2626"};
 const TODAY = ymd(new Date());
-const ytStatus = v => v.status!=="업로드 완료" && v.plan && v.plan<TODAY ? "지연" : v.status;
+// 예약 공개는 유튜브가 그 시각에 자동 공개 → 날짜가 지났으면 업로드 완료 (12/22: 16:50 수집 뒤 18:30 공개 영상이 다음 날 '지연'으로 보였음)
+const ytSt = v => v.status==="예약 공개" && (v.uploaded||v.plan) && (v.uploaded||v.plan)<TODAY ? "업로드 완료" : v.status;
+const ytStatus = v => ytSt(v)!=="업로드 완료" && v.plan && v.plan<TODAY ? "지연" : ytSt(v);
 // 맨 아래 줄이 현재값. 공개 페이지로만 확인해 비어 있는(null) 칸은 그 전 스튜디오 확인값을 이어서 씀
 const ytNow = id => { const r=YT.results[id]; if(!r || !r.log.length) return null;
   return r.log[r.log.length-1].map((v,i)=>{ if(v!=null) return v; for(let j=r.log.length-2;j>=0;j--) if(r.log[j][i]!=null) return r.log[j][i]; return null; }); };
@@ -352,14 +354,14 @@ function cmpBox(type, ours){
 }
 function drawYT(){
   const col = CFG.yt.color, S = YT.schedule;
-  const up = S.filter(v=>v.status==="업로드 완료");
+  const up = S.filter(v=>ytSt(v)==="업로드 완료");
   const now = up.map(v=>({v, r:YT.results[v.id], n:ytNow(v.id)})).filter(x=>x.n);
   const last = now.map(x=>x.n[0]).sort().pop();
   document.getElementById("updated").textContent = last || "-";
   document.getElementById("period").textContent = `${YT.channel} 채널 11/11 이후 영상 전체(예약 포함) · 게시 이후 누적`;
   const V = sum(now,x=>x.n[1]), H = sum(now,x=>x.n[2]), I = sum(now,x=>x.n[3]);
   const ctr = I ? sum(now,x=>x.n[3]*x.n[4]/100)/I*100 : null;
-  const late = S.filter(v=>ytStatus(v)==="지연").length, ready = S.filter(v=>v.status==="제작 완료"||v.status==="비공개 업로드"||v.status==="예약 공개").length;
+  const late = S.filter(v=>ytStatus(v)==="지연").length, ready = S.filter(v=>["제작 완료","비공개 업로드","예약 공개"].includes(ytSt(v))).length;
   const card = (l,v,sub)=>`<div class="card kpi"><div class="label">${l}</div><div class="num">${v}</div><div class="na">${sub}</div></div>`;
   const kpis =
     // 교수님 요청(2026-11-28): 업로드한 영상을 롱폼·쇼츠로 구분
@@ -374,7 +376,7 @@ function drawYT(){
   const row = v=>{
     const st = ytStatus(v), n = v.id ? ytNow(v.id) : null, r = n ? YT.results[v.id] : null;
     const title = v.id ? `<a href="https://youtu.be/${v.id}" target="_blank">${v.title}</a>` : v.title;
-    const na = () => n ? "-" : `<span class="na">${v.status==="예약 공개" ? "공개 전" : v.status==="비공개 업로드" ? "비공개" : "업로드 전"}</span>`;   // 12/21: '통계 안잡힘' 문구 금지
+    const na = () => n || st==="업로드 완료" ? "-" : `<span class="na">${st==="예약 공개" ? "공개 전" : st==="비공개 업로드" ? "비공개" : "업로드 전"}</span>`;   // 12/21: '통계 안잡힘' 문구 금지
     // 쇼츠는 노출 클릭률이 없어 '본 비율'(넘기지 않고 본 비율)을 대신 적음 — 주간보고 PDF와 같은 기준
     const ctr = v.type==="쇼츠" ? (r && r.stayed!=null ? `본 비율 ${Math.round(r.stayed)}%` : na()) : (n && n[4]!=null ? n[4].toFixed(1)+"%" : na());
     const watch = n && n[5]!=null ? mmss(n[5]) + (n[6]!=null ? ` (${Math.round(n[6])}%)` : "") : na();
@@ -401,7 +403,7 @@ function drawYT(){
   const sun = new Date(mon); sun.setDate(mon.getDate()+6);
   const wS = ymd(mon), wE = ymd(sun);
   const thisWk = type => S.filter(v=>v.type===type && v.uploaded && v.uploaded>=wS && v.uploaded<=wE).sort((a,b)=>a.uploaded<b.uploaded?-1:1);
-  const wkBox = type => { const L = thisWk(type), rsv = L.filter(v=>v.status==="예약 공개").length;
+  const wkBox = type => { const L = thisWk(type), rsv = L.filter(v=>ytSt(v)==="예약 공개").length;
     return `<h4 style="margin:10px 0 4px">${type} ${L.length}개${rsv?` <small class="na">(공개 ${L.length-rsv} · 예약 ${rsv})</small>`:""}</h4>
       <div class="scroll"><table><tr><th>업로드일</th><th>브랜드</th><th>제목</th><th>상태</th><th class="r">조회수</th><th class="r">${type==="쇼츠"?"본 비율":"노출 클릭률"}</th><th class="r">평균 시청</th></tr>${L.map(row).join("")||`<tr><td colspan="7" class="na">이번 주 ${type} 없음</td></tr>`}</table></div>`; };
   const weekBox = `<div class="row"><div class="card"><h3>이번 주 영상 <small>${md2(wS)}(월) ~ ${md2(wE)}(일) · 공개한 영상과 예약해 둔 영상 · 제목을 누르면 유튜브로 이동</small></h3>${wkBox("롱폼")}${wkBox("쇼츠")}</div></div>`;
@@ -422,15 +424,18 @@ function drawYT(){
     || `<div class="sub">아직 올라간 영상이 없습니다.</div>`;
 
   // 일별 조회수 — 고른 주에 올라온 영상 전체의 하루 조회수 (2026-11-28 사용자 지시)
-  //   공개 페이지 누적 조회수(YT.results log, 매일 17시 자동)를 확인한 날끼리 뺀 값. 확인 안 한 날(주말)은 비우고 다음 확인일에 합쳐짐
-  //   게시일 이후에 처음 확인한 영상은 첫 확인일 값이 며칠치 합이라 그날은 비움
-  const daily = id => { const r = YT.results[id], byDay = new Map(); r.log.forEach(l=>byDay.set(l[0].slice(0,10),l[1]));
+  //   12/22~: 유튜브 스튜디오 날짜별 조회수(YT.results[id].days, tools/edu_yt_studio.py 매일 자동)
+  //   전엔 매일 17시 공개 조회수끼리 뺀 값이라 PC 꺼진 날이 비고 다음 날 한꺼번에 튀었음. days 없는 영상만 옛 방식
+  const daily = id => { const r = YT.results[id];
+    if(r.days) return new Map(r.days.filter(d=>d[0]>=r.published.slice(0,10)));
+    const byDay = new Map(); r.log.forEach(l=>byDay.set(l[0].slice(0,10),l[1]));
     const days = [...byDay.keys()].sort(), out = new Map(); let prev = days[0]===r.published.slice(0,10) ? 0 : null;
     days.forEach(d=>{ if(prev!=null) out.set(d,Math.max(0,byDay.get(d)-prev)); prev = byDay.get(d); }); return out; };
   const wks = [...new Map(now.map(x=>{ const w=weekLabel(x.v.uploaded); return [w.key,w]; })).values()].sort((a,b)=>b.key-a.key);
   if(!wks.some(w=>w.key===ytWeek)) ytWeek = wks.length ? wks[0].key : null;
   const wkVids = now.filter(x=>weekLabel(x.v.uploaded).key===ytWeek).sort((a,b)=>a.v.uploaded<b.v.uploaded?-1:1);
-  const lastDay = last ? last.slice(0,10) : TODAY, wkDays = [];
+  const stDay = wkVids.map(x=>YT.results[x.v.id].days).filter(Boolean).map(d=>d[d.length-1][0]).sort().pop();   // 스튜디오 집계 마지막 날
+  const lastDay = stDay || (last ? last.slice(0,10) : TODAY), wkDays = [];
   for(let d=new Date(ytWeek||Date.now()); wkDays.length<14 && ymd(d)<=lastDay; d.setDate(d.getDate()+1)) wkDays.push(ymd(d));
   const wkRange = wkDays.length ? `${md2(wkDays[0])} ~ ${md2(wkDays[wkDays.length-1])}` : "";
 
@@ -439,7 +444,7 @@ function drawYT(){
     ${wkVids.length?`<div class="row"><div class="card"><h3>일별 조회수 <small>그 주에 올라온 영상 ${wkVids.length}개 · 영상별 선, 점선은 합계 · ${wkRange}</small></h3>
       <div class="controls" style="margin:4px 0 8px">${wks.map(w=>`<button class="${ytWeek===w.key?"on":""}" onclick="ytWeek=${w.key};draw()">${w.label} 업로드</button>`).join("")}</div>
       <div class="chart"><canvas id="c0"></canvas></div>
-      <div class="sub" style="margin-top:6px">유튜브 공개 페이지 조회수를 매일 오후 5시 무렵 확인해 전날과 뺀 값입니다. 확인하지 못한 날은 비어 있고, 그 사이 조회수는 다음 확인일에 합쳐집니다. 게시하고 며칠 뒤에 처음 확인한 영상(예: 이지 사용가이드 01~06)은 그 전 조회수를 날짜별로 나눌 수 없어 다음 확인일부터 선이 그려집니다. 마지막 날은 확인 시각(${last?last.slice(11):"-"})까지입니다.</div></div></div>`:""}
+      <div class="sub" style="margin-top:6px">${stDay?`유튜브 스튜디오의 날짜별 조회수입니다(매일 17시 자동). 스튜디오는 하루 이틀 늦게 집계되어 ${md2(stDay)}까지 보입니다. 오늘 조회수까지 합친 누적은 아래 표의 조회수를 보세요.`:`유튜브 공개 페이지 조회수를 매일 오후 5시 무렵 확인해 전날과 뺀 값입니다.`}</div></div></div>`:""}
     ${weekBox}
     <h3 style="font-size:16px;margin:24px 0 4px">영상 등록 일정표</h3>
     <div class="sub" style="margin:0 0 12px">클릭률·평균 시청·쇼츠 본 비율은 매일 17시 유튜브 스튜디오에서 자동으로 읽습니다. 공개 1~2일 안 영상은 스튜디오 개요 화면의 실시간 값입니다.</div>
