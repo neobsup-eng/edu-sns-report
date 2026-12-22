@@ -2112,7 +2112,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-22 18:25"
+  "updated": "2026-12-22 18:58"
  },
  "updated": "2026-12-22 18:26",
  "clip": {
@@ -2310,7 +2310,7 @@ const SOCIAL = {
     "date": "2026-12-21 18:30",
     "title": "부동산 신규 창업 vs 인수 창업, 장단점은?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=59D42DFA31B192D890C6E3C051B007113237",
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "sec": 144,
     "public": true
@@ -2444,7 +2444,7 @@ const SOCIAL = {
     "reserved": true
    }
   ],
-  "updated": "2026-12-22 17:02"
+  "updated": "2026-12-22 18:58"
  },
  "tt": {
   "account": "neob_official",
