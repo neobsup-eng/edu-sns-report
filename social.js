@@ -1800,7 +1800,7 @@ const SOCIAL = {
    [
     "2026-12-23",
     850,
-    61854
+    61856
    ]
   ],
   "visitors": [
@@ -1886,7 +1886,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-23",
-    1
+    3
    ]
   ],
   "posts": [
@@ -2161,7 +2161,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-23 10:32"
+  "updated": "2026-12-23 17:03"
  },
  "updated": "2026-12-23 10:33",
  "clip": {
@@ -2191,7 +2191,7 @@ const SOCIAL = {
    [
     "2026-12-23",
     13,
-    15
+    16
    ]
   ],
   "daily": [
@@ -2368,7 +2368,7 @@ const SOCIAL = {
     "date": "2026-12-21 18:30",
     "title": "부동산 신규 창업 vs 인수 창업, 장단점은?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=59D42DFA31B192D890C6E3C051B007113237",
-    "views": 2,
+    "views": 5,
     "likes": 0,
     "sec": 144,
     "public": true
@@ -2377,7 +2377,7 @@ const SOCIAL = {
     "date": "2026-12-19 18:30",
     "title": "왜 나의 중개사무소에 손님이 와야 할까요?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=D3FA95F4D188C3904BB327FF4BA9A0C00BDF",
-    "views": 12,
+    "views": 13,
     "likes": 1,
     "sec": 92,
     "public": true
@@ -2386,7 +2386,7 @@ const SOCIAL = {
     "date": "2026-12-17 18:30",
     "title": "개업 공인중개사는 왜 소공을 채용할까요?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=BED3FE3E386214B63725A1F9C4B3F1CB3996",
-    "views": 12,
+    "views": 14,
     "likes": 1,
     "sec": 94,
     "public": true
@@ -2395,7 +2395,7 @@ const SOCIAL = {
     "date": "2026-12-15 18:30",
     "title": "재개발·재건축 중개 프로는 이렇게 일합니다",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=ED9B7BA655AAFCCE6AE4ACB9DC3074B7360C",
-    "views": 22,
+    "views": 25,
     "likes": 0,
     "sec": 63,
     "public": true
@@ -2404,7 +2404,7 @@ const SOCIAL = {
     "date": "2026-12-13 18:30",
     "title": "초보 중개사라면 이런 매물은 조심하세요!",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=8FEBBC1A670FC2429A556B6B5B9D32A30733",
-    "views": 34,
+    "views": 35,
     "likes": 0,
     "sec": 60,
     "public": true
@@ -2467,7 +2467,7 @@ const SOCIAL = {
     "date": "2026-11-29 18:30",
     "title": "선수 중개사의 오전 업무, 이렇게 다릅니다",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=E12C49A8B7EC803102BB01D2991DD77D6E08",
-    "views": 123,
+    "views": 124,
     "likes": 0,
     "sec": 74,
     "public": true
@@ -2480,6 +2480,16 @@ const SOCIAL = {
     "likes": 0,
     "sec": 127,
     "public": true
+   },
+   {
+    "date": "2026-12-28 18:30",
+    "title": "중개보수 받고 6개월 뒤 고소당했습니다...",
+    "url": "https://clip.naver.com/@neob_official",
+    "views": null,
+    "likes": null,
+    "sec": 115,
+    "public": true,
+    "reserved": true
    },
    {
     "date": "2026-12-26 18:30",
@@ -2502,7 +2512,7 @@ const SOCIAL = {
     "reserved": true
    }
   ],
-  "updated": "2026-12-23 10:31"
+  "updated": "2026-12-23 17:03"
  },
  "tt": {
   "account": "neob_official",
