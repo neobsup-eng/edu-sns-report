@@ -1756,6 +1756,11 @@ const SOCIAL = {
     "2026-12-22",
     850,
     61847
+   ],
+   [
+    "2026-12-23",
+    850,
+    61854
    ]
   ],
   "visitors": [
@@ -1837,7 +1842,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-22",
-    3
+    9
+   ],
+   [
+    "2026-12-23",
+    1
    ]
   ],
   "posts": [
@@ -2112,7 +2121,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-22 18:59"
+  "updated": "2026-12-23 10:31"
  },
  "updated": "2026-12-22 19:00",
  "clip": {
@@ -2136,6 +2145,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-22",
+    13,
+    15
+   ],
+   [
+    "2026-12-23",
     13,
     15
    ]
@@ -2244,33 +2258,37 @@ const SOCIAL = {
    [
     "2026-12-21",
     14
+   ],
+   [
+    "2026-12-22",
+    35
    ]
   ],
   "sources": [
    [
     "네이버 통합 검색",
-    182,
-    81.2
-   ],
-   [
-    "네이버 클립 검색",
-    21,
-    9.3
+    141,
+    68.4
    ],
    [
     "클립프로필 엔드뷰어",
-    14,
-    6.2
+    31,
+    15.0
+   ],
+   [
+    "네이버 클립 검색",
+    27,
+    13.1
    ],
    [
     "네이버 동영상 검색",
     4,
-    1.7
+    1.9
    ],
    [
     "네이버 클립 구독",
     2,
-    0.8
+    0.9
    ],
    [
     "기타",
@@ -2289,22 +2307,22 @@ const SOCIAL = {
    ],
    [
     "30대",
-    7
+    5
    ],
    [
     "40대",
-    25
+    13
    ],
    [
     "50대",
-    31
+    32
    ],
    [
     "60대 이상",
-    79
+    55
    ]
   ],
-  "weekLabel": "12/15 ~ 12/21",
+  "weekLabel": "12/16 ~ 12/22",
   "clips": [
    {
     "date": "2026-12-21 18:30",
@@ -2373,7 +2391,7 @@ const SOCIAL = {
     "date": "2026-12-09 18:30",
     "title": "광고 5개 올리는데 2시간? 초보 중개사의 업무 속도",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=285A50E307C487072760A2EA4505A5913E61",
-    "views": 33,
+    "views": 34,
     "likes": 1,
     "sec": 66,
     "public": true
@@ -2400,7 +2418,7 @@ const SOCIAL = {
     "date": "2026-11-30 18:30",
     "title": "선수와 초보 중개사의 4가지 차이",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=9216049F30E2CF260D94C10964006B52B35C",
-    "views": 40,
+    "views": 41,
     "likes": 1,
     "sec": 62,
     "public": true
@@ -2409,7 +2427,7 @@ const SOCIAL = {
     "date": "2026-11-29 18:30",
     "title": "선수 중개사의 오전 업무, 이렇게 다릅니다",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=E12C49A8B7EC803102BB01D2991DD77D6E08",
-    "views": 121,
+    "views": 123,
     "likes": 0,
     "sec": 74,
     "public": true
@@ -2444,7 +2462,7 @@ const SOCIAL = {
     "reserved": true
    }
   ],
-  "updated": "2026-12-22 18:58"
+  "updated": "2026-12-23 10:31"
  },
  "tt": {
   "account": "neob_official",
