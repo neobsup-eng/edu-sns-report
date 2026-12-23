@@ -701,8 +701,8 @@ const SOCIAL = {
    ],
    [
     "2026-12-22",
-    5751,
-    6605,
+    5752,
+    6606,
     359,
     407,
     0
@@ -714,9 +714,9 @@ const SOCIAL = {
     "type": "릴스",
     "title": "중개사무소 신규 오픈 vs 인수 창업, 뭐가 유리할까요? 🤔",
     "url": "https://www.instagram.com/reel/DhNKRTjhs0m/",
-    "views": 229,
-    "reach": 203,
-    "likes": 4,
+    "views": 231,
+    "reach": 204,
+    "likes": 5,
     "comments": 0,
     "saved": 0,
     "shares": 0
@@ -738,8 +738,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "공인중개사 자격증 취득했다고 바로 중개업을 시작해도 될까요? 🤔",
     "url": "https://www.instagram.com/reel/DhC3GP3hD_f/",
-    "views": 1581,
-    "reach": 1442,
+    "views": 1583,
+    "reach": 1444,
     "likes": 14,
     "comments": 0,
     "saved": 3,
@@ -762,7 +762,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 잔금 날, 이거 하나 놓치면 수억 원이 묶입니다!",
     "url": "https://www.instagram.com/reel/DgeLIX7AeRW/",
-    "views": 5785,
+    "views": 5787,
     "reach": 4902,
     "likes": 18,
     "comments": 0,
@@ -774,20 +774,20 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 356015,
-    "reach": 313324,
+    "views": 356114,
+    "reach": 314661,
     "likes": 1647,
     "comments": 12,
-    "saved": 8581,
-    "shares": 2546
+    "saved": 8587,
+    "shares": 2543
    },
    {
     "date": "2026-12-01 12:13",
     "type": "릴스",
     "title": "중개사님 계약서, AI한테 실수 걸리는 순간 손님은 떠납니다 🚨",
     "url": "https://www.instagram.com/reel/DgY_L6CMO6H/",
-    "views": 467,
-    "reach": 395,
+    "views": 468,
+    "reach": 396,
     "likes": 10,
     "comments": 0,
     "saved": 1,
@@ -846,8 +846,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나옵니다",
     "url": "https://www.instagram.com/reel/DgE-7BJgYU4/",
-    "views": 46154,
-    "reach": 41615,
+    "views": 46156,
+    "reach": 41616,
     "likes": 84,
     "comments": 66,
     "saved": 71,
@@ -1070,7 +1070,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-23 18:27"
+  "updated": "2026-12-23 18:58"
  },
  "th": {
   "account": "neob121014",
@@ -1138,7 +1138,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-23",
-    54
+    55
    ]
   ],
   "daily": [
@@ -1280,7 +1280,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-22",
-    25
+    28
    ]
   ],
   "posts": [
@@ -1288,7 +1288,7 @@ const SOCIAL = {
     "date": "2026-12-23 08:32",
     "title": "계약서 다 쓰고",
     "url": "https://www.threads.com/@neob121014/post/DhRPb6cCcnU",
-    "views": 219,
+    "views": 221,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1299,7 +1299,7 @@ const SOCIAL = {
     "date": "2026-12-22 20:43",
     "title": "공들여 길게 카톡 보냈는데",
     "url": "https://www.threads.com/@neob121014/post/DhP-RsJmwfk",
-    "views": 17,
+    "views": 18,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1714,7 +1714,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-23 18:28"
+  "updated": "2026-12-23 18:59"
  },
  "blog": {
   "account": "neovoll",
@@ -2167,7 +2167,7 @@ const SOCIAL = {
   ],
   "updated": "2026-12-23 18:58"
  },
- "updated": "2026-12-23 18:28",
+ "updated": "2026-12-23 18:59",
  "clip": {
   "account": "neob_official",
   "url": "https://clip.naver.com/@neob_official",
@@ -2529,7 +2529,7 @@ const SOCIAL = {
     "date": "2026-12-21 18:30",
     "title": "12/21 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7719781693753806132",
-    "views": 84,
+    "views": 85,
     "likes": 1,
     "comments": 0,
     "shares": 1
@@ -2539,7 +2539,7 @@ const SOCIAL = {
     "date": "2026-12-21 18:30",
     "title": "12/21 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7719775250371579137",
-    "views": 80,
+    "views": 81,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -2549,7 +2549,7 @@ const SOCIAL = {
     "date": "2026-12-17 18:30",
     "title": "12/17 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7719767081465433345",
-    "views": 136,
+    "views": 137,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -2559,7 +2559,7 @@ const SOCIAL = {
     "date": "2026-12-15 18:30",
     "title": "12/15 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7717539149883968774",
-    "views": 83,
+    "views": 84,
     "likes": 0,
     "comments": 0,
     "shares": 0
@@ -2569,7 +2569,7 @@ const SOCIAL = {
     "date": "2026-12-13 18:30",
     "title": "12/13 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7717538841107713281",
-    "views": 86,
+    "views": 87,
     "likes": 0,
     "comments": 0,
     "shares": 0
@@ -2579,7 +2579,7 @@ const SOCIAL = {
     "date": "2026-12-12 18:30",
     "title": "12/12 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7717538456372579636",
-    "views": 129,
+    "views": 130,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -2589,7 +2589,7 @@ const SOCIAL = {
     "date": "2026-12-10 18:30",
     "title": "12/10 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7717534428490157364",
-    "views": 98,
+    "views": 99,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -2599,7 +2599,7 @@ const SOCIAL = {
     "date": "2026-12-03 12:41",
     "title": "🏠 잔금 날, 이거 하나 놓치면 수억 원이 묶입니다! 안전한 잔금을 위해 꼭 확인해야 할 10가지 체크리스트…",
     "url": "https://www.tiktok.com/@neob_official/video/7714917868927716628",
-    "views": 733,
+    "views": 734,
     "likes": 16,
     "comments": 0,
     "shares": 13
@@ -2609,7 +2609,7 @@ const SOCIAL = {
     "date": "2026-12-02 13:00",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요! 집을 구할 때 등기부…",
     "url": "https://www.tiktok.com/@neob_official/video/7714551702568946965",
-    "views": 189814,
+    "views": 189840,
     "likes": 2950,
     "comments": 28,
     "shares": 2389
@@ -2619,7 +2619,7 @@ const SOCIAL = {
     "date": "2026-12-01 12:15",
     "title": "중개사님 계약서, AI한테 실수 걸리는 순간 손님은 떠납니다 🚨 요즘 손님들은 계약서 사진 찍어서 AI한테 …",
     "url": "https://www.tiktok.com/@neob_official/video/7714168907791158548",
-    "views": 198,
+    "views": 199,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -2629,7 +2629,7 @@ const SOCIAL = {
     "date": "2026-11-30 14:55",
     "title": "계약하고 나서 후회하기 싫으면, 도장 찍기 전에 이거 먼저 하세요 ✋ 계약서 사진 한 장이면 돼요 📸 ✔️ …",
     "url": "https://www.tiktok.com/@neob_official/video/7713839226336447765",
-    "views": 248,
+    "views": 249,
     "likes": 7,
     "comments": 1,
     "shares": 3
@@ -3295,8 +3295,8 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "videosChecked": "2026-12-23 18:28",
-  "updated": "2026-12-23 18:28",
+  "videosChecked": "2026-12-23 18:59",
+  "updated": "2026-12-23 18:59",
   "history": [
    [
     "2026-12-18",
