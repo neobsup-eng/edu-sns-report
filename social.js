@@ -184,6 +184,12 @@ const SOCIAL = {
     771,
     153,
     158
+   ],
+   [
+    "2026-12-24",
+    773,
+    153,
+    158
    ]
   ],
   "daily": [
@@ -697,15 +703,23 @@ const SOCIAL = {
     8961,
     450,
     498,
-    0
+    15
    ],
    [
     "2026-12-22",
-    5752,
-    6606,
+    5753,
+    6607,
     359,
     407,
     0
+   ],
+   [
+    "2026-12-23",
+    2525,
+    3067,
+    155,
+    181,
+    null
    ]
   ],
   "posts": [
@@ -714,8 +728,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "중개사무소 신규 오픈 vs 인수 창업, 뭐가 유리할까요? 🤔",
     "url": "https://www.instagram.com/reel/DhNKRTjhs0m/",
-    "views": 231,
-    "reach": 204,
+    "views": 236,
+    "reach": 207,
     "likes": 5,
     "comments": 0,
     "saved": 0,
@@ -726,8 +740,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "공인중개사 자격증을 땄다면, 이제 개업해도 될까요? 🤔",
     "url": "https://www.instagram.com/reel/DhIAq_HBj7P/",
-    "views": 391,
-    "reach": 353,
+    "views": 393,
+    "reach": 355,
     "likes": 5,
     "comments": 0,
     "saved": 0,
@@ -738,8 +752,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "공인중개사 자격증 취득했다고 바로 중개업을 시작해도 될까요? 🤔",
     "url": "https://www.instagram.com/reel/DhC3GP3hD_f/",
-    "views": 1583,
-    "reach": 1444,
+    "views": 1593,
+    "reach": 1446,
     "likes": 14,
     "comments": 0,
     "saved": 3,
@@ -762,7 +776,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 잔금 날, 이거 하나 놓치면 수억 원이 묶입니다!",
     "url": "https://www.instagram.com/reel/DgeLIX7AeRW/",
-    "views": 5787,
+    "views": 5791,
     "reach": 4902,
     "likes": 18,
     "comments": 0,
@@ -774,19 +788,19 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 356114,
-    "reach": 314661,
-    "likes": 1647,
+    "views": 358736,
+    "reach": 316171,
+    "likes": 1666,
     "comments": 12,
-    "saved": 8587,
-    "shares": 2543
+    "saved": 8672,
+    "shares": 2592
    },
    {
     "date": "2026-12-01 12:13",
     "type": "릴스",
     "title": "중개사님 계약서, AI한테 실수 걸리는 순간 손님은 떠납니다 🚨",
     "url": "https://www.instagram.com/reel/DgY_L6CMO6H/",
-    "views": 468,
+    "views": 469,
     "reach": 396,
     "likes": 10,
     "comments": 0,
@@ -798,7 +812,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "계약하고 나서 후회하기 싫으면, 도장 찍기 전에 이거 먼저 하세요 ✋",
     "url": "https://www.instagram.com/reel/DgWsn8bAVB4/",
-    "views": 627,
+    "views": 630,
     "reach": 509,
     "likes": 7,
     "comments": 0,
@@ -810,8 +824,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "종부세 모르면 수백만 원 손해 봅니다 🚨",
     "url": "https://www.instagram.com/reel/DgRlbUegNba/",
-    "views": 3011,
-    "reach": 2501,
+    "views": 3013,
+    "reach": 2504,
     "likes": 12,
     "comments": 4,
     "saved": 11,
@@ -822,7 +836,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "💸10억 아파트로 갈아타면 내 돈 6억. 한 달 이자는 얼마일까?💸",
     "url": "https://www.instagram.com/reel/DgKHXcxAlFE/",
-    "views": 2157,
+    "views": 2159,
     "reach": 1787,
     "likes": 9,
     "comments": 0,
@@ -834,7 +848,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "💰10억 아파트를 생애최초로 사면 내 돈 4억. 한 달 이자는 얼마일까?💰",
     "url": "https://www.instagram.com/reel/DgHkxXngnQg/",
-    "views": 1757,
+    "views": 1759,
     "reach": 1420,
     "likes": 6,
     "comments": 0,
@@ -846,8 +860,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나옵니다",
     "url": "https://www.instagram.com/reel/DgE-7BJgYU4/",
-    "views": 46156,
-    "reach": 41616,
+    "views": 46168,
+    "reach": 41626,
     "likes": 84,
     "comments": 66,
     "saved": 71,
@@ -858,8 +872,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "AI 쓰는데 계약은 그대로라면?",
     "url": "https://www.instagram.com/reel/Df6v2kggJnI/",
-    "views": 144,
-    "reach": 112,
+    "views": 145,
+    "reach": 113,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -870,8 +884,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "AI가 어디까지 할 수 있을까요?",
     "url": "https://www.instagram.com/reel/Df1r2hLhVQH/",
-    "views": 227,
-    "reach": 183,
+    "views": 228,
+    "reach": 184,
     "likes": 4,
     "comments": 0,
     "saved": 1,
@@ -882,8 +896,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "AI 활용, 어디까지 알고 계십니까?",
     "url": "https://www.instagram.com/reel/DfzCofZgmfb/",
-    "views": 208,
-    "reach": 173,
+    "views": 209,
+    "reach": 174,
     "likes": 4,
     "comments": 0,
     "saved": 0,
@@ -1062,15 +1076,15 @@ const SOCIAL = {
     "type": "릴스",
     "title": "AI가 가져올 2030년 부동산 시장의 대변혁!",
     "url": "https://www.instagram.com/reel/DdWYNyvGECP/",
-    "views": 260,
-    "reach": 228,
+    "views": 261,
+    "reach": 229,
     "likes": 3,
     "comments": 0,
     "saved": 0,
     "shares": 0
    }
   ],
-  "updated": "2026-12-23 18:58"
+  "updated": "2026-12-24 10:33"
  },
  "th": {
   "account": "neob121014",
@@ -1139,6 +1153,10 @@ const SOCIAL = {
    [
     "2026-12-23",
     55
+   ],
+   [
+    "2026-12-24",
+    56
    ]
   ],
   "daily": [
@@ -1280,15 +1298,37 @@ const SOCIAL = {
    ],
    [
     "2026-12-22",
-    28
+    272
    ]
   ],
   "posts": [
    {
+    "date": "2026-12-24 08:34",
+    "title": "이삿날 열쇠 넘겨받을 때",
+    "url": "https://www.threads.com/@neob121014/post/DhT0eFLnQC3",
+    "views": 124,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   },
+   {
+    "date": "2026-12-23 20:43",
+    "title": "아침에 눈 뜨면서",
+    "url": "https://www.threads.com/@neob121014/post/DhSjDyLDdRi",
+    "views": 33,
+    "likes": 0,
+    "replies": 2,
+    "reposts": 1,
+    "quotes": 0,
+    "shares": 0
+   },
+   {
     "date": "2026-12-23 08:32",
     "title": "계약서 다 쓰고",
     "url": "https://www.threads.com/@neob121014/post/DhRPb6cCcnU",
-    "views": 221,
+    "views": 284,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1299,7 +1339,7 @@ const SOCIAL = {
     "date": "2026-12-22 20:43",
     "title": "공들여 길게 카톡 보냈는데",
     "url": "https://www.threads.com/@neob121014/post/DhP-RsJmwfk",
-    "views": 18,
+    "views": 23,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1310,7 +1350,7 @@ const SOCIAL = {
     "date": "2026-12-22 08:31",
     "title": "집 보러 온 가족 중에",
     "url": "https://www.threads.com/@neob121014/post/DhOqe4sG6_W",
-    "views": 34,
+    "views": 37,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1321,7 +1361,7 @@ const SOCIAL = {
     "date": "2026-12-21 20:47",
     "title": "하루가 피곤한 건",
     "url": "https://www.threads.com/@neob121014/post/DhNZ6GZkYHw",
-    "views": 16,
+    "views": 19,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1332,7 +1372,7 @@ const SOCIAL = {
     "date": "2026-12-21 08:36",
     "title": "집은 눈으로 고른다고들 하잖아.",
     "url": "https://www.threads.com/@neob121014/post/DhMGPM8EcNK",
-    "views": 186,
+    "views": 187,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1343,7 +1383,7 @@ const SOCIAL = {
     "date": "2026-12-18 20:39",
     "title": "금요일 밤마다 하는 일이 하나 있어.",
     "url": "https://www.threads.com/@neob121014/post/DhFqogVFQrg",
-    "views": 31,
+    "views": 32,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -1354,7 +1394,7 @@ const SOCIAL = {
     "date": "2026-12-18 08:29",
     "title": "12월에 집 보러 오는 손님들은",
     "url": "https://www.threads.com/@neob121014/post/DhEXETBDo9N",
-    "views": 36,
+    "views": 37,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -1365,7 +1405,7 @@ const SOCIAL = {
     "date": "2026-12-17 20:39",
     "title": "연말이라 사진첩을 거꾸로 넘겨 봤어.",
     "url": "https://www.threads.com/@neob121014/post/DhDFyWsG_pk",
-    "views": 22,
+    "views": 25,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1376,7 +1416,7 @@ const SOCIAL = {
     "date": "2026-12-17 08:29",
     "title": "첫 독립할 집 보러 올 때는",
     "url": "https://www.threads.com/@neob121014/post/DhByTL2GUEU",
-    "views": 61,
+    "views": 62,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1387,7 +1427,7 @@ const SOCIAL = {
     "date": "2026-12-16 20:45",
     "title": "통화하면서",
     "url": "https://www.threads.com/@neob121014/post/DhAhvWTFBVY",
-    "views": 71,
+    "views": 72,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1398,7 +1438,7 @@ const SOCIAL = {
     "date": "2026-12-16 09:12",
     "title": "첫 자취방 보러 오는 날엔",
     "url": "https://www.threads.com/@neob121014/post/Dg_SY2XFq_D",
-    "views": 38,
+    "views": 39,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1409,7 +1449,7 @@ const SOCIAL = {
     "date": "2026-12-14 21:44",
     "title": "12월만 되면 단톡방마다 같은 장면이 나와.",
     "url": "https://www.threads.com/@neob121014/post/Dg7e2k0HJKJ",
-    "views": 44,
+    "views": 45,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -1431,7 +1471,7 @@ const SOCIAL = {
     "date": "2026-12-11 21:28",
     "title": "일을 24년 했는데",
     "url": "https://www.threads.com/@neob121014/post/DgzuobGlFUE",
-    "views": 61,
+    "views": 63,
     "likes": 3,
     "replies": 3,
     "reposts": 0,
@@ -1464,7 +1504,7 @@ const SOCIAL = {
     "date": "2026-12-10 09:00",
     "title": "저 까다로운 사람 아니에요.",
     "url": "https://www.threads.com/@neob121014/post/Dgv0Om1DRDo",
-    "views": 90,
+    "views": 91,
     "likes": 1,
     "replies": 1,
     "reposts": 0,
@@ -1714,7 +1754,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-23 18:59"
+  "updated": "2026-12-24 10:33"
  },
  "blog": {
   "account": "neovoll",
@@ -2174,9 +2214,9 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-24 10:32"
+  "updated": "2026-12-24 10:33"
  },
- "updated": "2026-12-23 18:59",
+ "updated": "2026-12-24 10:34",
  "clip": {
   "account": "neob_official",
   "url": "https://clip.naver.com/@neob_official",
@@ -2573,7 +2613,7 @@ const SOCIAL = {
     "date": "2026-12-15 18:30",
     "title": "12/15 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7717539149883968774",
-    "views": 84,
+    "views": 86,
     "likes": 0,
     "comments": 0,
     "shares": 0
@@ -2583,7 +2623,7 @@ const SOCIAL = {
     "date": "2026-12-13 18:30",
     "title": "12/13 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7717538841107713281",
-    "views": 87,
+    "views": 88,
     "likes": 0,
     "comments": 0,
     "shares": 0
@@ -2623,10 +2663,10 @@ const SOCIAL = {
     "date": "2026-12-02 13:00",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요! 집을 구할 때 등기부…",
     "url": "https://www.tiktok.com/@neob_official/video/7714551702568946965",
-    "views": 189840,
-    "likes": 2950,
+    "views": 190385,
+    "likes": 2958,
     "comments": 28,
-    "shares": 2389
+    "shares": 2397
    },
    {
     "id": "7714168907791158548",
@@ -2653,7 +2693,7 @@ const SOCIAL = {
     "date": "2026-11-26 12:38",
     "title": "종부세 모르면 수백만 원 손해 봅니다 🚨 12월 1일~15일, 종부세 납부 기간입니다. 내기 전에 이 세 가…",
     "url": "https://www.tiktok.com/@neob_official/video/7712319379353980181",
-    "views": 171,
+    "views": 172,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -2663,7 +2703,7 @@ const SOCIAL = {
     "date": "2026-11-25 17:02",
     "title": "🚨 내년 1월 1일부터 대출 막힙니다 연봉 오른 만큼 한도도 늘 거라고 생각하셨다면 꼭 보세요. ✔️ 소득이…",
     "url": "https://www.tiktok.com/@neob_official/video/7712016270861929749",
-    "views": 343,
+    "views": 345,
     "likes": 2,
     "comments": 0,
     "shares": 0
@@ -2673,7 +2713,7 @@ const SOCIAL = {
     "date": "2026-11-24 18:04",
     "title": "💸10억 아파트로 갈아타면 내 돈 6억. 한 달 이자는 얼마일까?💸 집값 5억부터 15억까지, 갈아타기로 살…",
     "url": "https://www.tiktok.com/@neob_official/video/7711661417665023252",
-    "views": 1380,
+    "views": 1389,
     "likes": 6,
     "comments": 0,
     "shares": 0
@@ -2683,7 +2723,7 @@ const SOCIAL = {
     "date": "2026-11-24 17:57",
     "title": "💰10억 아파트를 생애최초로 사면 내 돈 4억. 한 달 이자는 얼마일까?💰 집값 5억부터 15억까지, 생애최…",
     "url": "https://www.tiktok.com/@neob_official/video/7711659602437328148",
-    "views": 3117,
+    "views": 3119,
     "likes": 14,
     "comments": 0,
     "shares": 3
@@ -2693,7 +2733,7 @@ const SOCIAL = {
     "date": "2026-11-23 17:44",
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나옵니다 연봉 오른 만큼 한도도 늘 거라고 생각하셨다면 꼭 보세요. 2…",
     "url": "https://www.tiktok.com/@neob_official/video/7711284356253306113",
-    "views": 167,
+    "views": 168,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -2703,7 +2743,7 @@ const SOCIAL = {
     "date": "2026-11-19 18:30",
     "title": "11/19 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7709433343632248116",
-    "views": 165,
+    "views": 166,
     "likes": 4,
     "comments": 0,
     "shares": 0
@@ -2713,7 +2753,7 @@ const SOCIAL = {
     "date": "2026-11-18 18:30",
     "title": "11/18 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7709432560618687796",
-    "views": 161,
+    "views": 162,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -2723,7 +2763,7 @@ const SOCIAL = {
     "date": "2026-11-10 18:45",
     "title": "11/10 18:45 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7706471074585709830",
-    "views": 185,
+    "views": 187,
     "likes": 1,
     "comments": 1,
     "shares": 0
@@ -2733,7 +2773,7 @@ const SOCIAL = {
     "date": "2026-11-03 18:30",
     "title": "11/03 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7703808954555452724",
-    "views": 148,
+    "views": 149,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -2743,7 +2783,7 @@ const SOCIAL = {
     "date": "2026-10-31 18:30",
     "title": "10/31 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7701530362878463284",
-    "views": 146,
+    "views": 148,
     "likes": 0,
     "comments": 0,
     "shares": 0
@@ -2753,7 +2793,7 @@ const SOCIAL = {
     "date": "2026-10-29 18:30",
     "title": "10/29 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7701530377516633345",
-    "views": 157,
+    "views": 158,
     "likes": 4,
     "comments": 0,
     "shares": 0
@@ -2763,7 +2803,7 @@ const SOCIAL = {
     "date": "2026-10-28 10:50",
     "title": "10/28 10:50 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7701529533098347777",
-    "views": 164,
+    "views": 165,
     "likes": 0,
     "comments": 0,
     "shares": 0
@@ -2773,7 +2813,7 @@ const SOCIAL = {
     "date": "2026-10-25 18:30",
     "title": "10/25 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7699790374201560326",
-    "views": 146,
+    "views": 147,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -2843,7 +2883,7 @@ const SOCIAL = {
     "date": "2026-10-11 18:30",
     "title": "10/11 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7693431226807356724",
-    "views": 138,
+    "views": 139,
     "likes": 0,
     "comments": 0,
     "shares": 0
@@ -3309,8 +3349,8 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "videosChecked": "2026-12-23 18:59",
-  "updated": "2026-12-23 18:59",
+  "videosChecked": "2026-12-24 10:34",
+  "updated": "2026-12-24 10:34",
   "history": [
    [
     "2026-12-18",
@@ -3346,6 +3386,12 @@ const SOCIAL = {
     "2026-12-23",
     487,
     3085,
+    74
+   ],
+   [
+    "2026-12-24",
+    489,
+    3093,
     74
    ]
   ]
