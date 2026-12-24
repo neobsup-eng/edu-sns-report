@@ -1805,6 +1805,11 @@ const SOCIAL = {
     "2026-12-23",
     850,
     61858
+   ],
+   [
+    "2026-12-24",
+    850,
+    61861
    ]
   ],
   "visitors": [
@@ -1890,7 +1895,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-23",
-    5
+    6
+   ],
+   [
+    "2026-12-24",
+    2
    ]
   ],
   "posts": [
@@ -2165,7 +2174,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-23 18:58"
+  "updated": "2026-12-24 10:32"
  },
  "updated": "2026-12-23 18:59",
  "clip": {
@@ -2194,6 +2203,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-23",
+    13,
+    16
+   ],
+   [
+    "2026-12-24",
     13,
     16
    ]
@@ -2408,7 +2422,7 @@ const SOCIAL = {
     "date": "2026-12-13 18:30",
     "title": "초보 중개사라면 이런 매물은 조심하세요!",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=8FEBBC1A670FC2429A556B6B5B9D32A30733",
-    "views": 35,
+    "views": 36,
     "likes": 0,
     "sec": 60,
     "public": true
@@ -2444,7 +2458,7 @@ const SOCIAL = {
     "date": "2026-12-08 18:30",
     "title": "개업 한 지 4년이 돼서야 깨달은 이것!",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=EE4CB6A65EBD3097131B06D385E1E05F0899",
-    "views": 58,
+    "views": 59,
     "likes": 0,
     "sec": 67,
     "public": true
@@ -2453,7 +2467,7 @@ const SOCIAL = {
     "date": "2026-12-07 18:30",
     "title": "자영업은 어렵다! 중개업은 어떨까요?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=519FE45CBD06A174157F94529A9807C73D8D",
-    "views": 50,
+    "views": 51,
     "likes": 0,
     "sec": 63,
     "public": true
@@ -2516,7 +2530,7 @@ const SOCIAL = {
     "reserved": true
    }
   ],
-  "updated": "2026-12-23 18:58"
+  "updated": "2026-12-24 10:32"
  },
  "tt": {
   "account": "neob_official",
