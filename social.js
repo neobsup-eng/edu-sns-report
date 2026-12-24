@@ -1853,7 +1853,7 @@ const SOCIAL = {
    [
     "2026-12-24",
     850,
-    61863
+    61864
    ]
   ],
   "visitors": [
@@ -1943,7 +1943,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-24",
-    4
+    5
    ]
   ],
   "posts": [
@@ -2218,7 +2218,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-24 18:27"
+  "updated": "2026-12-24 18:58"
  },
  "updated": "2026-12-24 18:29",
  "clip": {
@@ -2431,6 +2431,15 @@ const SOCIAL = {
   "weekLabel": "12/17 ~ 12/23",
   "clips": [
    {
+    "date": "2026-12-24 18:30",
+    "title": "상가 원상복구 분쟁, 이렇게 대비하세요",
+    "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=4C6531AE99C375928214182E01B565676DA5",
+    "views": 0,
+    "likes": 0,
+    "sec": 99,
+    "public": true
+   },
+   {
     "date": "2026-12-21 18:30",
     "title": "부동산 신규 창업 vs 인수 창업, 장단점은?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=59D42DFA31B192D890C6E3C051B007113237",
@@ -2566,19 +2575,9 @@ const SOCIAL = {
     "sec": 103,
     "public": true,
     "reserved": true
-   },
-   {
-    "date": "2026-12-24 18:30",
-    "title": "상가 원상복구 분쟁, 이렇게 대비하세요",
-    "url": "https://clip.naver.com/@neob_official",
-    "views": null,
-    "likes": null,
-    "sec": 99,
-    "public": true,
-    "reserved": true
    }
   ],
-  "updated": "2026-12-24 17:02"
+  "updated": "2026-12-24 18:58"
  },
  "tt": {
   "account": "neob_official",
