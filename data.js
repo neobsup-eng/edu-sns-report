@@ -12,10 +12,10 @@ const YT = {
   //   status  : 기획 중 / 제작 중 / 제작 완료 / 비공개 업로드(스튜디오에 올렸지만 공개 전) / 업로드 완료   (예정일이 지났는데 안 올라가면 화면에 '지연'으로 표시)
   //   id      : 유튜브 영상 ID (youtu.be/ 뒤 11자리) → 아래 results와 연결
   schedule: [
+    {plan:"2026-12-26", uploaded:"2026-12-26", brand:"네오비", type:"롱폼", status:"예약 공개", id:"bTn4lt5tq0Q",
+     title:"중개사 클로드 AI 어렵게 생각하셨죠? | 클릭 몇 번이면 우리 사무소 AI 비서 탄생 🏠📄 클로드 코드 (나만의 AI 사무실 1편)"},
     {plan:"", uploaded:"2026-12-24", brand:"부동산이지", type:"롱폼", status:"비공개 업로드", id:"K00S4TVnPwo",
      title:"🙋 부동산이지 자주 묻는 질문 TOP 5 (1편) | 새 아파트 검색·등기 처리실패·플러스 vs 프로"},
-    {plan:"", uploaded:"2026-12-24", brand:"네오비", type:"롱폼", status:"비공개 업로드", id:"44UULDcozSY",
-     title:"중개사 클로드 AI 어렵게 생각하셨죠? | 클릭 몇 번이면 우리 사무소 AI 비서 탄생 🏠📄 클로드 코드 (나만의 AI 사무실 1편)"},
     {plan:"", uploaded:"2026-12-24", brand:"부동산이지", type:"롱폼", status:"비공개 업로드", id:"iUn7IArEYmM",
      title:"🙋 부동산이지 자주 묻는 질문 TOP 5 (2편) | 네이버 광고 시작·N매물 가져오기·AI 통화요약"},
     {plan:"2026-12-23", uploaded:"2026-12-23", brand:"네오비AI", type:"쇼츠", status:"업로드 완료", id:"6UxrBl7dmP4",
