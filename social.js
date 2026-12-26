@@ -2313,7 +2313,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-26 18:15"
+  "updated": "2026-12-26 18:59"
  },
  "updated": "2026-12-26 18:16",
  "clip": {
@@ -2539,6 +2539,15 @@ const SOCIAL = {
   "weekLabel": "12/19 ~ 12/25",
   "clips": [
    {
+    "date": "2026-12-26 18:30",
+    "title": "상가 중개가 마라톤인 이유",
+    "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=9A4371467195BA51BFA843BD66131A0E6D77",
+    "views": 0,
+    "likes": 0,
+    "sec": 103,
+    "public": true
+   },
+   {
     "date": "2026-12-24 18:30",
     "title": "상가 원상복구 분쟁, 이렇게 대비하세요",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=4C6531AE99C375928214182E01B565676DA5",
@@ -2673,19 +2682,9 @@ const SOCIAL = {
     "sec": 115,
     "public": true,
     "reserved": true
-   },
-   {
-    "date": "2026-12-26 18:30",
-    "title": "상가 중개가 마라톤인 이유",
-    "url": "https://clip.naver.com/@neob_official",
-    "views": null,
-    "likes": null,
-    "sec": 103,
-    "public": true,
-    "reserved": true
    }
   ],
-  "updated": "2026-12-26 17:02"
+  "updated": "2026-12-26 18:59"
  },
  "tt": {
   "account": "neob_official",
