@@ -1903,6 +1903,11 @@ const SOCIAL = {
     "2026-12-25",
     850,
     61868
+   ],
+   [
+    "2026-12-26",
+    850,
+    61871
    ]
   ],
   "visitors": [
@@ -1996,7 +2001,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-25",
-    1
+    2
+   ],
+   [
+    "2026-12-26",
+    2
    ]
   ],
   "posts": [
@@ -2271,7 +2280,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-25 18:23"
+  "updated": "2026-12-26 09:55"
  },
  "updated": "2026-12-25 18:24",
  "clip": {
@@ -2306,6 +2315,11 @@ const SOCIAL = {
    [
     "2026-12-24",
     13,
+    16
+   ],
+   [
+    "2026-12-26",
+    14,
     16
    ]
   ],
@@ -2421,23 +2435,27 @@ const SOCIAL = {
    [
     "2026-12-23",
     23
+   ],
+   [
+    "2026-12-24",
+    10
    ]
   ],
   "sources": [
    [
     "네이버 통합 검색",
-    110,
-    60.7
+    111,
+    60.9
    ],
    [
     "클립프로필 엔드뷰어",
     31,
-    17.1
+    17.0
    ],
    [
     "네이버 클립 검색",
-    27,
-    14.9
+    28,
+    15.3
    ],
    [
     "기타",
@@ -2446,13 +2464,13 @@ const SOCIAL = {
    ],
    [
     "네이버 동영상 검색",
-    4,
-    2.2
+    3,
+    1.6
    ],
    [
     "네이버 클립 구독",
     2,
-    1.1
+    1.0
    ]
   ],
   "ages": [
@@ -2466,28 +2484,28 @@ const SOCIAL = {
    ],
    [
     "30대",
-    10
+    11
    ],
    [
     "40대",
-    14
+    13
    ],
    [
     "50대",
-    27
+    31
    ],
    [
     "60대 이상",
-    39
+    38
    ]
   ],
-  "weekLabel": "12/17 ~ 12/23",
+  "weekLabel": "12/18 ~ 12/24",
   "clips": [
    {
     "date": "2026-12-24 18:30",
     "title": "상가 원상복구 분쟁, 이렇게 대비하세요",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=4C6531AE99C375928214182E01B565676DA5",
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "sec": 99,
     "public": true
@@ -2496,7 +2514,7 @@ const SOCIAL = {
     "date": "2026-12-21 18:30",
     "title": "부동산 신규 창업 vs 인수 창업, 장단점은?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=59D42DFA31B192D890C6E3C051B007113237",
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "sec": 144,
     "public": true
@@ -2505,7 +2523,7 @@ const SOCIAL = {
     "date": "2026-12-19 18:30",
     "title": "왜 나의 중개사무소에 손님이 와야 할까요?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=D3FA95F4D188C3904BB327FF4BA9A0C00BDF",
-    "views": 13,
+    "views": 14,
     "likes": 1,
     "sec": 92,
     "public": true
@@ -2523,7 +2541,7 @@ const SOCIAL = {
     "date": "2026-12-15 18:30",
     "title": "재개발·재건축 중개 프로는 이렇게 일합니다",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=ED9B7BA655AAFCCE6AE4ACB9DC3074B7360C",
-    "views": 25,
+    "views": 27,
     "likes": 0,
     "sec": 63,
     "public": true
@@ -2541,7 +2559,7 @@ const SOCIAL = {
     "date": "2026-12-12 18:30",
     "title": "프리미엄 10억 한순간에 날아갑니다",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=5FB2065988EC9F77D08B4942ABB4CE7E0336",
-    "views": 22,
+    "views": 23,
     "likes": 0,
     "sec": 77,
     "public": true
@@ -2630,7 +2648,7 @@ const SOCIAL = {
     "reserved": true
    }
   ],
-  "updated": "2026-12-24 18:58"
+  "updated": "2026-12-26 09:55"
  },
  "tt": {
   "account": "neob_official",
