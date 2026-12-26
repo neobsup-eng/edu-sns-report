@@ -6,8 +6,8 @@
 <meta name="robots" content="noindex, nofollow">
 <title>교육팀 SNS 성과</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
-<script src="data.js"></script>
-<script src="social.js"></script>
+<!-- 12/26: 브라우저가 옛 숫자를 10분간 붙잡아 새로고침해도 안 바뀌던 것 → 열 때마다 새 주소로 받음 -->
+<script>["data.js","social.js"].forEach(f => document.write(`<script src="${f}?v=${Date.now()}"><\/script>`));</script>
 <style>
   :root { --bg:#f6f7f9; --card:#fff; --ink:#1c2430; --mute:#6b7685; --line:#e4e7ec; }
   * { box-sizing:border-box; }
