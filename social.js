@@ -1936,7 +1936,7 @@ const SOCIAL = {
    [
     "2026-12-26",
     850,
-    61871
+    61872
    ]
   ],
   "visitors": [
@@ -2034,7 +2034,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-26",
-    2
+    3
    ]
   ],
   "posts": [
@@ -2309,7 +2309,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-26 11:55"
+  "updated": "2026-12-26 17:02"
  },
  "updated": "2026-12-26 11:56",
  "clip": {
@@ -2538,7 +2538,7 @@ const SOCIAL = {
     "date": "2026-12-24 18:30",
     "title": "상가 원상복구 분쟁, 이렇게 대비하세요",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=4C6531AE99C375928214182E01B565676DA5",
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "sec": 99,
     "public": true
@@ -2574,7 +2574,7 @@ const SOCIAL = {
     "date": "2026-12-15 18:30",
     "title": "재개발·재건축 중개 프로는 이렇게 일합니다",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=ED9B7BA655AAFCCE6AE4ACB9DC3074B7360C",
-    "views": 27,
+    "views": 28,
     "likes": 0,
     "sec": 63,
     "public": true
@@ -2583,7 +2583,7 @@ const SOCIAL = {
     "date": "2026-12-13 18:30",
     "title": "초보 중개사라면 이런 매물은 조심하세요!",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=8FEBBC1A670FC2429A556B6B5B9D32A30733",
-    "views": 36,
+    "views": 37,
     "likes": 0,
     "sec": 60,
     "public": true
@@ -2610,7 +2610,7 @@ const SOCIAL = {
     "date": "2026-12-09 18:30",
     "title": "광고 5개 올리는데 2시간? 초보 중개사의 업무 속도",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=285A50E307C487072760A2EA4505A5913E61",
-    "views": 34,
+    "views": 35,
     "likes": 1,
     "sec": 66,
     "public": true
@@ -2628,7 +2628,7 @@ const SOCIAL = {
     "date": "2026-12-07 18:30",
     "title": "자영업은 어렵다! 중개업은 어떨까요?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=519FE45CBD06A174157F94529A9807C73D8D",
-    "views": 51,
+    "views": 52,
     "likes": 0,
     "sec": 63,
     "public": true
@@ -2637,7 +2637,7 @@ const SOCIAL = {
     "date": "2026-11-30 18:30",
     "title": "선수와 초보 중개사의 4가지 차이",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=9216049F30E2CF260D94C10964006B52B35C",
-    "views": 41,
+    "views": 42,
     "likes": 1,
     "sec": 62,
     "public": true
@@ -2646,7 +2646,7 @@ const SOCIAL = {
     "date": "2026-11-29 18:30",
     "title": "선수 중개사의 오전 업무, 이렇게 다릅니다",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=E12C49A8B7EC803102BB01D2991DD77D6E08",
-    "views": 124,
+    "views": 125,
     "likes": 0,
     "sec": 74,
     "public": true
@@ -2655,7 +2655,7 @@ const SOCIAL = {
     "date": "2026-11-28 18:30",
     "title": "선수의 클로징은 다르다!",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=CEC29D501694AE3418AC231E17F531B10E29",
-    "views": 66,
+    "views": 67,
     "likes": 0,
     "sec": 127,
     "public": true
@@ -2681,7 +2681,7 @@ const SOCIAL = {
     "reserved": true
    }
   ],
-  "updated": "2026-12-26 10:33"
+  "updated": "2026-12-26 17:02"
  },
  "tt": {
   "account": "neob_official",
