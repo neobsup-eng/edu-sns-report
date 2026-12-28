@@ -2005,7 +2005,7 @@ const SOCIAL = {
    [
     "2026-12-28",
     850,
-    61883
+    61884
    ]
   ],
   "visitors": [
@@ -2111,7 +2111,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-28",
-    6
+    7
    ]
   ],
   "posts": [
@@ -2386,7 +2386,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-28 18:39"
+  "updated": "2026-12-28 18:59"
  },
  "updated": "2026-12-28 18:39",
  "clip": {
@@ -2615,6 +2615,15 @@ const SOCIAL = {
   "weekLabel": "12/21 ~ 12/27",
   "clips": [
    {
+    "date": "2026-12-28 18:30",
+    "title": "중개보수 받고 6개월 뒤 고소당했습니다...",
+    "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=A3A97CEDCBFA5A564688BA6B3D1A47100729",
+    "views": 0,
+    "likes": 0,
+    "sec": 115,
+    "public": true
+   },
+   {
     "date": "2026-12-26 18:30",
     "title": "상가 중개가 마라톤인 이유",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=9A4371467195BA51BFA843BD66131A0E6D77",
@@ -2654,7 +2663,7 @@ const SOCIAL = {
     "date": "2026-12-17 18:30",
     "title": "개업 공인중개사는 왜 소공을 채용할까요?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=BED3FE3E386214B63725A1F9C4B3F1CB3996",
-    "views": 18,
+    "views": 19,
     "likes": 1,
     "sec": 94,
     "public": true
@@ -2744,23 +2753,13 @@ const SOCIAL = {
     "date": "2026-11-28 18:30",
     "title": "선수의 클로징은 다르다!",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=CEC29D501694AE3418AC231E17F531B10E29",
-    "views": 67,
+    "views": 68,
     "likes": 0,
     "sec": 127,
     "public": true
-   },
-   {
-    "date": "2026-12-28 18:30",
-    "title": "중개보수 받고 6개월 뒤 고소당했습니다...",
-    "url": "https://clip.naver.com/@neob_official",
-    "views": null,
-    "likes": null,
-    "sec": 115,
-    "public": true,
-    "reserved": true
    }
   ],
-  "updated": "2026-12-28 17:03"
+  "updated": "2026-12-28 18:59"
  },
  "tt": {
   "account": "neob_official",
