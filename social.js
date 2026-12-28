@@ -1968,6 +1968,11 @@ const SOCIAL = {
     "2026-12-27",
     850,
     61875
+   ],
+   [
+    "2026-12-28",
+    850,
+    61879
    ]
   ],
   "visitors": [
@@ -2069,7 +2074,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-27",
-    3
+    5
+   ],
+   [
+    "2026-12-28",
+    2
    ]
   ],
   "posts": [
@@ -2150,7 +2159,7 @@ const SOCIAL = {
     "title": "공인중개사 필독, 일시적 2주택 특례기간 단축과 매입임대·상생임대 시행일·적용 기준일 총정리",
     "url": "https://blog.naver.com/neovoll/224431072817",
     "category": "중개업 노하우",
-    "likes": 3,
+    "likes": 4,
     "comments": 0,
     "shares": 1
    },
@@ -2344,7 +2353,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-27 18:16"
+  "updated": "2026-12-28 09:59"
  },
  "updated": "2026-12-27 18:17",
  "clip": {
@@ -2384,6 +2393,11 @@ const SOCIAL = {
    [
     "2026-12-26",
     14,
+    16
+   ],
+   [
+    "2026-12-28",
+    17,
     16
    ]
   ],
@@ -2507,33 +2521,32 @@ const SOCIAL = {
    [
     "2026-12-25",
     12
+   ],
+   [
+    "2026-12-26",
+    16
    ]
   ],
   "sources": [
    [
     "네이버 통합 검색",
-    88,
-    57.5
+    101,
+    61.9
    ],
    [
     "네이버 클립 검색",
-    33,
-    21.5
+    32,
+    19.6
    ],
    [
     "클립프로필 엔드뷰어",
     22,
-    14.3
+    13.4
    ],
    [
     "기타",
-    6,
-    3.9
-   ],
-   [
-    "네이버 동영상 검색",
-    3,
-    1.9
+    7,
+    4.2
    ],
    [
     "네이버 클립 구독",
@@ -2552,28 +2565,28 @@ const SOCIAL = {
    ],
    [
     "30대",
-    10
-   ],
-   [
-    "40대",
     12
    ],
    [
+    "40대",
+    14
+   ],
+   [
     "50대",
-    32
+    41
    ],
    [
     "60대 이상",
-    32
+    30
    ]
   ],
-  "weekLabel": "12/19 ~ 12/25",
+  "weekLabel": "12/20 ~ 12/26",
   "clips": [
    {
     "date": "2026-12-26 18:30",
     "title": "상가 중개가 마라톤인 이유",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=9A4371467195BA51BFA843BD66131A0E6D77",
-    "views": 0,
+    "views": 6,
     "likes": 0,
     "sec": 103,
     "public": true
@@ -2582,7 +2595,7 @@ const SOCIAL = {
     "date": "2026-12-24 18:30",
     "title": "상가 원상복구 분쟁, 이렇게 대비하세요",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=4C6531AE99C375928214182E01B565676DA5",
-    "views": 3,
+    "views": 5,
     "likes": 0,
     "sec": 99,
     "public": true
@@ -2591,7 +2604,7 @@ const SOCIAL = {
     "date": "2026-12-21 18:30",
     "title": "부동산 신규 창업 vs 인수 창업, 장단점은?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=59D42DFA31B192D890C6E3C051B007113237",
-    "views": 6,
+    "views": 10,
     "likes": 0,
     "sec": 144,
     "public": true
@@ -2600,7 +2613,7 @@ const SOCIAL = {
     "date": "2026-12-19 18:30",
     "title": "왜 나의 중개사무소에 손님이 와야 할까요?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=D3FA95F4D188C3904BB327FF4BA9A0C00BDF",
-    "views": 14,
+    "views": 15,
     "likes": 1,
     "sec": 92,
     "public": true
@@ -2609,7 +2622,7 @@ const SOCIAL = {
     "date": "2026-12-17 18:30",
     "title": "개업 공인중개사는 왜 소공을 채용할까요?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=BED3FE3E386214B63725A1F9C4B3F1CB3996",
-    "views": 14,
+    "views": 18,
     "likes": 1,
     "sec": 94,
     "public": true
@@ -2627,7 +2640,7 @@ const SOCIAL = {
     "date": "2026-12-13 18:30",
     "title": "초보 중개사라면 이런 매물은 조심하세요!",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=8FEBBC1A670FC2429A556B6B5B9D32A30733",
-    "views": 37,
+    "views": 38,
     "likes": 0,
     "sec": 60,
     "public": true
@@ -2636,7 +2649,7 @@ const SOCIAL = {
     "date": "2026-12-12 18:30",
     "title": "프리미엄 10억 한순간에 날아갑니다",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=5FB2065988EC9F77D08B4942ABB4CE7E0336",
-    "views": 23,
+    "views": 24,
     "likes": 0,
     "sec": 77,
     "public": true
@@ -2654,7 +2667,7 @@ const SOCIAL = {
     "date": "2026-12-09 18:30",
     "title": "광고 5개 올리는데 2시간? 초보 중개사의 업무 속도",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=285A50E307C487072760A2EA4505A5913E61",
-    "views": 35,
+    "views": 37,
     "likes": 1,
     "sec": 66,
     "public": true
@@ -2672,7 +2685,7 @@ const SOCIAL = {
     "date": "2026-12-07 18:30",
     "title": "자영업은 어렵다! 중개업은 어떨까요?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=519FE45CBD06A174157F94529A9807C73D8D",
-    "views": 52,
+    "views": 53,
     "likes": 0,
     "sec": 63,
     "public": true
@@ -2681,7 +2694,7 @@ const SOCIAL = {
     "date": "2026-11-30 18:30",
     "title": "선수와 초보 중개사의 4가지 차이",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=9216049F30E2CF260D94C10964006B52B35C",
-    "views": 42,
+    "views": 43,
     "likes": 1,
     "sec": 62,
     "public": true
@@ -2690,7 +2703,7 @@ const SOCIAL = {
     "date": "2026-11-29 18:30",
     "title": "선수 중개사의 오전 업무, 이렇게 다릅니다",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=E12C49A8B7EC803102BB01D2991DD77D6E08",
-    "views": 125,
+    "views": 127,
     "likes": 0,
     "sec": 74,
     "public": true
@@ -2715,7 +2728,7 @@ const SOCIAL = {
     "reserved": true
    }
   ],
-  "updated": "2026-12-26 18:59"
+  "updated": "2026-12-28 09:59"
  },
  "tt": {
   "account": "neob_official",
