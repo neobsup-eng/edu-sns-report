@@ -211,9 +211,9 @@ const SOCIAL = {
    ],
    [
     "2026-12-28",
-    815,
+    817,
     153,
-    160
+    161
    ]
   ],
   "daily": [
@@ -771,14 +771,26 @@ const SOCIAL = {
    ],
    [
     "2026-12-27",
-    6856,
-    8168,
-    497,
-    540,
+    6901,
+    8267,
+    498,
+    545,
     0
    ]
   ],
   "posts": [
+   {
+    "date": "2026-12-28 18:30",
+    "type": "릴스",
+    "title": "15억 다가구 주택 매매 계약을 마치고 중개보수까지 받았는데, 6개월 뒤 사기죄로 고소를 당했습니다. 이유는…",
+    "url": "https://www.instagram.com/reel/DhfLyy1hr7x/",
+    "views": 9,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0
+   },
    {
     "date": "2026-12-26 18:30",
     "type": "릴스",
@@ -820,8 +832,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "공인중개사 자격증을 땄다면, 이제 개업해도 될까요? 🤔",
     "url": "https://www.instagram.com/reel/DhIAq_HBj7P/",
-    "views": 415,
-    "reach": 367,
+    "views": 418,
+    "reach": 368,
     "likes": 5,
     "comments": 0,
     "saved": 0,
@@ -856,7 +868,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 잔금 날, 이거 하나 놓치면 수억 원이 묶입니다!",
     "url": "https://www.instagram.com/reel/DgeLIX7AeRW/",
-    "views": 5817,
+    "views": 5818,
     "reach": 4935,
     "likes": 18,
     "comments": 0,
@@ -868,19 +880,19 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 386005,
-    "reach": 343619,
-    "likes": 1868,
+    "views": 386468,
+    "reach": 344057,
+    "likes": 1877,
     "comments": 16,
-    "saved": 9757,
-    "shares": 2912
+    "saved": 9778,
+    "shares": 2913
    },
    {
     "date": "2026-12-01 12:13",
     "type": "릴스",
     "title": "중개사님 계약서, AI한테 실수 걸리는 순간 손님은 떠납니다 🚨",
     "url": "https://www.instagram.com/reel/DgY_L6CMO6H/",
-    "views": 479,
+    "views": 480,
     "reach": 404,
     "likes": 10,
     "comments": 0,
@@ -892,7 +904,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "계약하고 나서 후회하기 싫으면, 도장 찍기 전에 이거 먼저 하세요 ✋",
     "url": "https://www.instagram.com/reel/DgWsn8bAVB4/",
-    "views": 640,
+    "views": 641,
     "reach": 516,
     "likes": 7,
     "comments": 0,
@@ -904,7 +916,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "종부세 모르면 수백만 원 손해 봅니다 🚨",
     "url": "https://www.instagram.com/reel/DgRlbUegNba/",
-    "views": 3049,
+    "views": 3050,
     "reach": 2535,
     "likes": 12,
     "comments": 4,
@@ -1126,21 +1138,9 @@ const SOCIAL = {
     "comments": 0,
     "saved": 0,
     "shares": 0
-   },
-   {
-    "date": "2026-09-22 22:20",
-    "type": "릴스",
-    "title": "아직도 네이버 부동산만 광고하고 계신가요? 🧐",
-    "url": "https://www.instagram.com/reel/Ddl1FvMmExG/",
-    "views": 271,
-    "reach": 239,
-    "likes": 3,
-    "comments": 0,
-    "saved": 0,
-    "shares": 0
    }
   ],
-  "updated": "2026-12-28 17:03"
+  "updated": "2026-12-28 18:39"
  },
  "th": {
   "account": "neob121014",
@@ -1890,7 +1890,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-28 17:04"
+  "updated": "2026-12-28 18:39"
  },
  "blog": {
   "account": "neovoll",
@@ -2005,7 +2005,7 @@ const SOCIAL = {
    [
     "2026-12-28",
     850,
-    61881
+    61883
    ]
   ],
   "visitors": [
@@ -2111,7 +2111,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-28",
-    4
+    6
    ]
   ],
   "posts": [
@@ -2386,9 +2386,9 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-28 17:03"
+  "updated": "2026-12-28 18:39"
  },
- "updated": "2026-12-28 17:04",
+ "updated": "2026-12-28 18:39",
  "clip": {
   "account": "neob_official",
   "url": "https://clip.naver.com/@neob_official",
@@ -2769,6 +2769,16 @@ const SOCIAL = {
   "source": "공식 통계",
   "videos": [
    {
+    "id": "7722310937717247238",
+    "date": "2026-12-28 18:30",
+    "title": "12/28 18:30 영상",
+    "url": "https://www.tiktok.com/@neob_official/video/7722310937717247238",
+    "views": 8,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0
+   },
+   {
     "id": "7721189609786395910",
     "date": "2026-12-26 18:30",
     "title": "12/26 18:30 영상",
@@ -2873,10 +2883,10 @@ const SOCIAL = {
     "date": "2026-12-02 13:00",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요! 집을 구할 때 등기부…",
     "url": "https://www.tiktok.com/@neob_official/video/7714551702568946965",
-    "views": 194670,
-    "likes": 3011,
+    "views": 194722,
+    "likes": 3012,
     "comments": 29,
-    "shares": 2453
+    "shares": 2455
    },
    {
     "id": "7714168907791158548",
@@ -3559,8 +3569,8 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "videosChecked": "2026-12-28 17:04",
-  "updated": "2026-12-28 17:04",
+  "videosChecked": "2026-12-28 18:39",
+  "updated": "2026-12-28 18:39",
   "history": [
    [
     "2026-12-18",
@@ -3625,7 +3635,7 @@ const SOCIAL = {
    [
     "2026-12-28",
     498,
-    3162,
+    3164,
     78
    ]
   ]
