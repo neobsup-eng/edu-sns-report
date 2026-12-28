@@ -771,10 +771,10 @@ const SOCIAL = {
    ],
    [
     "2026-12-27",
-    4957,
-    5876,
-    380,
-    415,
+    5180,
+    5980,
+    387,
+    421,
     null
    ]
   ],
@@ -868,11 +868,11 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 383639,
-    "reach": 341706,
-    "likes": 1851,
+    "views": 383743,
+    "reach": 341804,
+    "likes": 1852,
     "comments": 16,
-    "saved": 9671,
+    "saved": 9672,
     "shares": 2897
    },
    {
@@ -1140,7 +1140,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-28 10:13"
+  "updated": "2026-12-28 10:34"
  },
  "th": {
   "account": "neob121014",
@@ -1386,7 +1386,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-26",
-    16
+    17
    ]
   ],
   "posts": [
@@ -1394,7 +1394,7 @@ const SOCIAL = {
     "date": "2026-12-28 08:29",
     "title": "사람이 살고 있는 집을 보러 가면",
     "url": "https://www.threads.com/@neob121014/post/DheHB5Gm-5z",
-    "views": 10,
+    "views": 11,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1886,7 +1886,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-28 10:13"
+  "updated": "2026-12-28 10:35"
  },
  "blog": {
   "account": "neovoll",
@@ -2384,7 +2384,7 @@ const SOCIAL = {
   ],
   "updated": "2026-12-28 10:34"
  },
- "updated": "2026-12-28 10:13",
+ "updated": "2026-12-28 10:35",
  "clip": {
   "account": "neob_official",
   "url": "https://clip.naver.com/@neob_official",
@@ -2869,7 +2869,7 @@ const SOCIAL = {
     "date": "2026-12-02 13:00",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요! 집을 구할 때 등기부…",
     "url": "https://www.tiktok.com/@neob_official/video/7714551702568946965",
-    "views": 194446,
+    "views": 194460,
     "likes": 3008,
     "comments": 29,
     "shares": 2451
@@ -2959,7 +2959,7 @@ const SOCIAL = {
     "date": "2026-11-18 18:30",
     "title": "11/18 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7709432560618687796",
-    "views": 166,
+    "views": 167,
     "likes": 2,
     "comments": 1,
     "shares": 0
@@ -3555,8 +3555,8 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "videosChecked": "2026-12-28 10:13",
-  "updated": "2026-12-28 10:13",
+  "videosChecked": "2026-12-28 10:35",
+  "updated": "2026-12-28 10:35",
   "history": [
    [
     "2026-12-18",
