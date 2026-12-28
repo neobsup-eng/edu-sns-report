@@ -2001,7 +2001,7 @@ const SOCIAL = {
    [
     "2026-12-28",
     850,
-    61879
+    61881
    ]
   ],
   "visitors": [
@@ -2107,7 +2107,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-28",
-    2
+    4
    ]
   ],
   "posts": [
@@ -2382,7 +2382,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-28 10:34"
+  "updated": "2026-12-28 17:03"
  },
  "updated": "2026-12-28 10:35",
  "clip": {
@@ -2641,7 +2641,7 @@ const SOCIAL = {
     "date": "2026-12-19 18:30",
     "title": "왜 나의 중개사무소에 손님이 와야 할까요?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=D3FA95F4D188C3904BB327FF4BA9A0C00BDF",
-    "views": 15,
+    "views": 16,
     "likes": 1,
     "sec": 92,
     "public": true
@@ -2659,7 +2659,7 @@ const SOCIAL = {
     "date": "2026-12-15 18:30",
     "title": "재개발·재건축 중개 프로는 이렇게 일합니다",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=ED9B7BA655AAFCCE6AE4ACB9DC3074B7360C",
-    "views": 28,
+    "views": 29,
     "likes": 0,
     "sec": 63,
     "public": true
@@ -2668,7 +2668,7 @@ const SOCIAL = {
     "date": "2026-12-13 18:30",
     "title": "초보 중개사라면 이런 매물은 조심하세요!",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=8FEBBC1A670FC2429A556B6B5B9D32A30733",
-    "views": 38,
+    "views": 39,
     "likes": 0,
     "sec": 60,
     "public": true
@@ -2756,7 +2756,7 @@ const SOCIAL = {
     "reserved": true
    }
   ],
-  "updated": "2026-12-28 10:34"
+  "updated": "2026-12-28 17:03"
  },
  "tt": {
   "account": "neob_official",
