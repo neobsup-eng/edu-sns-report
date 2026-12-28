@@ -771,10 +771,10 @@ const SOCIAL = {
    ],
    [
     "2026-12-27",
-    4891,
-    5807,
-    374,
-    409,
+    4957,
+    5876,
+    380,
+    415,
     null
    ]
   ],
@@ -868,12 +868,12 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 383591,
-    "reach": 341648,
+    "views": 383639,
+    "reach": 341706,
     "likes": 1851,
     "comments": 16,
-    "saved": 9667,
-    "shares": 2889
+    "saved": 9671,
+    "shares": 2897
    },
    {
     "date": "2026-12-01 12:13",
@@ -1140,7 +1140,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-28 09:59"
+  "updated": "2026-12-28 10:13"
  },
  "th": {
   "account": "neob121014",
@@ -1886,7 +1886,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-28 10:00"
+  "updated": "2026-12-28 10:13"
  },
  "blog": {
   "account": "neovoll",
@@ -2382,9 +2382,9 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-28 10:12"
+  "updated": "2026-12-28 10:13"
  },
- "updated": "2026-12-28 10:01",
+ "updated": "2026-12-28 10:13",
  "clip": {
   "account": "neob_official",
   "url": "https://clip.naver.com/@neob_official",
@@ -2870,7 +2870,7 @@ const SOCIAL = {
     "date": "2026-12-02 13:00",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요! 집을 구할 때 등기부…",
     "url": "https://www.tiktok.com/@neob_official/video/7714551702568946965",
-    "views": 194436,
+    "views": 194446,
     "likes": 3008,
     "comments": 29,
     "shares": 2451
@@ -3556,8 +3556,8 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "videosChecked": "2026-12-28 10:01",
-  "updated": "2026-12-28 10:01",
+  "videosChecked": "2026-12-28 10:13",
+  "updated": "2026-12-28 10:13",
   "history": [
    [
     "2026-12-18",
