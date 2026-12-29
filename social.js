@@ -2006,6 +2006,11 @@ const SOCIAL = {
     "2026-12-28",
     850,
     61884
+   ],
+   [
+    "2026-12-29",
+    850,
+    61888
    ]
   ],
   "visitors": [
@@ -2111,7 +2116,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-28",
-    7
+    9
+   ],
+   [
+    "2026-12-29",
+    2
    ]
   ],
   "posts": [
@@ -2386,7 +2395,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-28 18:59"
+  "updated": "2026-12-29 10:34"
  },
  "updated": "2026-12-28 19:00",
  "clip": {
@@ -2430,6 +2439,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-28",
+    17,
+    16
+   ],
+   [
+    "2026-12-29",
     17,
     16
    ]
@@ -2636,7 +2650,7 @@ const SOCIAL = {
     "date": "2026-12-24 18:30",
     "title": "상가 원상복구 분쟁, 이렇게 대비하세요",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=4C6531AE99C375928214182E01B565676DA5",
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "sec": 99,
     "public": true
@@ -2759,7 +2773,7 @@ const SOCIAL = {
     "public": true
    }
   ],
-  "updated": "2026-12-28 18:59"
+  "updated": "2026-12-29 10:34"
  },
  "tt": {
   "account": "neob_official",
