@@ -2050,7 +2050,7 @@ const SOCIAL = {
    [
     "2026-12-29",
     850,
-    61888
+    61894
    ]
   ],
   "visitors": [
@@ -2160,7 +2160,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-29",
-    2
+    8
    ]
   ],
   "posts": [
@@ -2435,7 +2435,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-29 10:35"
+  "updated": "2026-12-29 17:04"
  },
  "updated": "2026-12-29 10:36",
  "clip": {
@@ -2616,28 +2616,37 @@ const SOCIAL = {
    [
     "2026-12-27",
     37
+   ],
+   [
+    "2026-12-28",
+    9
    ]
   ],
   "sources": [
    [
     "네이버 통합 검색",
     84,
-    57.1
-   ],
-   [
-    "네이버 클립 검색",
-    27,
-    18.3
+    59.1
    ],
    [
     "기타",
-    19,
-    12.9
+    20,
+    14.0
+   ],
+   [
+    "네이버 클립 검색",
+    20,
+    14.0
    ],
    [
     "클립프로필 엔드뷰어",
     17,
-    11.5
+    11.9
+   ],
+   [
+    "네이버 동영상 검색",
+    1,
+    0.7
    ]
   ],
   "ages": [
@@ -2651,22 +2660,22 @@ const SOCIAL = {
    ],
    [
     "30대",
-    13
+    14
    ],
    [
     "40대",
-    21
+    19
    ],
    [
     "50대",
-    31
+    32
    ],
    [
     "60대 이상",
-    17
+    15
    ]
   ],
-  "weekLabel": "12/21 ~ 12/27",
+  "weekLabel": "12/22 ~ 12/28",
   "clips": [
    {
     "date": "2026-12-28 18:30",
@@ -2735,7 +2744,7 @@ const SOCIAL = {
     "date": "2026-12-13 18:30",
     "title": "초보 중개사라면 이런 매물은 조심하세요!",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=8FEBBC1A670FC2429A556B6B5B9D32A30733",
-    "views": 39,
+    "views": 40,
     "likes": 0,
     "sec": 60,
     "public": true
@@ -2789,7 +2798,7 @@ const SOCIAL = {
     "date": "2026-11-30 18:30",
     "title": "선수와 초보 중개사의 4가지 차이",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=9216049F30E2CF260D94C10964006B52B35C",
-    "views": 43,
+    "views": 44,
     "likes": 1,
     "sec": 62,
     "public": true
@@ -2813,7 +2822,7 @@ const SOCIAL = {
     "public": true
    }
   ],
-  "updated": "2026-12-29 10:34"
+  "updated": "2026-12-29 17:04"
  },
  "tt": {
   "account": "neob_official",
