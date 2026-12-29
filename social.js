@@ -217,7 +217,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-29",
-    853,
+    867,
     153,
     161
    ]
@@ -557,7 +557,7 @@ const SOCIAL = {
     1996,
     17,
     17,
-    2
+    null
    ],
    [
     "2026-11-30",
@@ -770,7 +770,7 @@ const SOCIAL = {
    [
     "2026-12-26",
     6970,
-    8069,
+    8070,
     406,
     440,
     8
@@ -778,18 +778,18 @@ const SOCIAL = {
    [
     "2026-12-27",
     6901,
-    8270,
+    8271,
     498,
     545,
     0
    ],
    [
     "2026-12-28",
-    7414,
-    9597,
-    315,
-    333,
-    null
+    10909,
+    14368,
+    441,
+    462,
+    0
    ]
   ],
   "posts": [
@@ -798,20 +798,20 @@ const SOCIAL = {
     "type": "릴스",
     "title": "15억 다가구 주택 매매 계약을 마치고 중개보수까지 받았는데, 6개월 뒤 사기죄로 고소를 당했습니다. 이유는…",
     "url": "https://www.instagram.com/reel/DhfLyy1hr7x/",
-    "views": 5193,
-    "reach": 3770,
-    "likes": 22,
-    "comments": 1,
-    "saved": 16,
-    "shares": 1
+    "views": 8417,
+    "reach": 6310,
+    "likes": 38,
+    "comments": 2,
+    "saved": 20,
+    "shares": 4
    },
    {
     "date": "2026-12-26 18:30",
     "type": "릴스",
     "title": "100m 금메달리스트가 마라톤까지 우승하는 거, 본 적 있나요? 중개도 종목마다 쓰는 근육이 다릅니다.",
     "url": "https://www.instagram.com/reel/DhaCQLiBoFa/",
-    "views": 509,
-    "reach": 440,
+    "views": 520,
+    "reach": 449,
     "likes": 2,
     "comments": 0,
     "saved": 1,
@@ -822,8 +822,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "상가 원상복구, 임대인은 '최초 분양 상태', 임차인은 '내가 인수한 시설만'. 누구 말이 맞을까요?",
     "url": "https://www.instagram.com/reel/DhU4of0hAKf/",
-    "views": 672,
-    "reach": 585,
+    "views": 682,
+    "reach": 595,
     "likes": 4,
     "comments": 0,
     "saved": 2,
@@ -834,8 +834,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "중개사무소 신규 오픈 vs 인수 창업, 뭐가 유리할까요? 🤔",
     "url": "https://www.instagram.com/reel/DhNKRTjhs0m/",
-    "views": 274,
-    "reach": 235,
+    "views": 276,
+    "reach": 237,
     "likes": 5,
     "comments": 0,
     "saved": 0,
@@ -858,8 +858,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "공인중개사 자격증 취득했다고 바로 중개업을 시작해도 될까요? 🤔",
     "url": "https://www.instagram.com/reel/DhC3GP3hD_f/",
-    "views": 1640,
-    "reach": 1474,
+    "views": 1644,
+    "reach": 1478,
     "likes": 14,
     "comments": 0,
     "saved": 3,
@@ -882,8 +882,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 잔금 날, 이거 하나 놓치면 수억 원이 묶입니다!",
     "url": "https://www.instagram.com/reel/DgeLIX7AeRW/",
-    "views": 5839,
-    "reach": 5053,
+    "views": 5841,
+    "reach": 5055,
     "likes": 18,
     "comments": 0,
     "saved": 96,
@@ -894,20 +894,20 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 390387,
-    "reach": 347359,
-    "likes": 1899,
+    "views": 391933,
+    "reach": 347842,
+    "likes": 1908,
     "comments": 16,
-    "saved": 9947,
-    "shares": 2969
+    "saved": 10020,
+    "shares": 2987
    },
    {
     "date": "2026-12-01 12:13",
     "type": "릴스",
     "title": "중개사님 계약서, AI한테 실수 걸리는 순간 손님은 떠납니다 🚨",
     "url": "https://www.instagram.com/reel/DgY_L6CMO6H/",
-    "views": 493,
-    "reach": 419,
+    "views": 498,
+    "reach": 423,
     "likes": 10,
     "comments": 0,
     "saved": 1,
@@ -918,11 +918,11 @@ const SOCIAL = {
     "type": "릴스",
     "title": "계약하고 나서 후회하기 싫으면, 도장 찍기 전에 이거 먼저 하세요 ✋",
     "url": "https://www.instagram.com/reel/DgWsn8bAVB4/",
-    "views": 653,
-    "reach": 525,
+    "views": 658,
+    "reach": 529,
     "likes": 7,
     "comments": 0,
-    "saved": 6,
+    "saved": 7,
     "shares": 2
    },
    {
@@ -930,7 +930,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "종부세 모르면 수백만 원 손해 봅니다 🚨",
     "url": "https://www.instagram.com/reel/DgRlbUegNba/",
-    "views": 3068,
+    "views": 3071,
     "reach": 2549,
     "likes": 12,
     "comments": 4,
@@ -942,8 +942,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "💸10억 아파트로 갈아타면 내 돈 6억. 한 달 이자는 얼마일까?💸",
     "url": "https://www.instagram.com/reel/DgKHXcxAlFE/",
-    "views": 2184,
-    "reach": 1801,
+    "views": 2186,
+    "reach": 1803,
     "likes": 9,
     "comments": 0,
     "saved": 7,
@@ -954,8 +954,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "💰10억 아파트를 생애최초로 사면 내 돈 4억. 한 달 이자는 얼마일까?💰",
     "url": "https://www.instagram.com/reel/DgHkxXngnQg/",
-    "views": 1775,
-    "reach": 1426,
+    "views": 1776,
+    "reach": 1430,
     "likes": 6,
     "comments": 0,
     "saved": 5,
@@ -966,8 +966,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나옵니다",
     "url": "https://www.instagram.com/reel/DgE-7BJgYU4/",
-    "views": 46248,
-    "reach": 41695,
+    "views": 46252,
+    "reach": 41698,
     "likes": 84,
     "comments": 67,
     "saved": 71,
@@ -978,8 +978,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "AI 쓰는데 계약은 그대로라면?",
     "url": "https://www.instagram.com/reel/Df6v2kggJnI/",
-    "views": 151,
-    "reach": 120,
+    "views": 152,
+    "reach": 121,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -990,8 +990,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "AI가 어디까지 할 수 있을까요?",
     "url": "https://www.instagram.com/reel/Df1r2hLhVQH/",
-    "views": 233,
-    "reach": 189,
+    "views": 234,
+    "reach": 190,
     "likes": 4,
     "comments": 0,
     "saved": 1,
@@ -1002,8 +1002,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "AI 활용, 어디까지 알고 계십니까?",
     "url": "https://www.instagram.com/reel/DfzCofZgmfb/",
-    "views": 213,
-    "reach": 179,
+    "views": 214,
+    "reach": 180,
     "likes": 4,
     "comments": 0,
     "saved": 0,
@@ -1014,8 +1014,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "계약 끝났다고 고객 관리도 끝내셨나요?\" 🤦‍♂️",
     "url": "https://www.instagram.com/reel/Det5ClTEYza/",
-    "views": 461,
-    "reach": 389,
+    "views": 463,
+    "reach": 390,
     "likes": 6,
     "comments": 2,
     "saved": 0,
@@ -1038,8 +1038,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "실무를 배우고 싶은데, 받아주는 곳이 없다면? 🤔",
     "url": "https://www.instagram.com/reel/Dearm9mgJrW/",
-    "views": 256,
-    "reach": 213,
+    "views": 257,
+    "reach": 214,
     "likes": 8,
     "comments": 0,
     "saved": 0,
@@ -1050,8 +1050,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "9월 16일, 실제 특강 현장입니다",
     "url": "https://www.instagram.com/reel/DeOBbLkxjE0/",
-    "views": 206,
-    "reach": 169,
+    "views": 207,
+    "reach": 170,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1062,8 +1062,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "9월 16일, 실제 특강 현장입니다!",
     "url": "https://www.instagram.com/reel/DeLTmczAvXA/",
-    "views": 212,
-    "reach": 187,
+    "views": 214,
+    "reach": 189,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -1074,8 +1074,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "9월 16일, 실제 특강 현장입니다.",
     "url": "https://www.instagram.com/reel/Dd-SkBQojWL/",
-    "views": 201,
-    "reach": 179,
+    "views": 202,
+    "reach": 180,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1098,8 +1098,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "9월 16일, 실제 특강 현장입니다.",
     "url": "https://www.instagram.com/reel/Dd5-0qDgDbT/",
-    "views": 229,
-    "reach": 196,
+    "views": 230,
+    "reach": 197,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -1122,8 +1122,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "중개사무소 창업 자금, 과연 얼마나 필요할까요? 🤔",
     "url": "https://www.instagram.com/reel/Dd1RM-Ihhia/",
-    "views": 258,
-    "reach": 207,
+    "views": 259,
+    "reach": 208,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -1134,8 +1134,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "9월 16일, 실제 특강 현장입니다.",
     "url": "https://www.instagram.com/reel/DdnzgtyRkdH/",
-    "views": 229,
-    "reach": 199,
+    "views": 230,
+    "reach": 200,
     "likes": 3,
     "comments": 0,
     "saved": 2,
@@ -1154,7 +1154,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-29 10:35"
+  "updated": "2026-12-29 17:05"
  },
  "th": {
   "account": "neob121014",
@@ -1408,7 +1408,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-27",
-    10
+    17
+   ],
+   [
+    "2026-12-28",
+    0
    ]
   ],
   "posts": [
@@ -1416,7 +1420,7 @@ const SOCIAL = {
     "date": "2026-12-29 08:37",
     "title": "엄마, 잠깐만. 화면 돌릴게.",
     "url": "https://www.threads.com/@neob121014/post/DhgsuQzES5R",
-    "views": 3,
+    "views": 7,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1724,7 +1728,7 @@ const SOCIAL = {
     "date": "2026-12-04 11:35",
     "title": "오늘은 공인중개사협회 교육 현장에서 창업 관련 강의를 진행하고 있어!",
     "url": "https://www.threads.com/@neob121014/post/DggpQwzkREC",
-    "views": 953,
+    "views": 954,
     "likes": 25,
     "replies": 8,
     "reposts": 2,
@@ -1812,7 +1816,7 @@ const SOCIAL = {
     "date": "2026-12-01 22:07",
     "title": "12월 첫날인데",
     "url": "https://www.threads.com/@neob121014/post/DgaDLN2kbrw",
-    "views": 24,
+    "views": 26,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -1930,7 +1934,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-29 10:35"
+  "updated": "2026-12-29 17:05"
  },
  "blog": {
   "account": "neovoll",
@@ -2437,7 +2441,7 @@ const SOCIAL = {
   ],
   "updated": "2026-12-29 17:04"
  },
- "updated": "2026-12-29 10:36",
+ "updated": "2026-12-29 17:06",
  "clip": {
   "account": "neob_official",
   "url": "https://clip.naver.com/@neob_official",
@@ -2835,7 +2839,7 @@ const SOCIAL = {
     "date": "2026-12-28 18:30",
     "title": "12/28 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7722310937717247238",
-    "views": 464,
+    "views": 603,
     "likes": 3,
     "comments": 0,
     "shares": 1
@@ -2945,10 +2949,10 @@ const SOCIAL = {
     "date": "2026-12-02 13:00",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요! 집을 구할 때 등기부…",
     "url": "https://www.tiktok.com/@neob_official/video/7714551702568946965",
-    "views": 195254,
-    "likes": 3019,
+    "views": 195408,
+    "likes": 3020,
     "comments": 29,
-    "shares": 2463
+    "shares": 2464
    },
    {
     "id": "7714168907791158548",
@@ -2965,7 +2969,7 @@ const SOCIAL = {
     "date": "2026-11-30 14:55",
     "title": "계약하고 나서 후회하기 싫으면, 도장 찍기 전에 이거 먼저 하세요 ✋ 계약서 사진 한 장이면 돼요 📸 ✔️ …",
     "url": "https://www.tiktok.com/@neob_official/video/7713839226336447765",
-    "views": 264,
+    "views": 265,
     "likes": 9,
     "comments": 2,
     "shares": 3
@@ -2985,7 +2989,7 @@ const SOCIAL = {
     "date": "2026-11-25 17:02",
     "title": "🚨 내년 1월 1일부터 대출 막힙니다 연봉 오른 만큼 한도도 늘 거라고 생각하셨다면 꼭 보세요. ✔️ 소득이…",
     "url": "https://www.tiktok.com/@neob_official/video/7712016270861929749",
-    "views": 347,
+    "views": 349,
     "likes": 2,
     "comments": 0,
     "shares": 0
@@ -3065,7 +3069,7 @@ const SOCIAL = {
     "date": "2026-10-31 18:30",
     "title": "10/31 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7701530362878463284",
-    "views": 148,
+    "views": 150,
     "likes": 0,
     "comments": 0,
     "shares": 0
@@ -3115,7 +3119,7 @@ const SOCIAL = {
     "date": "2026-10-22 18:30",
     "title": "10/22 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7699009178760662278",
-    "views": 136,
+    "views": 137,
     "likes": 11,
     "comments": 0,
     "shares": 0
@@ -3631,8 +3635,8 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "videosChecked": "2026-12-29 10:36",
-  "updated": "2026-12-29 10:36",
+  "videosChecked": "2026-12-29 17:06",
+  "updated": "2026-12-29 17:06",
   "history": [
    [
     "2026-12-18",
@@ -3703,7 +3707,7 @@ const SOCIAL = {
    [
     "2026-12-29",
     498,
-    3173,
+    3174,
     80
    ]
   ]
