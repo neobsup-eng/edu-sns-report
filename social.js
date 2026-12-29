@@ -220,6 +220,12 @@ const SOCIAL = {
     868,
     153,
     161
+   ],
+   [
+    "2026-12-30",
+    874,
+    153,
+    161
    ]
   ],
   "daily": [
@@ -781,15 +787,23 @@ const SOCIAL = {
     8271,
     498,
     545,
-    0
+    53
    ],
    [
     "2026-12-28",
     10971,
-    14509,
+    14514,
     443,
     470,
     0
+   ],
+   [
+    "2026-12-29",
+    2552,
+    3202,
+    142,
+    157,
+    null
    ]
   ],
   "posts": [
@@ -798,11 +812,11 @@ const SOCIAL = {
     "type": "릴스",
     "title": "15억 다가구 주택 매매 계약을 마치고 중개보수까지 받았는데, 6개월 뒤 사기죄로 고소를 당했습니다. 이유는…",
     "url": "https://www.instagram.com/reel/DhfLyy1hr7x/",
-    "views": 8817,
-    "reach": 6552,
-    "likes": 40,
+    "views": 9441,
+    "reach": 7003,
+    "likes": 42,
     "comments": 2,
-    "saved": 21,
+    "saved": 22,
     "shares": 6
    },
    {
@@ -810,8 +824,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "100m 금메달리스트가 마라톤까지 우승하는 거, 본 적 있나요? 중개도 종목마다 쓰는 근육이 다릅니다.",
     "url": "https://www.instagram.com/reel/DhaCQLiBoFa/",
-    "views": 524,
-    "reach": 451,
+    "views": 533,
+    "reach": 460,
     "likes": 2,
     "comments": 0,
     "saved": 1,
@@ -822,8 +836,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "상가 원상복구, 임대인은 '최초 분양 상태', 임차인은 '내가 인수한 시설만'. 누구 말이 맞을까요?",
     "url": "https://www.instagram.com/reel/DhU4of0hAKf/",
-    "views": 684,
-    "reach": 596,
+    "views": 693,
+    "reach": 601,
     "likes": 4,
     "comments": 0,
     "saved": 2,
@@ -834,9 +848,9 @@ const SOCIAL = {
     "type": "릴스",
     "title": "중개사무소 신규 오픈 vs 인수 창업, 뭐가 유리할까요? 🤔",
     "url": "https://www.instagram.com/reel/DhNKRTjhs0m/",
-    "views": 277,
-    "reach": 238,
-    "likes": 5,
+    "views": 283,
+    "reach": 244,
+    "likes": 6,
     "comments": 0,
     "saved": 0,
     "shares": 0
@@ -846,8 +860,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "공인중개사 자격증을 땄다면, 이제 개업해도 될까요? 🤔",
     "url": "https://www.instagram.com/reel/DhIAq_HBj7P/",
-    "views": 445,
-    "reach": 386,
+    "views": 451,
+    "reach": 392,
     "likes": 6,
     "comments": 0,
     "saved": 0,
@@ -858,7 +872,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "공인중개사 자격증 취득했다고 바로 중개업을 시작해도 될까요? 🤔",
     "url": "https://www.instagram.com/reel/DhC3GP3hD_f/",
-    "views": 1644,
+    "views": 1647,
     "reach": 1478,
     "likes": 14,
     "comments": 0,
@@ -882,8 +896,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 잔금 날, 이거 하나 놓치면 수억 원이 묶입니다!",
     "url": "https://www.instagram.com/reel/DgeLIX7AeRW/",
-    "views": 5841,
-    "reach": 5055,
+    "views": 5842,
+    "reach": 5056,
     "likes": 18,
     "comments": 0,
     "saved": 96,
@@ -894,20 +908,20 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 392511,
-    "reach": 348077,
-    "likes": 1915,
+    "views": 394126,
+    "reach": 348508,
+    "likes": 1929,
     "comments": 16,
-    "saved": 10046,
-    "shares": 2997
+    "saved": 10115,
+    "shares": 3015
    },
    {
     "date": "2026-12-01 12:13",
     "type": "릴스",
     "title": "중개사님 계약서, AI한테 실수 걸리는 순간 손님은 떠납니다 🚨",
     "url": "https://www.instagram.com/reel/DgY_L6CMO6H/",
-    "views": 498,
-    "reach": 423,
+    "views": 499,
+    "reach": 424,
     "likes": 10,
     "comments": 0,
     "saved": 1,
@@ -918,8 +932,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "계약하고 나서 후회하기 싫으면, 도장 찍기 전에 이거 먼저 하세요 ✋",
     "url": "https://www.instagram.com/reel/DgWsn8bAVB4/",
-    "views": 658,
-    "reach": 529,
+    "views": 659,
+    "reach": 530,
     "likes": 7,
     "comments": 0,
     "saved": 7,
@@ -930,8 +944,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "종부세 모르면 수백만 원 손해 봅니다 🚨",
     "url": "https://www.instagram.com/reel/DgRlbUegNba/",
-    "views": 3071,
-    "reach": 2549,
+    "views": 3072,
+    "reach": 2552,
     "likes": 12,
     "comments": 4,
     "saved": 11,
@@ -966,8 +980,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나옵니다",
     "url": "https://www.instagram.com/reel/DgE-7BJgYU4/",
-    "views": 46253,
-    "reach": 41698,
+    "views": 46257,
+    "reach": 41703,
     "likes": 84,
     "comments": 67,
     "saved": 71,
@@ -1154,7 +1168,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-29 19:01"
+  "updated": "2026-12-30 01:46"
  },
  "th": {
   "account": "neob121014",
@@ -1247,6 +1261,10 @@ const SOCIAL = {
    [
     "2026-12-29",
     57
+   ],
+   [
+    "2026-12-30",
+    58
    ]
   ],
   "daily": [
@@ -1412,7 +1430,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-28",
-    17
+    24
    ]
   ],
   "posts": [
@@ -1420,7 +1438,7 @@ const SOCIAL = {
     "date": "2026-12-29 08:37",
     "title": "엄마, 잠깐만. 화면 돌릴게.",
     "url": "https://www.threads.com/@neob121014/post/DhgsuQzES5R",
-    "views": 8,
+    "views": 11,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1431,7 +1449,7 @@ const SOCIAL = {
     "date": "2026-12-28 20:49",
     "title": "휴대폰 메모장 정리하다가",
     "url": "https://www.threads.com/@neob121014/post/Dhfbs2Rm27D",
-    "views": 5,
+    "views": 9,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1442,7 +1460,7 @@ const SOCIAL = {
     "date": "2026-12-28 08:29",
     "title": "사람이 살고 있는 집을 보러 가면",
     "url": "https://www.threads.com/@neob121014/post/DheHB5Gm-5z",
-    "views": 17,
+    "views": 19,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1728,7 +1746,7 @@ const SOCIAL = {
     "date": "2026-12-04 11:35",
     "title": "오늘은 공인중개사협회 교육 현장에서 창업 관련 강의를 진행하고 있어!",
     "url": "https://www.threads.com/@neob121014/post/DggpQwzkREC",
-    "views": 954,
+    "views": 955,
     "likes": 25,
     "replies": 8,
     "reposts": 2,
@@ -1934,7 +1952,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-29 19:01"
+  "updated": "2026-12-30 01:46"
  },
  "blog": {
   "account": "neovoll",
@@ -2055,6 +2073,11 @@ const SOCIAL = {
     "2026-12-29",
     850,
     61894
+   ],
+   [
+    "2026-12-30",
+    850,
+    61895
    ]
   ],
   "visitors": [
@@ -2164,7 +2187,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-29",
-    8
+    9
+   ],
+   [
+    "2026-12-30",
+    0
    ]
   ],
   "posts": [
@@ -2439,9 +2466,9 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-29 19:01"
+  "updated": "2026-12-30 01:45"
  },
- "updated": "2026-12-29 19:02",
+ "updated": "2026-12-30 01:47",
  "clip": {
   "account": "neob_official",
   "url": "https://clip.naver.com/@neob_official",
@@ -2839,8 +2866,8 @@ const SOCIAL = {
     "date": "2026-12-28 18:30",
     "title": "12/28 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7722310937717247238",
-    "views": 626,
-    "likes": 3,
+    "views": 638,
+    "likes": 4,
     "comments": 0,
     "shares": 1
    },
@@ -2849,7 +2876,7 @@ const SOCIAL = {
     "date": "2026-12-26 18:30",
     "title": "12/26 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7721189609786395910",
-    "views": 193,
+    "views": 195,
     "likes": 3,
     "comments": 0,
     "shares": 0
@@ -2879,7 +2906,7 @@ const SOCIAL = {
     "date": "2026-12-21 18:30",
     "title": "12/21 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7719775250371579137",
-    "views": 92,
+    "views": 94,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -2909,7 +2936,7 @@ const SOCIAL = {
     "date": "2026-12-13 18:30",
     "title": "12/13 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7717538841107713281",
-    "views": 93,
+    "views": 94,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -2929,7 +2956,7 @@ const SOCIAL = {
     "date": "2026-12-10 18:30",
     "title": "12/10 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7717534428490157364",
-    "views": 107,
+    "views": 108,
     "likes": 2,
     "comments": 0,
     "shares": 0
@@ -2949,10 +2976,10 @@ const SOCIAL = {
     "date": "2026-12-02 13:00",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요! 집을 구할 때 등기부…",
     "url": "https://www.tiktok.com/@neob_official/video/7714551702568946965",
-    "views": 195458,
-    "likes": 3020,
+    "views": 195559,
+    "likes": 3022,
     "comments": 29,
-    "shares": 2464
+    "shares": 2465
    },
    {
     "id": "7714168907791158548",
@@ -2969,7 +2996,7 @@ const SOCIAL = {
     "date": "2026-11-30 14:55",
     "title": "계약하고 나서 후회하기 싫으면, 도장 찍기 전에 이거 먼저 하세요 ✋ 계약서 사진 한 장이면 돼요 📸 ✔️ …",
     "url": "https://www.tiktok.com/@neob_official/video/7713839226336447765",
-    "views": 265,
+    "views": 266,
     "likes": 9,
     "comments": 2,
     "shares": 3
@@ -2979,7 +3006,7 @@ const SOCIAL = {
     "date": "2026-11-26 12:38",
     "title": "종부세 모르면 수백만 원 손해 봅니다 🚨 12월 1일~15일, 종부세 납부 기간입니다. 내기 전에 이 세 가…",
     "url": "https://www.tiktok.com/@neob_official/video/7712319379353980181",
-    "views": 174,
+    "views": 175,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -2989,7 +3016,7 @@ const SOCIAL = {
     "date": "2026-11-25 17:02",
     "title": "🚨 내년 1월 1일부터 대출 막힙니다 연봉 오른 만큼 한도도 늘 거라고 생각하셨다면 꼭 보세요. ✔️ 소득이…",
     "url": "https://www.tiktok.com/@neob_official/video/7712016270861929749",
-    "views": 349,
+    "views": 350,
     "likes": 2,
     "comments": 0,
     "shares": 0
@@ -3049,7 +3076,7 @@ const SOCIAL = {
     "date": "2026-11-10 18:45",
     "title": "11/10 18:45 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7706471074585709830",
-    "views": 193,
+    "views": 195,
     "likes": 1,
     "comments": 2,
     "shares": 0
@@ -3109,7 +3136,7 @@ const SOCIAL = {
     "date": "2026-10-24 18:30",
     "title": "10/24 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7699059690109537588",
-    "views": 156,
+    "views": 157,
     "likes": 1,
     "comments": 0,
     "shares": 1
@@ -3635,8 +3662,8 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "videosChecked": "2026-12-29 19:02",
-  "updated": "2026-12-29 19:02",
+  "videosChecked": "2026-12-30 01:47",
+  "updated": "2026-12-30 01:47",
   "history": [
    [
     "2026-12-18",
@@ -3708,6 +3735,12 @@ const SOCIAL = {
     "2026-12-29",
     498,
     3175,
+    80
+   ],
+   [
+    "2026-12-30",
+    499,
+    3178,
     80
    ]
   ]
