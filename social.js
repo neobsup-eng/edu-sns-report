@@ -2077,7 +2077,7 @@ const SOCIAL = {
    [
     "2026-12-30",
     850,
-    61897
+    61898
    ]
   ],
   "visitors": [
@@ -2191,7 +2191,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-30",
-    2
+    3
    ]
   ],
   "posts": [
@@ -2466,7 +2466,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-30 10:35"
+  "updated": "2026-12-30 12:46"
  },
  "updated": "2026-12-30 10:37",
  "clip": {
@@ -2656,33 +2656,32 @@ const SOCIAL = {
    [
     "2026-12-28",
     9
+   ],
+   [
+    "2026-12-29",
+    9
    ]
   ],
   "sources": [
    [
     "네이버 통합 검색",
-    84,
-    59.1
+    81,
+    69.8
    ],
    [
     "기타",
     20,
-    14.0
+    17.2
    ],
    [
     "네이버 클립 검색",
-    20,
-    14.0
-   ],
-   [
-    "클립프로필 엔드뷰어",
-    17,
-    11.9
+    14,
+    12.0
    ],
    [
     "네이버 동영상 검색",
     1,
-    0.7
+    0.8
    ]
   ],
   "ages": [
@@ -2696,22 +2695,22 @@ const SOCIAL = {
    ],
    [
     "30대",
-    14
+    12
    ],
    [
     "40대",
-    19
+    17
    ],
    [
     "50대",
-    32
+    27
    ],
    [
     "60대 이상",
-    15
+    18
    ]
   ],
-  "weekLabel": "12/22 ~ 12/28",
+  "weekLabel": "12/23 ~ 12/29",
   "clips": [
    {
     "date": "2026-12-28 18:30",
@@ -2852,13 +2851,13 @@ const SOCIAL = {
     "date": "2026-11-28 18:30",
     "title": "선수의 클로징은 다르다!",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=CEC29D501694AE3418AC231E17F531B10E29",
-    "views": 68,
+    "views": 69,
     "likes": 0,
     "sec": 127,
     "public": true
    }
   ],
-  "updated": "2026-12-30 10:35"
+  "updated": "2026-12-30 12:46"
  },
  "tt": {
   "account": "neob_official",
