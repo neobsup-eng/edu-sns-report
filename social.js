@@ -2077,7 +2077,7 @@ const SOCIAL = {
    [
     "2026-12-30",
     850,
-    61895
+    61897
    ]
   ],
   "visitors": [
@@ -2191,7 +2191,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-30",
-    0
+    2
    ]
   ],
   "posts": [
@@ -2290,7 +2290,7 @@ const SOCIAL = {
     "title": "성공하는 공인중개사의 비밀 공간, 네오비 카페를 소개해요",
     "url": "https://blog.naver.com/neovoll/224429560350",
     "category": "중개업 노하우",
-    "likes": 5,
+    "likes": 6,
     "comments": 2,
     "shares": 0
    },
@@ -2466,7 +2466,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-30 01:45"
+  "updated": "2026-12-30 10:35"
  },
  "updated": "2026-12-30 01:47",
  "clip": {
@@ -2515,6 +2515,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-29",
+    17,
+    16
+   ],
+   [
+    "2026-12-30",
     17,
     16
    ]
@@ -2775,7 +2780,7 @@ const SOCIAL = {
     "date": "2026-12-13 18:30",
     "title": "초보 중개사라면 이런 매물은 조심하세요!",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=8FEBBC1A670FC2429A556B6B5B9D32A30733",
-    "views": 40,
+    "views": 42,
     "likes": 0,
     "sec": 60,
     "public": true
@@ -2802,7 +2807,7 @@ const SOCIAL = {
     "date": "2026-12-09 18:30",
     "title": "광고 5개 올리는데 2시간? 초보 중개사의 업무 속도",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=285A50E307C487072760A2EA4505A5913E61",
-    "views": 37,
+    "views": 38,
     "likes": 1,
     "sec": 66,
     "public": true
@@ -2820,7 +2825,7 @@ const SOCIAL = {
     "date": "2026-12-07 18:30",
     "title": "자영업은 어렵다! 중개업은 어떨까요?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=519FE45CBD06A174157F94529A9807C73D8D",
-    "views": 53,
+    "views": 54,
     "likes": 0,
     "sec": 63,
     "public": true
@@ -2829,7 +2834,7 @@ const SOCIAL = {
     "date": "2026-11-30 18:30",
     "title": "선수와 초보 중개사의 4가지 차이",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=9216049F30E2CF260D94C10964006B52B35C",
-    "views": 44,
+    "views": 45,
     "likes": 1,
     "sec": 62,
     "public": true
@@ -2838,7 +2843,7 @@ const SOCIAL = {
     "date": "2026-11-29 18:30",
     "title": "선수 중개사의 오전 업무, 이렇게 다릅니다",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=E12C49A8B7EC803102BB01D2991DD77D6E08",
-    "views": 127,
+    "views": 128,
     "likes": 0,
     "sec": 74,
     "public": true
@@ -2853,7 +2858,7 @@ const SOCIAL = {
     "public": true
    }
   ],
-  "updated": "2026-12-29 19:00"
+  "updated": "2026-12-30 10:35"
  },
  "tt": {
   "account": "neob_official",
