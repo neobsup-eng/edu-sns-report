@@ -2088,7 +2088,7 @@ const SOCIAL = {
    [
     "2026-12-30",
     850,
-    61898
+    61899
    ]
   ],
   "visitors": [
@@ -2202,7 +2202,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-30",
-    3
+    4
    ]
   ],
   "posts": [
@@ -2477,7 +2477,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-30 12:47"
+  "updated": "2026-12-30 17:05"
  },
  "updated": "2026-12-30 12:48",
  "clip": {
@@ -2790,7 +2790,7 @@ const SOCIAL = {
     "date": "2026-12-13 18:30",
     "title": "초보 중개사라면 이런 매물은 조심하세요!",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=8FEBBC1A670FC2429A556B6B5B9D32A30733",
-    "views": 42,
+    "views": 43,
     "likes": 0,
     "sec": 60,
     "public": true
@@ -2835,7 +2835,7 @@ const SOCIAL = {
     "date": "2026-12-07 18:30",
     "title": "자영업은 어렵다! 중개업은 어떨까요?",
     "url": "https://clip.naver.com/contents?recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22J9xfBkTscdIS1fgSfy_5%22%2C%22open%22%3Atrue%2C%22tab%22%3A%22all%22%7D&serviceType=CLIP&seedMediaId=519FE45CBD06A174157F94529A9807C73D8D",
-    "views": 54,
+    "views": 55,
     "likes": 0,
     "sec": 63,
     "public": true
@@ -2868,7 +2868,7 @@ const SOCIAL = {
     "public": true
    }
   ],
-  "updated": "2026-12-30 12:46"
+  "updated": "2026-12-30 17:05"
  },
  "tt": {
   "account": "neob_official",
