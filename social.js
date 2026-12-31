@@ -229,7 +229,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-31",
-    882,
+    883,
     153,
     161
    ]
@@ -801,7 +801,7 @@ const SOCIAL = {
     14518,
     443,
     470,
-    0
+    11
    ],
    [
     "2026-12-29",
@@ -813,10 +813,10 @@ const SOCIAL = {
    ],
    [
     "2026-12-30",
-    1480,
-    1712,
-    99,
-    108,
+    2308,
+    2720,
+    169,
+    177,
     null
    ]
   ],
@@ -826,11 +826,11 @@ const SOCIAL = {
     "type": "릴스",
     "title": "15억 다가구 주택 매매 계약을 마치고 중개보수까지 받았는데, 6개월 뒤 사기죄로 고소를 당했습니다. 이유는…",
     "url": "https://www.instagram.com/reel/DhfLyy1hr7x/",
-    "views": 9827,
-    "reach": 7314,
-    "likes": 43,
+    "views": 9885,
+    "reach": 7337,
+    "likes": 44,
     "comments": 2,
-    "saved": 22,
+    "saved": 23,
     "shares": 6
    },
    {
@@ -838,8 +838,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "100m 금메달리스트가 마라톤까지 우승하는 거, 본 적 있나요? 중개도 종목마다 쓰는 근육이 다릅니다.",
     "url": "https://www.instagram.com/reel/DhaCQLiBoFa/",
-    "views": 546,
-    "reach": 473,
+    "views": 547,
+    "reach": 474,
     "likes": 2,
     "comments": 0,
     "saved": 1,
@@ -850,7 +850,7 @@ const SOCIAL = {
     "type": "릴스",
     "title": "상가 원상복구, 임대인은 '최초 분양 상태', 임차인은 '내가 인수한 시설만'. 누구 말이 맞을까요?",
     "url": "https://www.instagram.com/reel/DhU4of0hAKf/",
-    "views": 706,
+    "views": 708,
     "reach": 613,
     "likes": 4,
     "comments": 0,
@@ -886,8 +886,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "공인중개사 자격증 취득했다고 바로 중개업을 시작해도 될까요? 🤔",
     "url": "https://www.instagram.com/reel/DhC3GP3hD_f/",
-    "views": 1660,
-    "reach": 1487,
+    "views": 1661,
+    "reach": 1489,
     "likes": 14,
     "comments": 0,
     "saved": 3,
@@ -922,12 +922,12 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 398099,
-    "reach": 353284,
-    "likes": 1954,
+    "views": 399014,
+    "reach": 354092,
+    "likes": 1961,
     "comments": 16,
-    "saved": 10281,
-    "shares": 3087
+    "saved": 10323,
+    "shares": 3098
    },
    {
     "date": "2026-12-01 12:13",
@@ -994,8 +994,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나옵니다",
     "url": "https://www.instagram.com/reel/DgE-7BJgYU4/",
-    "views": 46259,
-    "reach": 41705,
+    "views": 46261,
+    "reach": 41707,
     "likes": 84,
     "comments": 67,
     "saved": 71,
@@ -1042,8 +1042,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "계약 끝났다고 고객 관리도 끝내셨나요?\" 🤦‍♂️",
     "url": "https://www.instagram.com/reel/Det5ClTEYza/",
-    "views": 465,
-    "reach": 391,
+    "views": 466,
+    "reach": 392,
     "likes": 6,
     "comments": 2,
     "saved": 0,
@@ -1182,7 +1182,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-31 01:29"
+  "updated": "2026-12-31 10:38"
  },
  "th": {
   "account": "neob121014",
@@ -1452,7 +1452,7 @@ const SOCIAL = {
    ],
    [
     "2026-12-29",
-    8
+    12
    ]
   ],
   "posts": [
@@ -1460,7 +1460,7 @@ const SOCIAL = {
     "date": "2026-12-30 11:18",
     "title": "첫 자취방 보러 오는 날",
     "url": "https://www.threads.com/@neob121014/post/Dhjj_PXDDu1",
-    "views": 20,
+    "views": 22,
     "likes": 1,
     "replies": 1,
     "reposts": 0,
@@ -1493,7 +1493,7 @@ const SOCIAL = {
     "date": "2026-12-28 08:29",
     "title": "사람이 살고 있는 집을 보러 가면",
     "url": "https://www.threads.com/@neob121014/post/DheHB5Gm-5z",
-    "views": 20,
+    "views": 21,
     "likes": 2,
     "replies": 0,
     "reposts": 0,
@@ -1680,7 +1680,7 @@ const SOCIAL = {
     "date": "2026-12-14 21:44",
     "title": "12월만 되면 단톡방마다 같은 장면이 나와.",
     "url": "https://www.threads.com/@neob121014/post/Dg7e2k0HJKJ",
-    "views": 45,
+    "views": 46,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -1985,7 +1985,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-31 01:30"
+  "updated": "2026-12-31 10:39"
  },
  "blog": {
   "account": "neovoll",
@@ -2508,9 +2508,9 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-31 10:37"
+  "updated": "2026-12-31 10:38"
  },
- "updated": "2026-12-31 01:30",
+ "updated": "2026-12-31 10:39",
  "clip": {
   "account": "neob_official",
   "url": "https://clip.naver.com/@neob_official",
@@ -2917,7 +2917,7 @@ const SOCIAL = {
     "date": "2026-12-28 18:30",
     "title": "12/28 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7722310937717247238",
-    "views": 667,
+    "views": 669,
     "likes": 6,
     "comments": 0,
     "shares": 1
@@ -2977,7 +2977,7 @@ const SOCIAL = {
     "date": "2026-12-15 18:30",
     "title": "12/15 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7717539149883968774",
-    "views": 92,
+    "views": 93,
     "likes": 0,
     "comments": 0,
     "shares": 0
@@ -3027,10 +3027,10 @@ const SOCIAL = {
     "date": "2026-12-02 13:00",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요! 집을 구할 때 등기부…",
     "url": "https://www.tiktok.com/@neob_official/video/7714551702568946965",
-    "views": 196513,
-    "likes": 3031,
+    "views": 196833,
+    "likes": 3035,
     "comments": 29,
-    "shares": 2476
+    "shares": 2477
    },
    {
     "id": "7714168907791158548",
@@ -3087,7 +3087,7 @@ const SOCIAL = {
     "date": "2026-11-24 17:57",
     "title": "💰10억 아파트를 생애최초로 사면 내 돈 4억. 한 달 이자는 얼마일까?💰 집값 5억부터 15억까지, 생애최…",
     "url": "https://www.tiktok.com/@neob_official/video/7711659602437328148",
-    "views": 3135,
+    "views": 3136,
     "likes": 14,
     "comments": 0,
     "shares": 3
@@ -3713,8 +3713,8 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "videosChecked": "2026-12-31 01:30",
-  "updated": "2026-12-31 01:30",
+  "videosChecked": "2026-12-31 10:39",
+  "updated": "2026-12-31 10:39",
   "history": [
    [
     "2026-12-18",
@@ -3796,8 +3796,8 @@ const SOCIAL = {
    ],
    [
     "2026-12-31",
-    501,
-    3189,
+    502,
+    3193,
     80
    ]
   ]
