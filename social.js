@@ -1985,7 +1985,13 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-31 14:48"
+  "updated": "2026-12-31 14:48",
+  "scheduled": [
+   {
+    "date": "2026-12-31 20:00",
+    "title": "오늘 자정까지"
+   }
+  ]
  },
  "blog": {
   "account": "neovoll",

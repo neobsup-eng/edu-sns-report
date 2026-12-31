@@ -556,16 +556,19 @@ function drawTH(){
   document.getElementById("updated").textContent = S.updated;
   document.getElementById("period").textContent = `${md(first)} ~ ${md(end)} (어제까지)` + (first>start?" · 스레드 기록 시작일부터":"") + (lastPv<end?` · 프로필 방문은 ${md(lastPv)}까지 집계`:"");
   const posted = S.posts.filter(p=>{ const d=p.date.slice(0,10); return d>=ymd(start) && d<=ymd(end); });
+  // 예약해 둔 글 (12/31 대표님: 예약까지 표에) — 이미 올라간 제목이거나 하루 넘게 지난 것은 감춤
+  const rsv = (S.scheduled||[]).filter(p=>!S.posts.some(q=>q.title===p.title) && new Date(p.date.replace(" ","T")+":00+09:00") > Date.now()-864e5).map(p=>({...p,reserved:true}));
   const react = p => (p.likes||0)+(p.replies||0)+(p.reposts||0)+(p.quotes||0)+(p.shares||0);
   const card = (l,v,sub)=>`<div class="card kpi"><div class="label">${l}</div><div class="num">${v}</div>${sub}</div>`;
   const kpis =
     card("팔로워", fmt(F[1]), H.length>1 ? `<div class="${F[1]>=B[1]?"up":"down"}">${dash(B[0])} 이후 ${sgn(F[1]-B[1])}</div>` : `<div class="na">${dash(F[0])} 첫 기록</div>`) +
-    card("올린 글", `${posted.length}개`, `<div class="na">기간 중 · 최근 ${S.posts.length}개까지 집계</div>`) +
+    card("올린 글", `${posted.length}개`, `<div class="na">기간 중 · 최근 ${S.posts.length}개까지 집계${rsv.length?` · 예약 ${rsv.length}개`:""}</div>`) +
     card("글 조회수", fmt(sum(posted,p=>p.views||0)), `<div class="na">기간 중 올린 글의 누적 조회</div>`) +
     card("반응", fmt(sum(posted,react)), `<div class="na">좋아요·답글·리포스트·인용·공유</div>`) +
     card("프로필 방문", fmt(sum(cur,f=>f.pv)), prevOk && sum(prev,f=>f.pv)<50 ? `<div class="na">직전 ${days}일 ${fmt(sum(prev,f=>f.pv))}회</div>` : delta(sum(cur,f=>f.pv),sum(prev,f=>f.pv),prevOk));
   const cols = `<th>내용 (첫 줄)</th><th>게시일</th><th class="r">조회</th><th class="r">좋아요</th><th class="r">답글</th><th class="r">리포스트</th><th class="r">인용</th><th class="r">공유</th>`;
-  const row = p=>`<tr><td class="t"><a href="${p.url}" target="_blank">${p.title}</a></td><td>${dash(p.date)} ${p.date.slice(11)}</td>
+  const row = p=>p.reserved ? `<tr><td class="t">${p.title} <span class="pill" style="background:#0891b2">예약 공개</span></td><td>${dash(p.date)} ${p.date.slice(11)}</td>${'<td class="r"><span class="na">공개 전</span></td>'}${'<td class="r">-</td>'.repeat(5)}</tr>`
+    : `<tr><td class="t"><a href="${p.url}" target="_blank">${p.title}</a></td><td>${dash(p.date)} ${p.date.slice(11)}</td>
     <td class="r">${nz(p.views)}</td><td class="r">${nz(p.likes)}</td><td class="r">${nz(p.replies)}</td><td class="r">${nz(p.reposts)}</td><td class="r">${nz(p.quotes)}</td><td class="r">${nz(p.shares)}</td></tr>`;
   const best = S.posts.filter(p=>p.views!=null).sort((a,b)=>b.views-a.views).slice(0,5);
   document.getElementById("view").innerHTML = `
@@ -574,7 +577,7 @@ function drawTH(){
       <div class="card"><h3>글별 조회수 <small>게시 순 · 최근 ${S.posts.length}개 · 점선은 평균</small></h3><div class="chart"><canvas id="c0"></canvas></div></div>
       <div class="card"><h3>일별 프로필 방문 <small>${cur.length?`${md(cur[0].date)} ~ ${md(lastPv)}`:"선택 기간"}</small></h3><div class="chart"><canvas id="c1"></canvas></div></div>
     </div>
-    <div class="row"><div class="card"><h3>글별 성과 <small>주차를 누르면 목록, 내용을 누르면 스레드로 이동</small></h3>${postWeeks(S.posts,"글",cols,row)}</div></div>
+    <div class="row"><div class="card"><h3>글별 성과 <small>주차를 누르면 목록, 내용을 누르면 스레드로 이동</small></h3>${postWeeks([...rsv,...S.posts].sort((a,b)=>a.date<b.date?1:-1),"글",cols,row)}</div></div>
     <div class="row"><div class="card"><h3>조회수 TOP 5 <small>최근 ${S.posts.length}개 글 중</small></h3><div class="scroll"><table><tr>${cols}</tr>${best.map(row).join("")}</table></div></div></div>
     <div class="sub" style="margin-top:8px">계정 <a href="${S.url}" target="_blank">@${S.account}</a> · 스레드 공식 통계(자동 게시와 같은 연결)에서 자동으로 가져온 숫자이며, ${S.updated} 기준입니다.
       글 숫자는 올린 날부터 누적입니다. 남의 글을 리포스트한 것은 우리 통계가 없어 빠집니다. 프로필 방문은 스레드 기준 날짜(미국 시간)로 집계되어 하루 정도 어긋날 수 있습니다.</div>`;
