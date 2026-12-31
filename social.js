@@ -585,7 +585,7 @@ const SOCIAL = {
     16222,
     348,
     381,
-    102
+    null
    ],
    [
     "2026-12-02",
@@ -813,11 +813,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-30",
-    2757,
-    3274,
-    205,
-    223,
-    null
+    3131,
+    3644,
+    233,
+    254,
+    0
    ]
   ],
   "posts": [
@@ -826,8 +826,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "15억 다가구 주택 매매 계약을 마치고 중개보수까지 받았는데, 6개월 뒤 사기죄로 고소를 당했습니다. 이유는…",
     "url": "https://www.instagram.com/reel/DhfLyy1hr7x/",
-    "views": 9900,
-    "reach": 7337,
+    "views": 9913,
+    "reach": 7355,
     "likes": 44,
     "comments": 2,
     "saved": 23,
@@ -922,12 +922,12 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요!",
     "url": "https://www.instagram.com/reel/Dgbn2eUANr1/",
-    "views": 399563,
-    "reach": 354132,
-    "likes": 1967,
+    "views": 399961,
+    "reach": 354457,
+    "likes": 1973,
     "comments": 16,
-    "saved": 10348,
-    "shares": 3112
+    "saved": 10368,
+    "shares": 3114
    },
    {
     "date": "2026-12-01 12:13",
@@ -1182,7 +1182,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-31 14:48"
+  "updated": "2026-12-31 17:05"
  },
  "th": {
   "account": "neob121014",
@@ -1452,7 +1452,11 @@ const SOCIAL = {
    ],
    [
     "2026-12-29",
-    24
+    30
+   ],
+   [
+    "2026-12-30",
+    0
    ]
   ],
   "posts": [
@@ -1471,7 +1475,7 @@ const SOCIAL = {
     "date": "2026-12-29 08:37",
     "title": "엄마, 잠깐만. 화면 돌릴게.",
     "url": "https://www.threads.com/@neob121014/post/DhgsuQzES5R",
-    "views": 13,
+    "views": 14,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -1482,7 +1486,7 @@ const SOCIAL = {
     "date": "2026-12-28 20:49",
     "title": "휴대폰 메모장 정리하다가",
     "url": "https://www.threads.com/@neob121014/post/Dhfbs2Rm27D",
-    "views": 11,
+    "views": 12,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -1493,7 +1497,7 @@ const SOCIAL = {
     "date": "2026-12-28 08:29",
     "title": "사람이 살고 있는 집을 보러 가면",
     "url": "https://www.threads.com/@neob121014/post/DheHB5Gm-5z",
-    "views": 21,
+    "views": 22,
     "likes": 2,
     "replies": 0,
     "reposts": 0,
@@ -1504,7 +1508,7 @@ const SOCIAL = {
     "date": "2026-12-25 20:40",
     "title": "연휴 첫날 밤.",
     "url": "https://www.threads.com/@neob121014/post/DhXsTtElssq",
-    "views": 9,
+    "views": 10,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -1515,7 +1519,7 @@ const SOCIAL = {
     "date": "2026-12-25 08:36",
     "title": "이삿날 짐이 다 빠지면",
     "url": "https://www.threads.com/@neob121014/post/DhWZaGwGHOZ",
-    "views": 30,
+    "views": 31,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -1526,7 +1530,7 @@ const SOCIAL = {
     "date": "2026-12-24 20:46",
     "title": "자동응답 안내가",
     "url": "https://www.threads.com/@neob121014/post/DhVIPV6lh5S",
-    "views": 20,
+    "views": 21,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -1537,7 +1541,7 @@ const SOCIAL = {
     "date": "2026-12-24 08:34",
     "title": "이삿날 열쇠 넘겨받을 때",
     "url": "https://www.threads.com/@neob121014/post/DhT0eFLnQC3",
-    "views": 176,
+    "views": 177,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -1548,7 +1552,7 @@ const SOCIAL = {
     "date": "2026-12-23 20:43",
     "title": "아침에 눈 뜨면서",
     "url": "https://www.threads.com/@neob121014/post/DhSjDyLDdRi",
-    "views": 53,
+    "views": 54,
     "likes": 3,
     "replies": 2,
     "reposts": 1,
@@ -1570,7 +1574,7 @@ const SOCIAL = {
     "date": "2026-12-22 20:43",
     "title": "공들여 길게 카톡 보냈는데",
     "url": "https://www.threads.com/@neob121014/post/DhP-RsJmwfk",
-    "views": 27,
+    "views": 28,
     "likes": 2,
     "replies": 0,
     "reposts": 0,
@@ -1658,7 +1662,7 @@ const SOCIAL = {
     "date": "2026-12-16 20:45",
     "title": "통화하면서",
     "url": "https://www.threads.com/@neob121014/post/DhAhvWTFBVY",
-    "views": 72,
+    "views": 73,
     "likes": 3,
     "replies": 0,
     "reposts": 0,
@@ -1702,7 +1706,7 @@ const SOCIAL = {
     "date": "2026-12-11 21:28",
     "title": "일을 24년 했는데",
     "url": "https://www.threads.com/@neob121014/post/DgzuobGlFUE",
-    "views": 63,
+    "views": 64,
     "likes": 4,
     "replies": 3,
     "reposts": 0,
@@ -1985,7 +1989,7 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "updated": "2026-12-31 14:48",
+  "updated": "2026-12-31 17:06",
   "scheduled": [
    {
     "date": "2027-01-04 20:00",
@@ -2532,7 +2536,7 @@ const SOCIAL = {
   ],
   "updated": "2026-12-31 17:05"
  },
- "updated": "2026-12-31 14:48",
+ "updated": "2026-12-31 17:06",
  "clip": {
   "account": "neob_official",
   "url": "https://clip.naver.com/@neob_official",
@@ -3053,10 +3057,10 @@ const SOCIAL = {
     "date": "2026-12-02 13:00",
     "title": "🏠 공인중개사님이 괜찮다고 해도, 등기부등본에 이 단어가 있다면 절대 계약하지 마세요! 집을 구할 때 등기부…",
     "url": "https://www.tiktok.com/@neob_official/video/7714551702568946965",
-    "views": 197003,
-    "likes": 3037,
+    "views": 197100,
+    "likes": 3038,
     "comments": 29,
-    "shares": 2480
+    "shares": 2481
    },
    {
     "id": "7714168907791158548",
@@ -3193,7 +3197,7 @@ const SOCIAL = {
     "date": "2026-10-28 10:50",
     "title": "10/28 10:50 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7701529533098347777",
-    "views": 167,
+    "views": 168,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -3739,8 +3743,8 @@ const SOCIAL = {
     "shares": 0
    }
   ],
-  "videosChecked": "2026-12-31 14:48",
-  "updated": "2026-12-31 14:48",
+  "videosChecked": "2026-12-31 17:06",
+  "updated": "2026-12-31 17:06",
   "history": [
    [
     "2026-12-18",
@@ -3823,7 +3827,7 @@ const SOCIAL = {
    [
     "2026-12-31",
     503,
-    3195,
+    3196,
     80
    ]
   ]
